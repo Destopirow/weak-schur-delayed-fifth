@@ -32,6 +32,8 @@ The [stronger two-block test](reconfiguration/protected-blocks/README.md) allows
 
 A [matching refinement](difference-exceptions/matching-two/README.md) covers three shifts with ten common starts: if the old-color pairs have no three disjoint edges, only two position templates occur.
 
+A [bounded matching refinement](difference-exceptions/matching-three-643/README.md) excludes maximum old matching size three for ten common starts of three shifts. Outside the two known shapes there must be four pairwise disjoint old edges.
+
 ## What is new
 
 Eliahou, Marín, Revuelta, and Sanz (2012) ruled out a coloring of [197] that keeps a particular entire fifth color class fixed. The new computational result covers every five-coloring subject to the single prefix hypothesis. The existing 196-element construction, whose fifth color first occurs at 67, shows sharpness. Earlier results for special sets impose a different restriction.

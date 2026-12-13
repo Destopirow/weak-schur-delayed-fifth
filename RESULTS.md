@@ -18,6 +18,7 @@
 | [Diameter-limited three-color difference sets](three-color-differences/diameter-643/README.md) | No 30-point set of diameter at most 643 has all positive differences in three weakly sum-free colors | Larger diameters, sharpness at 29, or an unconditional improvement to WS(5) |
 | [Two exceptional difference pairs](difference-exceptions/README.md) | Eleven points with at most two pairs outside two fresh weakly sum-free palettes. Exactly 14 marked types on ten points with two exceptions; only one is possible for three differently colored shifts. | Three or more exceptional pairs or a better unconditional bound for WS(5). |
 | [Three shifts and at most two matching edges](difference-exceptions/matching-two/README.md) | Any third shape of ten starts with no three disjoint old-color edges | Different shapes with three or more disjoint old-color edges |
+| [Matching-three exclusion](difference-exceptions/matching-three-643/README.md) | A maximum matching of exactly three old edges for ten common starts of three shifts in intervals of length at most 643 | Outside the two known shapes, configurations with matching size at least four |
 
 The closed component has 7,291,238,011,864 labeled colorings and diameter 52. It is not a count or classification of all length-207 colorings. A satisfying model of a partial endpoint formula is not a coloring of `[N]`; a search timeout is not a refutation.
 
