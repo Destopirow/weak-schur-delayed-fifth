@@ -188,8 +188,12 @@ and its entire colour class is
 There are <strong>2,306,640</strong> such partitions up to colour
 permutation (<strong>276,796,800</strong> labelled colourings). The
 maximum length of a monochromatic arithmetic progression of any positive
-step is also <strong>65</strong>; the uniqueness claim is only for
-intervals.</p>
+step is also <strong>65</strong>, with the same unique maximizing
+progression. For every
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>197</mn><mo>≤</mo><mi>N</mi><mo>≤</mo><mn>255</mn></mrow><annotation encoding="application/x-tex">197\le N\le255</annotation></semantics></math>,
+no weak five-colouring of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>,</mo><mi>N</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[1,N]</annotation></semantics></math>
+contains a 65-term monochromatic arithmetic progression.</p>
 <h2 id="proof">Proof</h2>
 <p>In a weak colouring,
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>
@@ -332,9 +336,8 @@ exceed 196, and sums of two distinct new
 exceed 132. This constructs a valid word whose first 65 sites avoid the
 fifth colour, but whose site 66 uses it, contradicting the <a
 href="../../reconfiguration/closed-196-prefix/README.md">65-to-66 prefix
-rigidity</a>. A block of length 65 was already witnessed. We make no
-classification claim for the non-unit-step progressions of length
-65.</p>
+rigidity</a>. A block of length 65 was already witnessed. The argument
+below rules out a non-unit step at equality.</p>
 <h2 id="a-separate-consequence-for-larger-intervals">A separate
 consequence for larger intervals</h2>
 <p>For
@@ -350,6 +353,188 @@ length-63 block, if any, must start at 62: the two-pair argument
 excludes its label on
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>,</mo><mn>61</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[1,61]</annotation></semantics></math>,
 and lag 62 excludes it on 62 unless the block starts exactly there.</p>
+<h2 id="excluding-non-unit-steps-already-at-65-terms">Excluding non-unit
+steps already at 65 terms</h2>
+<p>We first use a small checked distance-code lemma. Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>
+be any weak four-colouring of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>,</mo><mn>64</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[1,64]</annotation></semantics></math>,
+and call a four-colour word
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math>
+compatible if equal labels in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math>
+at lag
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>
+forbid that label at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>W</mi><mi>d</mi></msub><annotation encoding="application/x-tex">W_d</annotation></semantics></math>
+whenever
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>≤</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">d\le64</annotation></semantics></math>.
+Then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>V</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>≤</mo><mn>60</mn></mrow><annotation encoding="application/x-tex">|V|\le60</annotation></semantics></math>.
+For the upper bound, use the weak-colouring clauses for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>,
+its rigorously enumerated prefix palettes, and the lag exclusions for a
+61-letter
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math>.
+The <a href="code_bound.py">replay</a> regenerates this formula and the
+RUP tape refutes it. A checked 60-letter witness makes the bound
+tight.</p>
+<p>We consider a 65-term progression of colour
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
+in a weak five-colouring of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>,</mo><mi>N</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[1,N]</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>196</mn><mo>≤</mo><mi>N</mi><mo>≤</mo><mn>255</mn></mrow><annotation encoding="application/x-tex">196\le N\le255</annotation></semantics></math>.
+Step
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>≥</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">d\ge4</annotation></semantics></math>
+cannot fit. At step 2 in the even sites, division by two gives a
+monochromatic interval
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mi>a</mi><mo>,</mo><mi>a</mi><mo>+</mo><mn>64</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[a,a+64]</annotation></semantics></math>
+in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>,</mo><mo stretchy="false" form="prefix">⌊</mo><mi>N</mi><mi>/</mi><mn>2</mn><mo stretchy="false" form="postfix">⌋</mo><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[1,\lfloor N/2\rfloor]</annotation></semantics></math>,
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>≤</mo><mn>63</mn></mrow><annotation encoding="application/x-tex">a\le63</annotation></semantics></math>.
+Hence its distinct triple
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>,</mo><mi>a</mi><mo>+</mo><mn>1</mn><mo>,</mo><mn>2</mn><mi>a</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">a,a+1,2a+1</annotation></semantics></math>
+contradicts weakness. For the odd sites write
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>O</mi><mi>i</mi></msub><mo>=</mo><mi>χ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>i</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">O_i=\chi(2i-1)</annotation></semantics></math>
+and let the block be
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>O</mi><mi>j</mi></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>O</mi><mrow><mi>j</mi><mo>+</mo><mn>64</mn></mrow></msub></mrow><annotation encoding="application/x-tex">O_j,\ldots,O_{j+64}</annotation></semantics></math>.
+Its positive differences exclude
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
+on the first 64 evens. Because
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>&gt;</mo><mn>190</mn></mrow><annotation encoding="application/x-tex">N&gt;190</annotation></semantics></math>,
+the <a href="../../parity/delayed-fifth-even/README.md">65-even
+theorem</a> then forces
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>χ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>130</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">\chi(130)=c</annotation></semantics></math>.
+If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>j</mi><mo>≤</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">j\le32</annotation></semantics></math>,
+two distinct terms of the block at odd indices
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>66</mn><mo>−</mo><mi>j</mi></mrow><annotation encoding="application/x-tex">66-j</annotation></semantics></math>
+sum to 130, impossible. Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>33</mn><mo>≤</mo><mi>j</mi><mo>≤</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">33\le j\le64</annotation></semantics></math>,
+using
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>≤</mo><mn>255</mn></mrow><annotation encoding="application/x-tex">N\le255</annotation></semantics></math>.
+In that range
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>O</mi><mrow><mi>i</mi><mo>+</mo><mn>65</mn></mrow></msub><mo>=</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">O_{i+65}=c</annotation></semantics></math>
+for every
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>≤</mo><mi>i</mi><mo>≤</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">1\le i\le32</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>130</mn><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>i</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>i</mi><mo>+</mo><mn>65</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">130+(2i-1)=2(i+65)-1</annotation></semantics></math>
+forbids
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
+on the first 32 odd sites. Together with the even exclusions this makes
+the first 64 integers use just the other four colours. If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>≥</mo><mn>197</mn></mrow><annotation encoding="application/x-tex">N\ge197</annotation></semantics></math>,
+this contradicts the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>62</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>196</mn></mrow><annotation encoding="application/x-tex">M(62)=196</annotation></semantics></math>
+bound. If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>196</mn></mrow><annotation encoding="application/x-tex">N=196</annotation></semantics></math>,
+the first colour class that avoids the prefix is the fifth class in the
+component classification (the 64-to-66 exclusions proved above), so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>69</mn><annotation encoding="application/x-tex">69</annotation></semantics></math>
+cannot carry
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>.
+Yet
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+is at most 34 at 196 and the block includes
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>O</mi><mn>35</mn></msub><mo>=</mo><mi>χ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>69</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">O_{35}=\chi(69)</annotation></semantics></math>.</p>
+<p>Now take step 3 and initial position
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>≤</mo><mi>N</mi><mo>−</mo><mn>192</mn><mo>≤</mo><mn>63</mn></mrow><annotation encoding="application/x-tex">a\le N-192\le63</annotation></semantics></math>.
+If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>
+divides
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>,
+scaling gives the same distinct triple as in the even step-2 case.
+Otherwise the differences
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>,</mo><mn>6</mn><mo>,</mo><mi>…</mi><mo>,</mo><mn>192</mn></mrow><annotation encoding="application/x-tex">3,6,\ldots,192</annotation></semantics></math>
+exclude
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
+on the rescaled word
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>=</mo><msubsup><mrow><mo stretchy="true" form="prefix">(</mo><mi>χ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mi>i</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mn>64</mn></msubsup></mrow><annotation encoding="application/x-tex">W=(\chi(3i))_{i=1}^{64}</annotation></semantics></math>.
+The sums of two distinct terms of the progression fill the residue class
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>a</mi><mrow><mspace width="0.222em"></mspace><mo>mod</mo><mspace width="0.222em"></mspace><mn>3</mn></mrow></mrow><annotation encoding="application/x-tex">2a\bmod3</annotation></semantics></math>
+from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>a</mi><mo>+</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">2a+3</annotation></semantics></math>
+to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>a</mi><mo>+</mo><mn>381</mn></mrow><annotation encoding="application/x-tex">2a+381</annotation></semantics></math>
+in steps of three, when within
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>,</mo><mi>N</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[1,N]</annotation></semantics></math>.
+If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>≤</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">a\le9</annotation></semantics></math>,
+the first 61 of these sums are within
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>,</mo><mi>N</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[1,N]</annotation></semantics></math>
+because
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>a</mi><mo>+</mo><mn>183</mn><mo>≤</mo><mi>a</mi><mo>+</mo><mn>192</mn><mo>≤</mo><mi>N</mi></mrow><annotation encoding="application/x-tex">2a+183\le a+192\le N</annotation></semantics></math>.
+They give an old-colour word
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math>
+of length 61. Its equal-colour lag pairs are compatible with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>:
+their actual difference is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>d</mi></mrow><annotation encoding="application/x-tex">3d</annotation></semantics></math>
+at lag
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>
+and the smaller term is in a nonzero residue, so the two addends are
+always distinct.</p>
+<p>If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>≥</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">a\ge10</annotation></semantics></math>,
+then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>≥</mo><mn>202</mn></mrow><annotation encoding="application/x-tex">N\ge202</annotation></semantics></math>.
+By
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>66</mn></mrow><annotation encoding="application/x-tex">WS(4)=66</annotation></semantics></math>
+the weak word on the first 67 multiples of 3 cannot avoid
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>.
+Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>χ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mi>q</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">\chi(3q)=c</annotation></semantics></math>
+for <strong>some</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><mn>65</mn><mo>,</mo><mn>66</mn><mo>,</mo><mn>67</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">q\in\{65,66,67\}</annotation></semantics></math>.
+For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y&gt;0</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>≡</mo><mi>−</mi><mi>a</mi><mrow><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo><mo>mod</mo><mspace width="0.222em"></mspace><mn>3</mn><mo stretchy="false" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">y\equiv -a\pmod3</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>≤</mo><mn>3</mn><mi>q</mi><mo>−</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">y\le3q-a</annotation></semantics></math>,
+the number
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>q</mi><mo>−</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">3q-y</annotation></semantics></math>
+belongs to the progression: it is congruent to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>,
+ranges from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>
+to at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>q</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">3q-1</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>q</mi><mo>−</mo><mi>a</mi><mo>≤</mo><mn>191</mn><mo>&lt;</mo><mn>192</mn></mrow><annotation encoding="application/x-tex">3q-a\le191&lt;192</annotation></semantics></math>.
+The addends
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>q</mi><mo>−</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">3q-y</annotation></semantics></math>
+are distinct because their residues differ. Hence every such
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>
+avoids
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>.
+Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>≤</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">a\le q</annotation></semantics></math>,
+these exclusions meet the part starting at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>a</mi><mo>+</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">2a+3</annotation></semantics></math>
+supplied by the sums, with no gaps in that residue class; its upper
+endpoint is beyond
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>.
+All sites of this nonzero residue class up to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+thus avoid
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>,
+and there are at least 61 of them. The first 61 again give an old-colour
+word
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math>
+compatible with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>.
+Both cases contradict the distance-code lemma. This excludes non-unit
+step for all
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>196</mn><mo>≤</mo><mi>N</mi><mo>≤</mo><mn>255</mn></mrow><annotation encoding="application/x-tex">196\le N\le255</annotation></semantics></math>.
+No claim is made here at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>256</mn></mrow><annotation encoding="application/x-tex">N=256</annotation></semantics></math>.</p>
 <p>The <a href="https://doi.org/10.1016/j.camwa.2011.11.006">known 196
 witness from Eliahou et al.</a> already attains 65. The result here is
 the universal upper bound, unique placement and all-extremizer count,

@@ -17,5 +17,8 @@ for p in 63 64; do
    gzip -dc "$tmp/proofs/case$p.rup.gz" | "$DRAT_TRIM" "$tmp/case$p.cnf" -I -w -U >"$tmp/log$p"
    tr -d '\r' <"$tmp/log$p"|grep -xF 's VERIFIED'
 done
+python3 -B code_bound.py "$tmp/group64" "$tmp/code64.cnf" proof/center64-60.word
+gzip -dc proof/center64-61.rup.gz | "$DRAT_TRIM" "$tmp/code64.cnf" -I -w -U >"$tmp/code64.log"
+tr -d '\r' <"$tmp/code64.log"|grep -xF 's VERIFIED'
 (cd "$tmp";sha256sum -c "$here/FORMULAS-SHA256SUMS")
 echo MONOCHROMATIC_INTERVAL_196_VERIFIED

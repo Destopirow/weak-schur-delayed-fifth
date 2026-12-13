@@ -13,7 +13,9 @@ class is $[67,68]\cup[70,134]\cup\{136\}$. There are
 **2,306,640** such partitions up to colour permutation
 (**276,796,800** labelled colourings). The maximum length of a
 monochromatic arithmetic progression of any positive step is
-also **65**; the uniqueness claim is only for intervals.
+also **65**, with the same unique maximizing progression.
+For every $197\le N\le255$, no weak five-colouring of $[1,N]$
+contains a 65-term monochromatic arithmetic progression.
 
 ## Proof
 
@@ -85,9 +87,8 @@ so it cannot be monochromatic. Sums of two $V$-indices exceed
 This constructs a valid word whose first 65 sites avoid the
 fifth colour, but whose site 66 uses it, contradicting the
 [65-to-66 prefix rigidity](../../reconfiguration/closed-196-prefix/README.md).
-A block of length 65 was already witnessed. We make no
-classification claim for the non-unit-step progressions of
-length 65.
+A block of length 65 was already witnessed. The argument below
+rules out a non-unit step at equality.
 
 ## A separate consequence for larger intervals
 
@@ -99,6 +100,71 @@ of length at least 197 has no length-64 monochromatic block.
 Moreover a length-63 block, if any, must start at 62: the
 two-pair argument excludes its label on $[1,61]$, and lag 62
 excludes it on 62 unless the block starts exactly there.
+
+## Excluding non-unit steps already at 65 terms
+
+We first use a small checked distance-code lemma. Let $W$ be
+any weak four-colouring of $[1,64]$, and call a four-colour
+word $V$ compatible if equal labels in $V$ at lag $d$ forbid
+that label at $W_d$ whenever $d\le64$. Then $|V|\le60$.
+For the upper bound, use the weak-colouring clauses for $W$,
+its rigorously enumerated prefix palettes, and the lag exclusions
+for a 61-letter $V$. The [replay](code_bound.py) regenerates this
+formula and the RUP tape refutes it. A checked 60-letter witness
+makes the bound tight.
+
+We consider a 65-term progression of colour $c$ in a weak
+five-colouring of $[1,N]$ for $196\le N\le255$.
+Step $d\ge4$ cannot fit. At step 2 in the even sites, division
+by two gives a monochromatic interval $[a,a+64]$ in
+$[1,\lfloor N/2\rfloor]$, with $a\le63$. Hence its distinct
+triple $a,a+1,2a+1$ contradicts weakness. For the odd sites
+write $O_i=\chi(2i-1)$ and let the block be $O_j,\ldots,O_{j+64}$.
+Its positive differences exclude $c$ on the first 64 evens.
+Because $N>190$, the [65-even theorem](../../parity/delayed-fifth-even/README.md)
+then forces $\chi(130)=c$. If $j\le32$, two distinct terms of
+the block at odd indices $j$ and $66-j$ sum to 130, impossible.
+Thus $33\le j\le64$, using $N\le255$. In that range
+$O_{i+65}=c$ for every $1\le i\le32$, so
+$130+(2i-1)=2(i+65)-1$ forbids $c$ on the first 32 odd sites.
+Together with the even exclusions this makes the first 64
+integers use just the other four colours. If $N\ge197$, this
+contradicts the $M(62)=196$ bound. If $N=196$, the first
+colour class that avoids the prefix is the fifth class in the
+component classification (the 64-to-66 exclusions proved
+above), so $69$ cannot carry $c$. Yet $j$ is at most 34 at
+196 and the block includes $O_{35}=\chi(69)$.
+
+Now take step 3 and initial position $a\le N-192\le63$.
+If $3$ divides $a$, scaling gives the same distinct triple as
+in the even step-2 case. Otherwise the differences
+$3,6,\ldots,192$ exclude $c$ on the rescaled word
+$W=(\chi(3i))_{i=1}^{64}$. The sums of two distinct terms of
+the progression fill the residue class $2a\bmod3$ from
+$2a+3$ to $2a+381$ in steps of three, when within $[1,N]$.
+If $a\le9$, the first 61 of these sums are within $[1,N]$
+because $2a+183\le a+192\le N$. They give an old-colour
+word $V$ of length 61. Its equal-colour lag pairs are compatible
+with $W$: their actual difference is $3d$ at lag $d$ and the
+smaller term is in a nonzero residue, so the two addends are
+always distinct.
+
+If $a\ge10$, then $N\ge202$. By $WS(4)=66$ the weak word
+on the first 67 multiples of 3 cannot avoid $c$. Thus
+$\chi(3q)=c$ for **some** $q\in\{65,66,67\}$.
+For $y>0$ with $y\equiv -a\pmod3$ and $y\le3q-a$,
+the number $3q-y$ belongs to the progression: it is congruent
+to $a$, ranges from $a$ to at most $3q-1$, and
+$3q-a\le191<192$. The addends $y$ and $3q-y$ are distinct
+because their residues differ. Hence every such $y$ avoids
+$c$. Since $a\le q$, these exclusions meet the part starting at
+$2a+3$ supplied by the sums, with no gaps in that residue
+class; its upper endpoint is beyond $N$. All sites of this
+nonzero residue class up to $N$ thus avoid $c$, and there
+are at least 61 of them. The first 61 again give an old-colour
+word $V$ compatible with $W$. Both cases contradict the
+distance-code lemma. This excludes non-unit step for all
+$196\le N\le255$. No claim is made here at $N=256$.
 
 The [known 196 witness from Eliahou et al.](https://doi.org/10.1016/j.camwa.2011.11.006)
 already attains 65. The result here is the universal upper bound,

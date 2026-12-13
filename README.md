@@ -12,7 +12,7 @@ A weak Schur coloring forbids a monochromatic triple of distinct integers \(a,b,
 
 [The delayed-fifth component at length 196](reconfiguration/closed-196-prefix/README.md): a complete restricted classification, exact census, and proof that no legal one-site recolouring leaves the component.
 
-[Maximum monochromatic progressions at length 196](structure/longest-monochromatic-block-196/README.md): 65 terms is sharp; the unique unit-step placement is [70,134].
+[Maximum monochromatic progressions](structure/longest-monochromatic-block-196/README.md): the unique 65-term maximum at length 196 is [70,134]; no 65-term progression occurs at lengths 197 through 255.
 
 ## Unconditional upper bound: WS(5) ≤ 642
 
