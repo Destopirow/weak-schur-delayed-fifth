@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this repository and the paper when using the result or proof data."
+title: "Delaying the Fifth Color in Weak Schur Partitions"
+type: software
+authors:
+  - name: Destopirow
+version: 1.0.0
+date-released: 2026-12-13
+repository-code: https://github.com/Destopirow/weak-schur-delayed-fifth
+keywords:
+  - weak Schur number
+  - weakly sum-free partitions
+  - WS(5)
+  - delayed fifth color
+  - SAT proof certificates
+abstract: >-
+  The exact restricted maximum length is 196 when the first 63 positions
+  of a five-color weak Schur partition use at most four colors.
