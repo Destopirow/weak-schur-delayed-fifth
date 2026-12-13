@@ -1,10 +1,22 @@
-# Recursive Shift Certificates for WS(5) at Most 644
+# Recursive Shift Certificates for WS(5) at Most 643
 
-**207 ≤ WS(5) ≤ 644.** This is an unconditional, computer-assisted upper bound, not a claim that a 644-element coloring exists. The new certificates rule out lengths 647, 646, and 645. The method propagates deficits through nested shifts; it does not restrict the first appearance of the fifth color or assume any particular coloring template.
+**207 ≤ WS(5) ≤ 643.** This is an unconditional, computer-assisted upper bound, not a claim that a 643-element coloring exists. The new certificates rule out lengths 647, 646, 645, and 644. The method propagates deficits through nested shifts; it does not restrict the first appearance of the fifth color or assume any particular coloring template.
 
 [Mathematical argument and certificate specification (PDF)](../upper-bound/recursive.pdf) · [LaTeX](../upper-bound/recursive.tex)
 
-## Replay without the discovery solver
+## Replay length 644 with shared thresholds
+
+The 7.6 MiB compressed length-644 proof is kept in [ordered Git parts](proof-644/). Use Python 3, gzip and [drat-trim](https://github.com/marijnheule/drat-trim/tree/2e3b2dc0ecf938addbd779d42877b6ed69d9a985). From the repository root:
+
+    (cd recursive && sha256sum -c SHA256SUMS-644)
+    python3 recursive/sum_cert.py recursive/instance-644.json.gz /tmp/ws-n644.cnf
+    cat recursive/proof-644/part-* | gzip -dc | drat-trim /tmp/ws-n644.cnf -I -w -U
+
+The SHA-256 of the concatenated compressed proof is fecb349a62eb8a0431411aff91f8668b9c0c965438f37b43f8ca51ee160eea5c. Replaying this larger proof on the reference machine took about 23 minutes.
+
+This instance uses 31,565 improved pair tests and 44,595 recursive tests, with 214,221 RUP additions in the distributed trace. It excludes length 644 without any additional condition on the underlying coloring. The alternate encoder described below was used for the three earlier instances.
+
+## Replay lengths 645–647 without the discovery solver
 
 [SHA-256 checksums for the length-645 artifacts](SHA256SUMS-645). The distributed proof is about 1.6 MB compressed.
 
@@ -22,4 +34,4 @@ For a second implementation, install python-sat==1.9.dev27. This program indepen
 
 The exact endpoint reduction is explained in the paper. It is essential to retain the first-appearance convention on color labels; this is a renaming with no loss of generality, not a constraint on when any color must first occur.
 
-中文：通过递归移位缺额的可重放计算证书，排除长度 647、646 和 645 的五色弱 Schur 染色，将无条件上界降至 644。精确值未定。
+中文：通过递归移位缺额的可重放计算证书，排除长度 647、646、645 和 644 的五色弱 Schur 染色，将无条件上界降至 643。精确值未定。

@@ -2,13 +2,13 @@
 
 **If the first 62 integers use at most four colors, a weak Schur partition into five colors has length at most 196. The bound is attained.**
 
-A weak Schur coloring forbids a monochromatic triple of distinct integers \(a,b,a+b\), with \(a<b\). The hypothesis concerns only the first use of the fifth color. The rest of the coloring is not prescribed. This is a restricted exact maximum, not a solution of the unrestricted five-color weak Schur number \(WS(5)\). The independently checked current bounds are \(207\leq WS(5)\leq644\).
+A weak Schur coloring forbids a monochromatic triple of distinct integers \(a,b,a+b\), with \(a<b\). The hypothesis concerns only the first use of the fifth color. The rest of the coloring is not prescribed. This is a restricted exact maximum, not a solution of the unrestricted five-color weak Schur number \(WS(5)\). The independently checked current bounds are \(207\leq WS(5)\leq643\).
 
 [Results and excluded search regions](RESULTS.md) · [Paper (PDF)](paper.pdf) · [LaTeX source](paper.tex) · [196 witness](witnesses/eliahou-et-al-196.json)
 
-## Unconditional upper bound: WS(5) ≤ 644
+## Unconditional upper bound: WS(5) ≤ 643
 
-The [recursive shift certificates](recursive/README.md) now rule out lengths 647, 646, and 645, giving the checked bound **207 ≤ WS(5) ≤ 644**. [Recursive-bound paper (PDF)](upper-bound/recursive.pdf). The preceding [computational certificate](upper-bound/computational.md) gave 647, and the [elementary paper](upper-bound/note.pdf) gives 649. All three are unconditional and distinct from the delayed-fifth-color theorem above.
+The [recursive shift certificates](recursive/README.md) now rule out lengths 647, 646, 645, and 644, giving the checked bound **207 ≤ WS(5) ≤ 643**. [Recursive-bound paper (PDF)](upper-bound/recursive.pdf). The preceding [computational certificate](upper-bound/computational.md) gave 647, and the [elementary paper](upper-bound/note.pdf) gives 649. All three are unconditional and distinct from the delayed-fifth-color theorem above.
 
 ## A Closed Recoloring Component of 207-Element Weak Schur Partitions
 

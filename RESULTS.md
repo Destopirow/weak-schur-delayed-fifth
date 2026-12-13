@@ -1,10 +1,10 @@
 # Five-color weak Schur number WS(5): checked results and search barriers
 
-**Status: 207 ≤ WS(5) ≤ 644. The exact value is open.** Here a valid coloring of `[N]` forbids `a+b=c` in one color when `a<b`. Equal addends are allowed. This is not the ordinary Schur number `S(5)`.
+**Status: 207 ≤ WS(5) ≤ 643. The exact value is open.** Here a valid coloring of `[N]` forbids `a+b=c` in one color when `a<b`. Equal addends are allowed. This is not the ordinary Schur number `S(5)`.
 
 | Checked result | What this rules out | What it does not rule out |
 |---|---|---|
-| [Recursive endpoint certificates](recursive/README.md) | Every five-coloring of `[645]` and any larger interval, with no restrictions on color classes | Any length from 208 through 644 |
+| [Recursive endpoint certificates](recursive/README.md) | Every five-coloring of `[644]` and any larger interval, with no restrictions on color classes | Any length from 208 through 643 |
 | [Delayed fifth color](README.md) | A valid coloring of `[197]` in which the first 62 positions use at most four colors; the restricted maximum is 196 | A fifth color first appearing by position 62 |
 | [Recoloring component and anchor distance](reconfiguration/README.md) | Searching by legal one-position recoloring from either public 207 witness and then appending one position cannot reach 208; any 208 witness must already disagree on at least 13 of the 145 component anchors on `[207]`, in the paper's common label convention | Other components, or searches that allow intermediate violations or multiple simultaneous changes |
 | [Local word recognition](reconfiguration/windows/README.md) | Recombining only the component’s allowed seven-site windows, without fixed source positions, cannot give a valid coloring of length 208. With start residues modulo four retained, width five also suffices. | Colorings that introduce new local windows; the shortest sufficient widths are not determined |
