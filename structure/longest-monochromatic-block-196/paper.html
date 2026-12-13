@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="dcterms.date" content="2026-12-13" />
+  <meta name="keywords" content="weak Schur number, monochromatic
+integer intervals, exact classification, prefix-delay, RUP" />
+  <title>Sharp monochromatic progression and interval bounds in weak five-colourings of [196]</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Sharp monochromatic progression and interval bounds in
+weak five-colourings of [196]</h1>
+<p class="date">2026-12-13</p>
+</header>
+<h2 id="theorem">Theorem</h2>
+<p>A monochromatic interval of consecutive integers in any weak
+five-colouring of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>,</mo><mn>196</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[1,196]</annotation></semantics></math>
+has length at most <strong>65</strong>. At equality the interval is
+exactly
+<strong><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>70</mn><mo>,</mo><mn>134</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[70,134]</annotation></semantics></math></strong>,
+and its entire colour class is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">[</mo><mn>67</mn><mo>,</mo><mn>68</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>∪</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>70</mn><mo>,</mo><mn>134</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>∪</mo><mo stretchy="false" form="prefix">{</mo><mn>136</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">[67,68]\cup[70,134]\cup\{136\}</annotation></semantics></math>.
+There are <strong>2,306,640</strong> such partitions up to colour
+permutation (<strong>276,796,800</strong> labelled colourings). The
+maximum length of a monochromatic arithmetic progression of any positive
+step is also <strong>65</strong>; the uniqueness claim is only for
+intervals.</p>
+<h2 id="proof">Proof</h2>
+<p>In a weak colouring,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>
+cannot have the colour of two sites
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>,</mo><mi>x</mi><mo>+</mo><mi>d</mi></mrow><annotation encoding="application/x-tex">x,x+d</annotation></semantics></math>
+of that colour unless
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mi>d</mi></mrow><annotation encoding="application/x-tex">x=d</annotation></semantics></math>.
+Suppose that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">[</mo><mi>a</mi><mo>,</mo><mi>a</mi><mo>+</mo><mn>64</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">I=[a,a+64]</annotation></semantics></math>
+is monochromatic with label
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>.
+For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>≤</mo><mi>d</mi><mo>≤</mo><mn>63</mn></mrow><annotation encoding="application/x-tex">1\le d\le63</annotation></semantics></math>
+there are at least two choices for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+within
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math>,
+at most one of which equals
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>,
+so no such
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>
+has label
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>.
+At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">d=64</annotation></semantics></math>
+there is a single pair with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">x=a</annotation></semantics></math>.
+Thus 64 also excludes
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
+unless
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">a=64</annotation></semantics></math>.</p>
+<p>We exhaust the exceptional case
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">a=64</annotation></semantics></math>
+by normalizing the four other labels on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>,</mo><mn>63</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[1,63]</annotation></semantics></math>,
+using all weak Schur clauses on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>196</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[196]</annotation></semantics></math>,
+and requiring label 4 on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>64</mn><mo>,</mo><mn>128</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[64,128]</annotation></semantics></math>.
+The first certified RUP refutation rules this out. In every other case
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>,</mo><mn>64</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[1,64]</annotation></semantics></math>
+uses only the other four labels. A second RUP refutation excludes the
+fifth label appearing at 65; a <a
+href="../../reconfiguration/closed-196-prefix/README.md">previously
+certified refutation</a> excludes it appearing at 66. Consequently the
+word is one of the classified length-196 delayed-fifth extremizers whose
+first 66 sites use four colours. The label
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
+is their fifth colour.</p>
+<p>In that class, label 4 is allowed only on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">[</mo><mn>67</mn><mo>,</mo><mn>68</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>∪</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>70</mn><mo>,</mo><mn>134</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>∪</mo><mo stretchy="false" form="prefix">{</mo><mn>136</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">[67,68]\cup[70,134]\cup\{136\}</annotation></semantics></math>
+and is forced at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>67</mn><mo>,</mo><mn>68</mn><mo>,</mo><mn>136</mn></mrow><annotation encoding="application/x-tex">67,68,136</annotation></semantics></math>
+by the exact site palettes. The only interval of length 65 in this set
+is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>70</mn><mo>,</mo><mn>134</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[70,134]</annotation></semantics></math>.
+Thus equality corresponds exactly to the maximum-size fifth class, of
+size 68. The independent-set and skeleton enumerations in the companion
+result both give 2,306,640 for this count. In particular such a
+colouring exists. A longer interval would contain at least two length-65
+intervals with different starting points, contradicting uniqueness.</p>
+<p>To replay the additional refutations, enumerate normalized weak
+four-colour prefixes of lengths 63 and 64. Each is split by its first 16
+entries and all buckets are reunited as exact marginal palettes. The
+generated formulas have 980 variables and respectively 50,033 and 50,023
+clauses, including the specified fifth-label units. Both RUP tapes are
+provided; the catalogue generation is independent of the
+proof-generation solver.</p>
+<h2 id="maximizing-over-all-progression-steps">Maximizing over all
+progression steps</h2>
+<p>A 66-term arithmetic progression inside
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>,</mo><mn>196</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[1,196]</annotation></semantics></math>
+has step at most 3. Step 1 has already been ruled out. If a step-2
+progression is even, dividing by two gives a monochromatic interval
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mi>a</mi><mo>,</mo><mi>a</mi><mo>+</mo><mn>65</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[a,a+65]</annotation></semantics></math>
+in the weak colouring on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>,</mo><mn>98</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[1,98]</annotation></semantics></math>;
+then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>≤</mo><mn>33</mn></mrow><annotation encoding="application/x-tex">a\le33</annotation></semantics></math>
+and the distinct-addend triple
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>,</mo><mi>a</mi><mo>+</mo><mn>1</mn><mo>,</mo><mn>2</mn><mi>a</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">a,a+1,2a+1</annotation></semantics></math>
+is inside that interval. If a step-2 progression is odd, none of its
+positive differences
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>,</mo><mn>4</mn><mo>,</mo><mi>…</mi><mo>,</mo><mn>130</mn></mrow><annotation encoding="application/x-tex">2,4,\ldots,130</annotation></semantics></math>
+can use its colour (the smaller progression term is odd and the
+difference even). This excludes that label on the first 65 even sites,
+contradicting the <a
+href="../../parity/delayed-fifth-even/README.md">exact 190 ceiling under
+that condition</a>.</p>
+<p>The only 66-term step-3 progression is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mn>4</mn><mo>,</mo><mi>…</mi><mo>,</mo><mn>196</mn></mrow><annotation encoding="application/x-tex">1,4,\ldots,196</annotation></semantics></math>.
+Write
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
+for its colour. All positive differences
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>,</mo><mn>6</mn><mo>,</mo><mi>…</mi><mo>,</mo><mn>195</mn></mrow><annotation encoding="application/x-tex">3,6,\ldots,195</annotation></semantics></math>
+avoid
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
+(each smaller progression term is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>
+modulo 3). The distinct sums of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>,</mo><mn>7</mn><mo>,</mo><mi>…</mi><mo>,</mo><mn>193</mn></mrow><annotation encoding="application/x-tex">4,7,\ldots,193</annotation></semantics></math>
+also avoid
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
+at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>,</mo><mn>8</mn><mo>,</mo><mi>…</mi><mo>,</mo><mn>194</mn></mrow><annotation encoding="application/x-tex">5,8,\ldots,194</annotation></semantics></math>.
+Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>
+be the 65-letter word on the former list and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math>
+the 64-letter word on the latter. Form a new length-196 word
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><msup><mi>c</mi><mn>67</mn></msup><mi>V</mi></mrow><annotation encoding="application/x-tex">Wc^{67}V</annotation></semantics></math>.
+Its middle
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>-block
+occupies
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>66</mn><mo>,</mo><mn>132</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[66,132]</annotation></semantics></math>
+and is the only place where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
+occurs. Sums of two distinct
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>-indices
+cannot reach the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math>-block
+and are valid inside
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>
+by scaling. A
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>-index
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>
+plus a
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math>-index
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>132</mn><mo>+</mo><mi>j</mi></mrow><annotation encoding="application/x-tex">132+j</annotation></semantics></math>
+can only land at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>132</mn><mo>+</mo><mi>j</mi><mo>+</mo><mi>i</mi></mrow><annotation encoding="application/x-tex">132+j+i</annotation></semantics></math>;
+the corresponding actual triple is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>i</mi><mo>,</mo><mn>5</mn><mo>+</mo><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mn>5</mn><mo>+</mo><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mo>+</mo><mi>i</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">3i,5+3(j-1),5+3(j+i-1)</annotation></semantics></math>,
+with distinct addends, so it cannot be monochromatic. Sums of two
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math>-indices
+exceed 196, and sums of two distinct new
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>-positions
+exceed 132. This constructs a valid word whose first 65 sites avoid the
+fifth colour, but whose site 66 uses it, contradicting the <a
+href="../../reconfiguration/closed-196-prefix/README.md">65-to-66 prefix
+rigidity</a>. A block of length 65 was already witnessed. We make no
+classification claim for the non-unit-step progressions of length
+65.</p>
+<h2 id="a-separate-consequence-for-larger-intervals">A separate
+consequence for larger intervals</h2>
+<p>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>≥</mo><mn>197</mn></mrow><annotation encoding="application/x-tex">N\ge197</annotation></semantics></math>,
+a monochromatic interval of length 64 would exclude its label from all
+of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>,</mo><mn>62</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[1,62]</annotation></semantics></math>
+by the same two-pair argument. The <a href="../../README.md">certified
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>62</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>196</mn></mrow><annotation encoding="application/x-tex">M(62)=196</annotation></semantics></math>
+bound</a> then gives a contradiction. Thus any valid weak five-colouring
+of length at least 197 has no length-64 monochromatic block. Moreover a
+length-63 block, if any, must start at 62: the two-pair argument
+excludes its label on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>,</mo><mn>61</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[1,61]</annotation></semantics></math>,
+and lag 62 excludes it on 62 unless the block starts exactly there.</p>
+<p>The <a href="https://doi.org/10.1016/j.camwa.2011.11.006">known 196
+witness from Eliahou et al.</a> already attains 65. The result here is
+the universal upper bound, unique placement and all-extremizer count,
+not the construction of a longer unrestricted weak partition.</p>
+</body>
+</html>

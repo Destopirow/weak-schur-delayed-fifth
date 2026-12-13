@@ -1,0 +1,106 @@
+---
+title: "Sharp monochromatic progression and interval bounds in weak five-colourings of [196]"
+date: "2026-12-13"
+keywords: weak Schur number, monochromatic integer intervals, exact classification, prefix-delay, RUP
+---
+
+## Theorem
+
+A monochromatic interval of consecutive integers in any weak
+five-colouring of $[1,196]$ has length at most **65**. At equality
+the interval is exactly **$[70,134]$**, and its entire colour
+class is $[67,68]\cup[70,134]\cup\{136\}$. There are
+**2,306,640** such partitions up to colour permutation
+(**276,796,800** labelled colourings). The maximum length of a
+monochromatic arithmetic progression of any positive step is
+also **65**; the uniqueness claim is only for intervals.
+
+## Proof
+
+In a weak colouring, $d$ cannot have the colour of two sites
+$x,x+d$ of that colour unless $x=d$. Suppose that
+$I=[a,a+64]$ is monochromatic with label $c$. For $1\le d\le63$
+there are at least two choices for $x$ within $I$, at most one
+of which equals $d$, so no such $d$ has label $c$. At $d=64$
+there is a single pair with $x=a$. Thus 64 also excludes $c$
+unless $a=64$.
+
+We exhaust the exceptional case $a=64$ by normalizing the four
+other labels on $[1,63]$, using all weak Schur clauses on $[196]$,
+and requiring label 4 on $[64,128]$. The first certified RUP
+refutation rules this out. In every other case $[1,64]$ uses
+only the other four labels. A second RUP refutation excludes
+the fifth label appearing at 65; a [previously certified
+refutation](../../reconfiguration/closed-196-prefix/README.md)
+excludes it appearing at 66. Consequently the word is one of the
+classified length-196 delayed-fifth extremizers whose first 66
+sites use four colours. The label $c$ is their fifth colour.
+
+In that class, label 4 is allowed only on
+$[67,68]\cup[70,134]\cup\{136\}$ and is forced at $67,68,136$ by the exact site palettes. The
+only interval of length 65 in this set is $[70,134]$. Thus equality corresponds exactly to the
+maximum-size fifth class, of size 68. The independent-set and
+skeleton enumerations in the companion result both give
+2,306,640 for this count. In particular such a colouring exists.
+A longer interval would contain at least two length-65 intervals
+with different starting points, contradicting uniqueness.
+
+To replay the additional refutations, enumerate normalized
+weak four-colour prefixes of lengths 63 and 64. Each is split by
+its first 16 entries and all buckets are reunited as exact
+marginal palettes. The generated formulas have 980 variables
+and respectively 50,033 and 50,023 clauses, including the
+specified fifth-label units. Both RUP tapes are provided; the
+catalogue generation is independent of the proof-generation
+solver.
+
+## Maximizing over all progression steps
+
+A 66-term arithmetic progression inside $[1,196]$ has step at
+most 3. Step 1 has already been ruled out. If a step-2 progression
+is even, dividing by two gives a monochromatic interval
+$[a,a+65]$ in the weak colouring on $[1,98]$; then $a\le33$ and
+the distinct-addend triple $a,a+1,2a+1$ is inside that interval.
+If a step-2 progression is odd, none of its positive differences
+$2,4,\ldots,130$ can use its colour (the smaller progression
+term is odd and the difference even). This excludes that label
+on the first 65 even sites, contradicting the
+[exact 190 ceiling under that condition](../../parity/delayed-fifth-even/README.md).
+
+The only 66-term step-3 progression is $1,4,\ldots,196$.
+Write $c$ for its colour. All positive differences
+$3,6,\ldots,195$ avoid $c$ (each smaller progression term is
+$1$ modulo 3). The distinct sums of $1$ with
+$4,7,\ldots,193$ also avoid $c$ at $5,8,\ldots,194$.
+Let $W$ be the 65-letter word on the former list and $V$ the
+64-letter word on the latter. Form a new length-196 word
+$Wc^{67}V$. Its middle $c$-block occupies $[66,132]$ and
+is the only place where $c$ occurs. Sums of two distinct
+$W$-indices cannot reach the $V$-block and are valid inside
+$W$ by scaling. A $W$-index $i$ plus a $V$-index $132+j$
+can only land at $132+j+i$; the corresponding actual
+triple is $3i,5+3(j-1),5+3(j+i-1)$, with distinct addends,
+so it cannot be monochromatic. Sums of two $V$-indices exceed
+196, and sums of two distinct new $c$-positions exceed 132.
+This constructs a valid word whose first 65 sites avoid the
+fifth colour, but whose site 66 uses it, contradicting the
+[65-to-66 prefix rigidity](../../reconfiguration/closed-196-prefix/README.md).
+A block of length 65 was already witnessed. We make no
+classification claim for the non-unit-step progressions of
+length 65.
+
+## A separate consequence for larger intervals
+
+For $N\ge197$, a monochromatic interval of length 64 would
+exclude its label from all of $[1,62]$ by the same two-pair
+argument. The [certified $M(62)=196$ bound](../../README.md)
+then gives a contradiction. Thus any valid weak five-colouring
+of length at least 197 has no length-64 monochromatic block.
+Moreover a length-63 block, if any, must start at 62: the
+two-pair argument excludes its label on $[1,61]$, and lag 62
+excludes it on 62 unless the block starts exactly there.
+
+The [known 196 witness from Eliahou et al.](https://doi.org/10.1016/j.camwa.2011.11.006)
+already attains 65. The result here is the universal upper bound,
+unique placement and all-extremizer count, not the construction
+of a longer unrestricted weak partition.
