@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="dcterms.date" content="2026-12-13" />
+  <meta name="keywords" content="weak Schur number, odd runs, exact
+classification, parity projection, RUP proof" />
+  <title>The exact seven-run odd-subsequence threshold for weak five-colourings</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">The exact seven-run odd-subsequence threshold for weak
+five-colourings</h1>
+<p class="date">2026-12-13</p>
+</header>
+<h2 id="statement">Statement</h2>
+<p>A weak five-colouring of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mi>N</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[N]</annotation></semantics></math>
+has no monochromatic triple
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>,</mo><mi>y</mi><mo>,</mo><mi>x</mi><mo>+</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">x,y,x+y</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>&lt;</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">x&lt;y</annotation></semantics></math>.
+Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>O</mi><mi>i</mi></msub><mo>=</mo><mi>χ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>i</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">O_i=\chi(2i-1)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>W</mi><mi>j</mi></msub><mo>=</mo><mi>χ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>j</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">W_j=\chi(2j)</annotation></semantics></math>.
+The maximum
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+for which
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>O</mi><annotation encoding="application/x-tex">O</annotation></semantics></math>
+has at most seven runs (maximal constant-colour blocks) is
+<strong>170</strong>. There are exactly four odd templates and
+<strong>26,589,898</strong> full colourings up to colour permutation at
+this length. Even labelling (first occurrences along
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>)
+is used throughout, so the digits in the templates denote normalized
+labels, not fixed names.</p>
+<h2 id="exhaustive-projection">Exhaustive projection</h2>
+<p>Truncation cannot increase the run count. By the <a
+href="../odd-run-budgets/paper.md">preceding exact thresholds</a>, at
+170 and 171 it suffices to consider exactly seven odd runs. If the
+initial
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+runs end at odd index
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>,
+the prefix through actual integer
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>m</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">2m-1</annotation></semantics></math>
+has at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+runs. The earlier maxima therefore allow endpoint caps
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>67</mn><mo>,</mo><mn>67</mn><mo>,</mo><mn>67</mn><mo>,</mo><mn>76</mn><mo>,</mo><mn>79</mn><mo>,</mo><mn>82</mn></mrow><annotation encoding="application/x-tex">67,67,67,76,79,82</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>j</mi><mo>=</mo><mn>1</mn><mo>,</mo><mi>…</mi><mo>,</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">j=1,\ldots,6</annotation></semantics></math>
+(deliberately loose at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>j</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">j=2</annotation></semantics></math>).
+A stronger first-run cap is 34: 35 identical initial odds would forbid
+their label on even half-indices
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>
+through
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>68</mn><annotation encoding="application/x-tex">68</annotation></semantics></math>,
+using odd pairs at distinct positions. In particular that label could
+not appear by even index 67.</p>
+<p>Indeed
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>
+is itself a weak word and, using
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mi>…</mi><mo>,</mo><mi>W</mi><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>2</mn><mo>,</mo><mn>8</mn><mo>,</mo><mn>23</mn><mo>,</mo><mn>66</mn></mrow><annotation encoding="application/x-tex">WS(1),\ldots,WS(4)=2,8,23,66</annotation></semantics></math>,
+the first even appearances of labels
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>,</mo><mi>…</mi><mo>,</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">0,\ldots,4</annotation></semantics></math>
+occur by indices
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>9</mn><mo>,</mo><mn>24</mn><mo>,</mo><mn>67</mn></mrow><annotation encoding="application/x-tex">1,3,9,24,67</annotation></semantics></math>.
+A constant odd run of length
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">p+1</annotation></semantics></math>
+forbids its label on the first
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
+even sites by taking differences, so these same five indices are safe
+upper bounds for odd-run lengths of the respective labels. For any two
+odd sites
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>&lt;</mo><mi>j</mi></mrow><annotation encoding="application/x-tex">i&lt;j</annotation></semantics></math>
+of one label, forbid it at even indices
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>j</mi><mo>−</mo><mi>i</mi></mrow><annotation encoding="application/x-tex">j-i</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>+</mo><mi>j</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">i+j-1</annotation></semantics></math>,
+the latter only when in range. These restrictions are exactly the ones
+with two odd sites.</p>
+<p>The <a href="run-generator.cc">run generator</a> explores all allowed
+run lengths and colours, maintaining those masks and the run caps. An <a
+href="enumerate.cc">alternative position-by-position implementation</a>
+is supplied for a separate check. For early pruning, greedily choose the
+earliest permitted first even appearance of each label subject to strict
+order; if any exceeds its bound, later choices cannot fix it. At any
+position strictly before such an appearance, some preceding label must
+be available. Also every site must have a nonempty palette. All these
+tests are necessary for any valid completion and remain necessary after
+further bans are added.</p>
+<p>Earlier selector certificates prove certain masks impossible as
+constraints on the <strong>even word alone</strong>. A longer even word
+cannot contain any earlier mask on its prefix: truncation preserves weak
+colouring and the order and first-appearance deadlines, since the
+certified prefix extends past even site 67. Thus the generator uses the
+masks from lengths 153, 159 and 165 without assuming anything about the
+run count of the longer word’s odd prefix. There are 154,492 and 117,300
+odd candidates not yet eliminated at lengths 170 and 171
+respectively.</p>
+<p>The <a href="check_coverage.py">coverage checker</a> independently
+recomputes the masks directly from each pair of odd positions. Each
+candidate mask either contains one of the new exclusion masks (2,307 at
+170 and 1,644 at 171), or is one of the four explicitly witnessed masks
+at 170. There are no surviving masks at 171. Each exclusion uses a
+Boolean selector whose truth imposes its prescribed even bans. The base
+has exactly one label per even site, ordered first appearances and their
+deadlines, and all even-only weak Schur constraints. One clause requires
+some selector. A RUP refutation of this formula proves every exclusion
+independently of the odd word. The replay regenerates and checks both
+selector formulas and their proofs; explicit full witnesses are checked
+by direct enumeration of actual integer triples.</p>
+<h2 id="classification-at-170">Classification at 170</h2>
+<p>Start from the odd skeleton
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>4</mn><mn>34</mn></msup><msup><mn>2</mn><mn>9</mn></msup><msup><mn>3</mn><mn>24</mn></msup><msup><mn>2</mn><mn>9</mn></msup></mrow><annotation encoding="application/x-tex">4^{34}2^9 3^{24}2^9</annotation></semantics></math>.
+Number the four gaps <strong>after</strong> those four blocks
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">0,1,2,3</annotation></semantics></math>,
+from left to right. Insert a block
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>1</mn><mn>3</mn></msup><annotation encoding="application/x-tex">1^3</annotation></semantics></math>
+in three of the four gaps. The list below names the one gap left
+empty.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Gap left empty</th>
+<th style="text-align: right;">Compatible even words</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">18,065,268</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1,594,398</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">924,536</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">6,005,696</td>
+</tr>
+</tbody>
+</table>
+<p>The 34 leading 4-odds exclude 4 from the first 66 even indices, so
+each even word starts with one of the 29,931 normalized four-colour
+words of length 66 in the earlier <a
+href="../two-odd-colours/README.md">catalogue</a>. Extend them by
+exactly one site at a time through 85; when a new label is set at
+position
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>,
+each later sum with a distinct previous half-index of that label is
+forbidden. Two half-indices in the extension already sum out of range,
+so only the prefix can contribute to these new bans. Each state tracks
+the surviving templates independently and a complete even word
+contributes once for each such template. There are 18,862,467 distinct
+even words in the union and 462,268 in the intersection. Summing the
+four fibres gives 26,589,898 orbits; five labels are used, so multiply
+by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>!</mi><mo>=</mo><mn>120</mn></mrow><annotation encoding="application/x-tex">5!=120</annotation></semantics></math>
+for the labelled count.</p>
+<h2 id="scope-and-relation-to-earlier-work">Scope and relation to
+earlier work</h2>
+<p><a href="https://doi.org/10.1016/j.camwa.2011.11.006">Eliahou et
+al. (2012)</a> and <a href="https://arxiv.org/abs/2611.22032">Vicenzi et
+al. (2026)</a> use SAT in the study of weak Schur partitions. The
+present theorem concerns a cap on the number of maximal runs of the odd
+subsequence, not the unrestricted problem, the number of distinct odd
+labels, or a global symmetry constraint. We did not find the seven-run
+classification in the weak Schur literature consulted. No claim is made
+for the eight-run extremum.</p>
+</body>
+</html>
