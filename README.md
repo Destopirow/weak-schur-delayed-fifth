@@ -12,6 +12,8 @@ The [length-643 certificate](recursive/length-643/README.md) excludes all five-c
 
 ## A Closed Recoloring Component of 207-Element Weak Schur Partitions
 
+A separate [affine-fold exhaustion](reconfiguration/affine-folds/README.md) rules out length 208 for nonidentity affine-antipodal folds of the 207 component palettes, even allowing one arbitrary exception. The restricted maxima are exactly 201 without exceptions and 202 with one. This does not bound unrestricted WS(5).
+
 A companion result classifies the component containing both public 207-element seed colorings under valid single-position recoloring: **7,291,238,011,864** labeled colorings, **145 fixed positions**, and no extension from this component to 208. The component has diameter exactly 52; the [stronger separation result](reconfiguration/protected-blocks/README.md) shows that a coloring outside its orbit differs on at least 21 fixed positions under every global relabeling. [Technical note (PDF)](reconfiguration/note.pdf) · [Exact count and replay](reconfiguration/README.md).
 
 两份公开 207 染色之间可以合法地逐点换色，所在分量共有约 7.29 万亿个方案；但 145 处始终固定，整个分量都不能直接延拓到 208。
