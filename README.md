@@ -8,6 +8,8 @@ A weak Schur coloring forbids a monochromatic triple of distinct integers \(a,b,
 
 [Odd-subsequence structure](parity/seven-odd-runs/README.md): seven runs allow at most 170 sites; exactly four odd templates attain it.
 
+[Delayed-even extremizers](parity/even-prefix-equality/README.md): the 65-even and 66-even restrictions give exactly the same extremal family at 190.
+
 ## Unconditional upper bound: WS(5) ≤ 642
 
 The [length-643 certificate](recursive/length-643/README.md) excludes all five-colour weak Schur colourings of [1,643]. It was checked with both RUP/DRAT and LRAT, giving **207 ≤ WS(5) ≤ 642**. [Research preprint (PDF)](recursive/length-643/note.pdf) · [Prior recursive certificates](recursive/README.md). These bounds are unconditional and distinct from the delayed-fifth-colour theorem above.
