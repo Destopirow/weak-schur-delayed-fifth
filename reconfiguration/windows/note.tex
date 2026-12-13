@@ -15,7 +15,7 @@
 A known component of the single-position recoloring graph for five-color
 weak Schur partitions of $[207]$ has $7{,}291{,}238{,}011{,}864$ labeled vertices.
 Among valid colorings, it is recognized exactly by a fixed dictionary
-of $2{,}574$ length-eight words obtained from independent single-position projections.
+of $1{,}682$ length-seven words obtained from independent single-position projections.
 If the starting positions are distinguished modulo four, length-five words suffice.
 The tests recognize one component rather than all valid colorings of $[207]$.
 \end{abstract}
@@ -45,7 +45,7 @@ The product ignores correlations between positions: a dictionary entry
 need not occur as a window of a component vertex.
 
 \begin{theorem}
-For either $(m,w)=(1,8)$ or $(4,5)$, a valid labeled coloring of $[207]$
+For any of $(m,w)=(1,7)$, $(1,8)$, and $(4,5)$, a valid labeled coloring of $[207]$
 belongs to $\mathcal C$ if and only if it is accepted.
 \end{theorem}
 
@@ -62,14 +62,14 @@ to have a supporting box selector in each containing window. These extra
 clauses preserve intended assignments: one box containing the entire
 window already gives the required support.
 Finally require that at least one anchor disagree with its tabulated
-color. For both parameter pairs this formula has a checked RUP
+color. For all three parameter pairs this formula has a checked RUP
 refutation. Every valid coloring outside $\mathcal C$ disagrees
 with some anchor by the companion result, proving the converse.
 \end{proof}
 
 \begin{corollary}
-The maximum length of a valid coloring accepted by either test is 207.
-For either test, any hypothetical valid coloring of $[208]$ must have a
+The maximum length of a valid coloring accepted by any of these tests is 207.
+For each test, any hypothetical valid coloring of $[208]$ must have a
 window within its first 207 positions that is outside the dictionary for
 that window. This holds after any global relabeling.
 \end{corollary}
@@ -85,8 +85,8 @@ Without the weak Schur condition, count accepted words using length-$(w-1)$
 suffixes as states. At phase $r$, a dictionary word $p_1\ldots p_w$
 contributes a transition from $p_1\ldots p_{w-1}$ to $p_2\ldots p_w$.
 Initialize from the first window and count paths in phase order.
-The exact counts appear in the README; rounded, they are $5.11\times10^{59}$
-and $7.40\times10^{67}$ for the two tests, respectively.
+The exact counts appear in the README; rounded, they are $2.72\times10^{67}$,
+$5.11\times10^{59}$, and $7.40\times10^{67}$, in the order shown below.
 These counts greatly exceed the size of the legal component.
 
 \begin{center}
@@ -94,6 +94,7 @@ These counts greatly exceed the size of the legal component.
 \toprule
 $m$ & $w$ & Words by residue & CNF clauses & RUP additions\\
 \midrule
+1 & 7 & 1,682 & 336,924 & 144,128\\
 1 & 8 & 2,574 & 377,123 & 7,710\\
 4 & 5 & 115, 141, 162, 140 & 109,576 & 5,208\\
 \bottomrule
@@ -102,7 +103,8 @@ $m$ & $w$ & Words by residue & CNF clauses & RUP additions\\
 The CNF can be reconstructed in plain Python and the supplied RUP traces
 checked without the discovery solver. A separate encoder uses binary
 color exclusions and requires disagreement with some $D_i$, rather
-than just on anchors. Its independent refutations are also checked.
+than just on anchors. Its checked refutations provide a second proof
+for the eight-letter and phased five-letter cases.
 
 \paragraph{Previous work and limits.}
 Vicenzi et al.\ used interval domains and largely fixed or reflected
