@@ -20,6 +20,16 @@ The matching is {(7,47),(11,22),(13,26),(16,32),(17,41)}. There are **301,861,16
 
 The two counter implementations differ: [first80.py](first80.py) uses repeated global passes and smallest-domain branching, and [count.cc](count.cc) uses a queued local update and incidence-based branching. When no weak-sum constraint has a colour still common to all three domains, every remaining independent choice is valid and the number of leaves is the product of domain sizes. There is no SAT solver dependency.
 
+## How far the earliest geometry can extend
+
+Keeping those same three translates at their original absolute positions is possible up to length **121**, with **26,720** colourings up to relabeling. No such colouring exists at length 122, so the earliest geometry cannot appear at those positions in any length-207 or hypothetical length-208 colouring. This does not exclude a shifted, dilated, or different geometry.
+
+[Independent Python verifier](extension.py) and [121-element witness](witness121.txt):
+
+    python3 extension.py
+
+Colours of the original translates and of the smallest fresh difference remain normalized exactly as above. The verifier imposes all triples of the enlarged interval, propagates forced exclusions, branches on every remaining feasible colour at a selected site, and counts directly. It matches the separately implemented C++ search. Its output is 26,720 completions at 121 and zero at 122.
+
 ## Replay
 
     bash replay.sh
