@@ -10,4 +10,4 @@ cmp "$tmp/witness" witness-133.txt
 cat FORMULAS.sha256 | (cd "$tmp"; sha256sum -c)
 gzip -dc oddinterval98.rup.gz >"$tmp/proof.rup"
 "$checker" "$tmp/oddinterval98.cnf" "$tmp/proof.rup" -I -U | tee "$tmp/verification"
-grep -q '^s VERIFIED' "$tmp/verification"
+tr -d '\r' <"$tmp/verification" | grep -Fx 's VERIFIED' > /dev/null
