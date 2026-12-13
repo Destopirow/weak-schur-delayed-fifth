@@ -1,0 +1,127 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newcommand{\WS}{\mathrm{WS}}
+\title{Recursive Shift Certificates for $\WS(5)\leq645$}
+\author{Destopirow}
+\date{13 December 2026}
+\hypersetup{pdftitle={Recursive Shift Certificates for WS(5) at Most 645},pdfauthor={Destopirow},pdfkeywords={weak Schur number, WS(5), upper bound, 645, shifted intersections, recursive deficits, RUP}}
+\begin{document}
+\maketitle
+\begin{abstract}
+We strengthen an endpoint certificate for the five-color weak Schur
+number by propagating deficits through repeated shift intersections.
+Checked Boolean refutations rule out valid colorings of $[647]$ and
+$[646]$, giving the unconditional bound $\WS(5)\le645$.
+The method uses endpoint windows rather than a search over all
+646 positions.
+\end{abstract}
+
+\section{A recursive deficit rule}
+Write $B_0=2$ and $B_j=jB_{j-1}+2$. A valid weak Schur coloring
+$\chi$ of $[N]=\{1,\ldots,N\}$ forbids monochromatic $a+b=c$ for
+$1\le a<b$. We use the shifted-intersection lemma from
+\emph{The Five-Color Weak Schur Number Is at Most 649}:
+any finite set of positions satisfying $m$ distinct offset-color
+conditions has cardinality at most $B_{5-m}$.
+
+A pattern $P$ is a finite set of pairs $(i,c)$ of nonnegative
+offsets $i$ and distinct colors $c$, with distinct offsets and minimum
+offset zero. Put $w=\max_{(i,c)\in P}i$,
+\[
+ C(P)=\{1\le x\le N-w:\ \chi(x+i)=c\text{ for all }(i,c)\in P\},
+ \qquad
+ \lambda(P)=B_{5-|P|}-|C(P)| .
+\]
+The lemma ensures $\lambda(P)\ge0$. For any new offset $h$ different
+from all offsets already in $P$, suppose that
+$\chi(|h-i|)=c$ for every $(i,c)\in P$.
+We call this the test's color hypothesis. If $x\in C(P)$ and
+$x+h\in[N]$ has some old color $c$, then the two positions
+$x+i$ and $x+h$ and their gap $|h-i|$ have color $c$.
+The smaller position must equal the gap, forcing
+\[
+ x=|h-i|-\min(i,h).
+\]
+For each such feasible $x$ this yields an event consisting of the
+color facts of $P$ translated by $x$, and the additional color
+fact $\chi(x+h)=c$. For each $x\in[1,N-w]$ with $x+h\notin[N]$,
+there is a boundary event consisting only of the translated $P$.
+All events are written as sorted lists of site-color facts.
+Deduplicating identical lists never identifies two different $x$:
+within each event type the leftmost coordinate determines $x$,
+and the two types have different list lengths.
+
+For unused color $r$, let $P_r$ be the normalized pattern obtained
+by adjoining $(h,r)$ and subtracting its new minimum offset from
+every offset. Its positions correspond bijectively to the feasible
+members of $C(P)$ whose position $x+h$ has color $r$.
+If $e$ of the exceptional events hold, every $x$ in the other cases
+is counted by at least one event. It follows that
+\begin{equation}\label{eq:rec}
+ \lambda(P)\ge 2-e+\sum_{\text{unused }r}\lambda(P_r).
+\end{equation}
+If there are no unused colors, all positions are exceptional, and
+the same formula follows directly from $B_0=2$.
+
+\section{A finite certificate from the endpoints}
+For each pattern and each required threshold $j$, an auxiliary
+Boolean variable represents the statement $\lambda(P)\ge j$.
+In particular, the singleton pattern of color $c$ has
+$\lambda=130-|A_c|$ for its class $A_c$. The singleton thresholds
+are represented by deficit tokens, whose sum is at most $650-N$.
+The original endpoint rows from the preceding 647 note are included;
+their marks are the first two thresholds for the same two-offset
+patterns, not separately counted quantities.
+
+A recursive test records $P,h$, a subset $I$ of possible event
+indices, and a list of lower bounds $m_r$ for some unused colors.
+If its color hypothesis holds, every event outside $I$ is false,
+and each listed threshold $\lambda(P_r)\ge m_r$ holds, then
+\[
+ \lambda(P)\ \ge\ 2-|I|+\sum m_r .
+\]
+This follows from \eqref{eq:rec}, since at most $|I|$ distinct
+events can then hold and all omitted child deficits are nonnegative.
+Each test adds this implication as a single clause with auxiliary
+definitions. Event selectors only need to admit the truthful
+assignment; choosing those truth values and the true deficits
+extends any valid $[N]$ coloring to a satisfying Boolean assignment.
+As in the preceding note, colors are renamed by order of first
+occurrence, with no restriction on the underlying coloring.
+
+The manifests provide the tested patterns and event indices.
+Only positions in the first $2L$ and last $L$ entries are queried.
+For both instances the generator verifies that every queried site
+lies in the designated endpoint windows. The following are
+unsatisfiable, with checked RUP refutations:
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$N$ & $L$ & Improved pair tests & Recursive tests & Core RUP additions\\
+\midrule
+647 & 25 & 82 & 1,773 & 1,017\\
+646 & 30 & 479 & 5,396 & 7,163\\
+\bottomrule
+\end{tabular}
+\end{center}
+An independent emitter rederived the events by scanning their
+possible positions, used a fresh Boolean encoding, and also produced
+checked refutations for both inputs.
+
+\begin{theorem}
+The five-color weak Schur number satisfies $207\le\WS(5)\le645$.
+\end{theorem}
+\begin{proof}
+A valid coloring of $[646]$ would satisfy its displayed endpoint
+instance, contradicting the refutation. A longer coloring would
+restrict to one of $[646]$. The lower bound follows from the 207-element
+colorings of Rowley and Vicenzi et al.\ (\href{https://arxiv.org/abs/2611.22032}{arXiv:2611.22032}).
+\end{proof}
+\paragraph{Research disclosure.}
+GPT-6.3 Astra developed the recursive endpoint tests and certificates
+during a project facilitated by Destopirow. The reduction and
+refutations were independently checked by a second assistant.
+\end{document}

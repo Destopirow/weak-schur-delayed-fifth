@@ -2,13 +2,13 @@
 
 **If the first 62 integers use at most four colors, a weak Schur partition into five colors has length at most 196. The bound is attained.**
 
-A weak Schur coloring forbids a monochromatic triple of distinct integers \(a,b,a+b\), with \(a<b\). The hypothesis concerns only the first use of the fifth color. The rest of the coloring is not prescribed. This is a restricted exact maximum, not a solution of the unrestricted five-color weak Schur number \(WS(5)\). The independently checked current bounds are \(207\leq WS(5)\leq647\).
+A weak Schur coloring forbids a monochromatic triple of distinct integers \(a,b,a+b\), with \(a<b\). The hypothesis concerns only the first use of the fifth color. The rest of the coloring is not prescribed. This is a restricted exact maximum, not a solution of the unrestricted five-color weak Schur number \(WS(5)\). The independently checked current bounds are \(207\leq WS(5)\leq645\).
 
 [Paper (PDF)](paper.pdf) · [LaTeX source](paper.tex) · [196 witness](witnesses/eliahou-et-al-196.json)
 
-## Unconditional upper bound: WS(5) ≤ 647
+## Unconditional upper bound: WS(5) ≤ 645
 
-The [pure mathematical note](upper-bound/note.pdf), *The Five-Color Weak Schur Number Is at Most 649*, excludes 650. The [computational certificate](upper-bound/computational.md), *A Boundary Certificate for WS(5) at Most 647*, excludes 649 and 648 and has been independently reproduced. See the [full computational proof (PDF)](upper-bound/computational.pdf). This is distinct from the delayed-fifth-color theorem above.
+The [recursive shift certificates](recursive/README.md) now rule out lengths 647 and 646, giving the checked bound **207 ≤ WS(5) ≤ 645**. [Recursive-bound paper (PDF)](upper-bound/recursive.pdf). The preceding [computational certificate](upper-bound/computational.md) gave 647, and the [elementary paper](upper-bound/note.pdf) gives 649. All three are unconditional and distinct from the delayed-fifth-color theorem above.
 
 ## A Closed Recoloring Component of 207-Element Weak Schur Partitions
 

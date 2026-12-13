@@ -1,6 +1,6 @@
 # A Boundary Certificate for WS(5) at Most 647
 
-**207 ≤ WS(5) ≤ 647.** This is an unconditional, computer-assisted upper bound. The number 647 is an upper bound, not a claimed construction or exact value. The [separate elementary proof](note.pdf) gives 649.
+**207 ≤ WS(5) ≤ 647.** A subsequent [recursive certificate](../recursive/README.md) gives **WS(5) ≤ 645**. The 647 result in this note is an unconditional, computer-assisted upper bound. The number 647 is an upper bound, not a claimed construction or exact value. The [separate elementary proof](note.pdf) gives 649.
 
 [Paper and counting argument (PDF)](computational.pdf) · [LaTeX source](computational.tex)
 
