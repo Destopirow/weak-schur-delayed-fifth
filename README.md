@@ -30,6 +30,8 @@ The [first perfect old-colour matching](difference-exceptions/first-perfect-matc
 
 The [matching-four exclusion](difference-exceptions/matching-four-300/README.md) shows that through length 300, ten common starts of three differently colored shifts outside the two known shapes must contain five disjoint old-color edges. This applies to a hypothetical length-208 coloring without assuming it exists.
 
+The [perfect-matching extension profile](difference-exceptions/perfect-matching-horizon/README.md) gives exact maxima 121 and 144 for early fixed positions. In any valid coloring of length at least 145, three differently colored translates of ten starts supported in the first 125 positions must have one of the two known shapes. In particular this constrains a hypothetical length-208 coloring; it does not settle its existence.
+
 The [two-block rigidity theorem](reconfiguration/anchor-blocks/README.md) shows that a hypothetical length-208 coloring can keep at most one of the five fixed-coordinate color blocks monochromatic, and [any two blocks together must have at least two off-majority positions](reconfiguration/anchor-blocks/one-exception/README.md).
 
 The [stronger two-block test](reconfiguration/protected-blocks/README.md) allows one exception in each of the two blocks. A possible 208 coloring therefore has at least four blocks with two or more off-majority positions each.
