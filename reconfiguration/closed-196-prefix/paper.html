@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="dcterms.date" content="2026-12-13" />
+  <meta name="keywords" content="weak Schur number, closed recolouring
+component, delayed fifth colour, exact enumeration, size
+distributions" />
+  <title>Delayed fifth colours at length 196: a closed component and its exact census</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Delayed fifth colours at length 196: a closed
+component and its exact census</h1>
+<p class="date">2026-12-13</p>
+</header>
+<p>A weak colouring has no monochromatic triple
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>,</mo><mi>y</mi><mo>,</mo><mi>x</mi><mo>+</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">x,y,x+y</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>&lt;</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">x&lt;y</annotation></semantics></math>.
+Write
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>p</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">M(p)</annotation></semantics></math>
+for the maximum length of a weak five-colouring using at most four
+colours on the first
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
+<strong>integers</strong>, not on the even subsequence. The <a
+href="../../README.md">restricted upper bound at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>62</mn></mrow><annotation encoding="application/x-tex">p=62</annotation></semantics></math></a>
+and the 196 construction of <a
+href="https://doi.org/10.1016/j.camwa.2011.11.006">Eliahou et al.</a>
+imply
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>65</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>M</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>66</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>196</mn></mrow><annotation encoding="application/x-tex">M(65)=M(66)=196</annotation></semantics></math>.</p>
+<p><strong>Theorem.</strong> The two extremal families at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>65</mn><mo>,</mo><mn>66</mn></mrow><annotation encoding="application/x-tex">p=65,66</annotation></semantics></math>
+are identical. After labelling by first appearance, they contain exactly
+<strong>5,811,834,458,136,097,782</strong> words. In the graph of all
+valid length-196 words on fixed labels, with legal single-position
+changes as edges, this normalized family is one full connected
+component. The 120 label permutations give 120 disjoint copies, for
+<strong>697,420,134,976,331,733,840</strong> labelled words in this
+family.</p>
+<h2 id="certified-domains-and-skeletons">Certified domains and
+skeletons</h2>
+<p>The first-65 four-colour catalogue supplies necessary site palettes.
+Normalize its labels by first appearance. Starting from ordinary weak
+clauses on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>196</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[196]</annotation></semantics></math>,
+impose those palettes and normalizations and require label 4 at 66. The
+supplied RUP refutation excludes that branch, proving equality of the
+two families. Hence label 4 starts at 67, since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>66</mn></mrow><annotation encoding="application/x-tex">WS(4)=66</annotation></semantics></math>.
+Another refutation shows that from 135 through 196 label 4 occurs at 136
+only. Thus 69 has an old label by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>67</mn><mo>+</mo><mn>69</mn><mo>=</mo><mn>136</mn></mrow><annotation encoding="application/x-tex">67+69=136</annotation></semantics></math>.
+The sites 69 and 135 are both label 0 in the normalized
+classification.</p>
+<p>For completeness, write
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>=</mo><mi>χ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mi>…</mi><mo>,</mo><mi>χ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>66</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">W=\chi(1),\ldots,\chi(66)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mi>χ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>137</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mi>…</mi><mo>,</mo><mi>χ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>196</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">V=\chi(137),\ldots,\chi(196)</annotation></semantics></math>,
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mi>χ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>69</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">a=\chi(69)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mi>χ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>135</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">b=\chi(135)</annotation></semantics></math>.
+The 60-letter word
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math>
+is a distance code against
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>:
+two entries of the same old label at lag
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>
+forbid that label at index
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>
+in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>.
+Among the 32,714,496 compatible pairs
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>,</mo><mi>V</mi></mrow><annotation encoding="application/x-tex">W,V</annotation></semantics></math>,
+impose in addition: no
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>W</mi><mi>i</mi></msub><mo>=</mo><msub><mi>W</mi><mrow><mn>69</mn><mo>−</mo><mi>i</mi></mrow></msub><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">W_i=W_{69-i}=a</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>≤</mo><mi>i</mi><mo>≤</mo><mn>34</mn></mrow><annotation encoding="application/x-tex">3\le i\le34</annotation></semantics></math>;
+no
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>s</mi></msub><mo>=</mo><msub><mi>W</mi><mrow><mi>s</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">V_s=W_{s+1}=b</annotation></semantics></math>;
+and not
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mi>b</mi><mo>=</mo><msub><mi>W</mi><mn>66</mn></msub></mrow><annotation encoding="application/x-tex">a=b=W_{66}</annotation></semantics></math>.
+These are exactly the remaining old-label tests after resetting 68 and
+70 through 134 to 4. The resulting 4-set
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">[</mo><mn>67</mn><mo>,</mo><mn>68</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>∪</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>70</mn><mo>,</mo><mn>134</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>∪</mo><mo stretchy="false" form="prefix">{</mo><mn>136</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">[67,68]\cup[70,134]\cup\{136\}</annotation></semantics></math>
+is weakly sum-free and is the pattern of the known 196 witness. The
+exhaustive <a href="structure.py">checker</a> leaves exactly 2,306,640
+reset skeletons, all with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mi>b</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=b=0</annotation></semantics></math>,
+from 3,153 prefixes and 1,204 tails.</p>
+<p>A third RUP refutation additionally checks the complete set of
+site-label palettes at 196: append one clause asserting that some site
+uses a label outside its listed palette, and refute. The 83 direct
+witnesses realize every allowed site-label pair, proving the palette
+list exact. A site palette is only a marginal, not a claim that
+arbitrary choices of its entries combine freely.</p>
+<h2 id="connectivity-and-closure">Connectivity and closure</h2>
+<p>From any word, replacing 68 and 70 through 134 by 4 one at a time is
+legal because the union of all potentially 4-labelled sites is contained
+in the known weakly sum-free 4-set. For the resulting skeletons there
+are 28 nonsingleton sites. At each step choose a safe label for every
+site that has one: no arithmetic triple with that site has both other
+palettes containing the proposed label. The checker finds three layers
+of sizes 24, 2 and 2. Shrinking palettes cannot spoil safety, so the
+updates can be made individually and every skeleton reaches the same
+word.</p>
+<p>The normalized copies cannot merge: every old label is fixed at at
+least two prefix sites across the normalized family, so a one-site
+recolouring of a word which still has the prefix restriction cannot
+change its normalization. The only possible exit now is to put label 4
+at a site
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>,</mo><mn>66</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">h\in[1,66]</annotation></semantics></math>.
+But for every such
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>,
+two sites above 66 carrying label 4 already differ by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>.
+This follows by propagating pairs of fixed old sites. The forced 4-sites
+cover all differences except
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>23</mn><mo>,</mo><mn>24</mn><mo>,</mo><mn>25</mn><mo>,</mo><mn>31</mn><mo>,</mo><mn>36</mn><mo>,</mo><mn>37</mn><mo>,</mo><mn>38</mn><mo>,</mo><mn>39</mn></mrow><annotation encoding="application/x-tex">23,24,25,31,36,37,38,39</annotation></semantics></math>;
+for each of those eight, a complete check of at most three additional
+sites proves the same fact. Thus none of the putative outgoing
+single-position changes is legal, including into the unrestricted
+graph.</p>
+<h2 id="counting-and-distances">Counting and distances</h2>
+<p>From the exact full palettes (125 fixed positions), safely fixing 66
+of 71 variable sites leaves only positions 50, 56, 53, 196 and 193. The
+valid five-tuples in these positions, in path order, are
+<code>00110, 02110, 02100, 02101, 02001, 12001</code>. To count the
+fibre for each tuple, create one vertex for each nondefault choice at
+the other variable sites. Two choices at one site conflict. Each
+arithmetic triple forbids a set of at most three choices; a default is
+safe against all original palettes, so a triple involving a default is
+never monochromatic. Remove individually banned choices. Each valid word
+is uniquely an independent set in its tuple’s conflict hypergraph.
+Branch by excluding a vertex or including it and enforcing the resulting
+smaller forbidden sets. The recursion factors disconnected components
+and tracks the full cache keys. The set sizes sum to the count in the
+theorem.</p>
+<p>The six default words form an isometric six-vertex path. To reach its
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>-th
+vertex from a word over its
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>-th
+tuple, reset the nondefault ordinary choices first and then follow the
+path. These changes attain the Hamming lower bound: the ordinary
+nondefault count plus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">|</mo><mi>i</mi><mo>−</mo><mi>j</mi><mo stretchy="true" form="postfix">|</mo></mrow><annotation encoding="application/x-tex">|i-j|</annotation></semantics></math>.
+The six eccentricities in path order are 46, 45, 45, 46, 47 and 48.</p>
+<p>Weighting a vertex by its change to the count of any one label gives
+the exact colour-class size distributions. For normalized colours 0
+through 4 the complete size intervals are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">[</mo><mn>17</mn><mo>,</mo><mn>34</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>,</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>24</mn><mo>,</mo><mn>43</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>,</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>32</mn><mo>,</mo><mn>46</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>,</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>38</mn><mo>,</mo><mn>56</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>,</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>38</mn><mo>,</mo><mn>68</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">[17,34],[24,43],[32,46],[38,56],[38,68]</annotation></semantics></math>.
+The maximum fifth-class size 68 occurs on all and only the 2,306,640
+reset skeletons, supplying a check relating the two enumerations. The <a
+href="data/distributions.json">full tables</a> also give every distance
+distribution from the six path vertices.</p>
+<h2 id="relation-to-prior-work">Relation to prior work</h2>
+<p>Eliahou et al. supply the 196 witness and show that fixing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>67</mn><mo>,</mo><mn>134</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[67,134]</annotation></semantics></math>
+as one colour permits length only 194. That fixed-block statement is
+equivalent to the four-colour distance-code maximum of 60 used here; we
+do not claim it as new. <a
+href="https://math.colgate.edu/~integers/r39/r39.pdf">Rafilipojaona’s
+special partitions</a> impose different conditions; their census is not
+a census of all ordinary delayed-fifth colourings. Here the new scope is
+classification, exact counting and one-site closure for <em>all</em>
+196-site words under the stated prefix restriction, not a new length-196
+construction or an upper bound on unrestricted
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">WS(5)</annotation></semantics></math>.</p>
+</body>
+</html>

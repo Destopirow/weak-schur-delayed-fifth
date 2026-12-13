@@ -1,5 +1,7 @@
 # A closed recoloring component of 207-element weak Schur partitions
 
+[Related result: complete closed component at length 196](closed-196-prefix/README.md), under a delayed-fifth prefix restriction.
+
 See also the [affine-antipodal fold exhaustion](affine-folds/README.md): exact limits on constructing new words from these palettes with nonidentity affine reindexing over moduli 208–415, allowing both sign lifts and optionally one unrestricted site.
 
 The two public five-color weak Schur colorings of [1,207] by Fred Rowley and by Vicenzi et al. lie in the same connected component under single-position recoloring. With labeled colors, that component has **7,291,238,011,864** colorings. All share **145 fixed positions**. None extends to a valid coloring of [1,208] by appending one color. The component has **diameter exactly 52**. Any valid coloring outside the orbit now disagrees on at least **21** of its fixed positions under every global renaming; see the [strengthened proof](protected-blocks/README.md).

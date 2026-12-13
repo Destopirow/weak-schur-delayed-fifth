@@ -10,6 +10,8 @@ A weak Schur coloring forbids a monochromatic triple of distinct integers \(a,b,
 
 [Delayed-even extremizers](parity/even-prefix-equality/README.md): the 65-even and 66-even restrictions give exactly the same extremal family at 190.
 
+[The delayed-fifth component at length 196](reconfiguration/closed-196-prefix/README.md): a complete restricted classification, exact census, and proof that no legal one-site recolouring leaves the component.
+
 ## Unconditional upper bound: WS(5) ≤ 642
 
 The [length-643 certificate](recursive/length-643/README.md) excludes all five-colour weak Schur colourings of [1,643]. It was checked with both RUP/DRAT and LRAT, giving **207 ≤ WS(5) ≤ 642**. [Research preprint (PDF)](recursive/length-643/note.pdf) · [Prior recursive certificates](recursive/README.md). These bounds are unconditional and distinct from the delayed-fifth-colour theorem above.
