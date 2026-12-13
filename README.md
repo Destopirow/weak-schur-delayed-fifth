@@ -26,6 +26,8 @@ The [small difference-set rigidity results](difference-rigidity/README.md) class
 
 The [two-exception theorem](difference-exceptions/README.md) proves that eleven points need at least three pairs outside two fresh weakly sum-free difference palettes. It classifies all ten-point cases with two exceptional pairs, including the only possible three-shift shape, with a verified interval witness.
 
+The [first perfect old-colour matching](difference-exceptions/first-perfect-matching/README.md) occurs at length 80 in a unique three-shift geometry, with 301,861,160 colourings up to relabeling. It is a local structure result, not a change to the numerical bounds on WS(5).
+
 The [two-block rigidity theorem](reconfiguration/anchor-blocks/README.md) shows that a hypothetical length-208 coloring can keep at most one of the five fixed-coordinate color blocks monochromatic, and [any two blocks together must have at least two off-majority positions](reconfiguration/anchor-blocks/one-exception/README.md).
 
 The [stronger two-block test](reconfiguration/protected-blocks/README.md) allows one exception in each of the two blocks. A possible 208 coloring therefore has at least four blocks with two or more off-majority positions each.
