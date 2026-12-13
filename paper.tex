@@ -14,7 +14,7 @@
 \begin{abstract}
 Consider weak Schur colorings of an initial interval in at most five colors,
 where a monochromatic equation $a+b=c$ is forbidden only when $a<b$.
-If the first 63 integers use at most four colors, the largest possible interval
+If the first 62 integers use at most four colors, the largest possible interval
 has length 196. The lower bound is the 196-element partition of
 Eliahou, Mar\'in, Revuelta, and Sanz. The upper bound
 comes from an exhaustive, symmetry-reduced enumeration of four-color
@@ -32,14 +32,14 @@ The prefix property is independent of color labels. At sizes beyond $\WS(4)=66$,
 it asks that the fifth color first occur after position $p$.
 
 \begin{theorem}\label{thm:main}
-$\W{p}=196$ for $63\leq p\leq66$. In particular, every weakly sum-free
+$\W{p}=196$ for $62\leq p\leq66$. In particular, every weakly sum-free
 five-coloring of $[197]$ or a longer initial interval uses all five colors in
-its first 63 positions.
+its first 62 positions.
 \end{theorem}
 The explicit construction of \cite[Theorem~2.1]{eliahou} proves the lower
 bound throughout this range: its fifth set has minimum 67.
 For the upper bound it suffices to exclude length 197, since a longer coloring
-would restrict to one of length 197. It suffices to exclude $p=63$,
+would restrict to one of length 197. It suffices to exclude $p=62$,
 since increasing $p$ only strengthens the constraint.
 
 \paragraph{Prior results.}
@@ -80,6 +80,8 @@ ways to compute forbidden positions; they agree on the counts and masks.
 \toprule
 Prefix length & Orbits & Grouping length & Groups \\
 \midrule
+62 & 47,396,452 & 8 & 14 \\
+62 & 47,396,452 & 16 & 51 \\
 63 & 12,704,651 & 8 & 9 \\
 63 & 12,704,651 & 16 & 35 \\
 64 & 4,034,838 & 0 & 1 \\
@@ -91,7 +93,7 @@ Prefix length & Orbits & Grouping length & Groups \\
 
 \section{From a prefix group to a finite certificate}
 For a group $G$ of canonical prefixes, let $M_G(i)$ be the set of
-colors seen at position $i$ among its members. For two difficult groups
+colors seen at position $i$ among its members. For difficult groups
 we also record the absent ordered pairs of assignments at $i<j$.
 The Boolean variable $v_{i,c}$ says that position $i$ has color $c$.
 The base formula has one at-least-one clause and ten pairwise exclusion clauses
@@ -118,6 +120,30 @@ at position 11 is also refuted without constraining position 64. In the other re
 there are eight groups by their first sixteen positions. Six are refuted without constraining position 64; the last two use the binary exclusions from the
 enumerated pairs and the consequence that position 64 has the fifth color.
 Together these cases cover the full $p=63$ catalogue.
+
+
+Finally the $p=62$ catalogue has fourteen eight-position groups. Thirteen
+are excluded without an extra condition on position 63. The remaining
+group, with first eight colors \texttt{11212221}, has fifteen
+sixteen-position refinements. For each it suffices to test the fifth color
+at position 63: otherwise $p=63$ would already exclude the coloring.
+Ten refinements use only the ordinary prefix pair exclusions. The other
+five also use the following look-ahead exclusions.
+
+For each individual four-color prefix, a later position cannot receive
+a given prefix color if it is the sum of two distinct prefix positions
+of that color. A later position disallowed in all four colors must have
+the fifth color. Add position 63 (the known first occurrence) to the
+set of forced fifth-color positions. The sum of any two distinct
+members cannot use the fifth color. These two tests for forbidden
+later colors are evaluated on each complete enumerated prefix.
+For a group of prefixes and an association $(i,c)$ in the prefix, if
+no prefix in the group with $\chi(i)=c$ survives this test at $(j,d)$,
+the conjunction of $\chi(i)=c$ and $\chi(j)=d$ is impossible.
+We add only these necessary binary exclusions. The independent
+implementation reproduced all such clauses used in the five refinements.
+The 28 length-62 branches and the 18 preliminary branches cover all
+possibilities; the accompanying manifests distinguish the assumptions.
 
 \paragraph{Replay and scope.}
 The accompanying code checks the length-196 witness, enumerates the prefixes,

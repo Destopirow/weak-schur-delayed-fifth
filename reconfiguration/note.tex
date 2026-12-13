@@ -14,7 +14,7 @@ The two public five-color weak Schur partitions of $[207]$ by Rowley and by
 Vicenzi et al.\ lie in one component of the single-position recoloring graph.
 This component has exactly $7{,}291{,}238{,}011{,}864$ labeled colorings.
 It consists of all valid colorings with a specified set of 145 fixed positions.
-No coloring in the component can be extended to $[208]$.
+The component has diameter exactly 52. Every coloring outside it differs at least 13 times on the 145 fixed positions. No coloring in the component extends to $[208]$.
 We give a reproducible closure, normalization, and counting certificate.
 The unrestricted question of a five-color weak Schur partition of $[208]$ is unaffected.
 \end{abstract}
@@ -138,6 +138,68 @@ $(3,2)$ & $1{,}287{,}811{,}818{,}152$ & 29 & 2,089\\
 The center with pair $(2,2)$ has eccentricity 32, whereas the center
 with pair $(2,3)$ has eccentricity 31. By routing through the latter,
 the diameter of the whole component is at most 62.
+
+
+\section{Exact diameter}
+A pair in the certified component differs at 52 positions. The supplied
+52-step path changes each differing position once, so the pair is at
+graph distance exactly 52. For the upper bound, the following finite
+certificate covers all pairs, not just those near the displayed centers.
+
+For endpoints $A,B$, write $h$ for their Hamming distance and $k$ for the
+number of switches between the two nonpreferred colors 2 and 3 among the
+first 60 movable positions. Any pair is joined by a path of length $h+k$:
+first clear the switches to their safe colors and perform moves whose
+target is safe, then change the special pair, then perform the remaining
+moves. The only forbidden assignment involving both special positions
+192 and 204 is their joint color 3, because their difference is the
+fixed position 12 of color 3. The special pair can therefore move along
+\((2,3)\text{ -- }(2,2)\text{ -- }(3,2)\) in the middle. All other
+positions in that phase either hold a common endpoint color or a universally
+safe color. Hence every other mixed forbidden edge is excluded by one of
+the two endpoint colorings.
+
+A path template consists of a set $K$ of possible temporary safe
+positions and a linear order $O$ on the other 2-to-3 switch
+positions and the two special positions. For a particular pair of
+endpoints, only members of $K$ that really switch from one nonpreferred
+color to the other go through their safe colors. A non-switching member of
+$K$ is handled normally: it stays fixed, moves early into its safe
+color, or moves late out of it. After the early phase, the remaining
+switches and the special pair follow $O$; late moves go to their
+final colors. A successful template uses at most $h+|K|$ steps.
+
+During the middle phase a forbidden projected edge can appear only with
+some positions leaving its forbidden color (set $S$), some entering it
+(set $J$), and the others holding that color in both endpoints. Here
+$S$ and $J$ are both nonempty; otherwise one endpoint or its safe-color
+modification would already violate the edge. A temporary safe move
+removes any pattern that uses it among $S\cup J$. All remaining
+patterns are dangerous exactly when every member of $J$ precedes
+every member of $S$ in $O$. This gives a finite disjunction for template
+failure: either $h+|K|>52$ or one such dangerous pattern occurs.
+
+For each of the six unordered pairs of special layers, the Boolean
+formula asserts valid endpoints, $h+k\geq53$, and failure of every
+uploaded template for the layer pair. Each real counterexample to a
+diameter of 52 extends to a satisfying assignment by giving the
+agreement, active-color, pattern, and counting auxiliaries their
+intended values; a full converse for arbitrary auxiliary assignments
+is unnecessary. The template counts for layers $22/22$, $22/23$,
+$22/32$, $23/23$, $23/32$, and $32/32$ are $0,40,7,30,125,4$.
+The six independently reconstructed formulas have checked RUP
+refutations. This proves the upper bound and hence equality.
+
+\section{An anchor-distance barrier}
+For an arbitrary valid 207-coloring, test whether it disagrees with $F$
+on at least one and at most twelve anchors. The formula is the original
+weak Schur formula on all 207 positions with these two cardinality
+constraints; it uses neither the assumption that the coloring is in the
+component nor the component's restricted domains. A checked RUP
+refutation proves that every other component differs on at least 13
+of the 145 anchors. Any valid coloring of \([208]\), if one exists,
+has its restriction to \([207]\) outside the displayed component, so
+it must also meet that anchor-distance lower bound.
 
 \paragraph{Research and reproducibility.}
 GPT-6.3 Astra found the component. A separately implemented Boolean encoding

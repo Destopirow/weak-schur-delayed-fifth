@@ -24,7 +24,8 @@ def main():
     with tempfile.TemporaryDirectory() as root:
         tmp=Path(root)
         subprocess.check_call([os.environ.get('CXX','g++'),'-O3','-std=c++17','src/catalog.cc','-o',str(tmp/'catalog')])
-        cases=[q for p in (64,63) for q in collect(tmp,p)]
+        subprocess.check_call([os.environ.get('CXX','g++'),'-O3','-std=c++17','src/look.cc','-o',str(tmp/'look')])
+        cases=[q for p in (64,63,62) for q in collect(tmp,p)]
         selected=[q for q in cases if not a.case or q[0]==a.case]
         if not selected:raise ValueError('unknown case: '+a.case)
         for name,mask,pairs,exact in selected:

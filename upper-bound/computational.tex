@@ -1,0 +1,117 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newcommand{\WS}{\mathrm{WS}}
+\title{A Boundary Certificate for $\WS(5)\leq 647$}
+\author{Destopirow}
+\date{13 December 2026}
+\hypersetup{pdftitle={A Boundary Certificate for WS(5) at Most 647},pdfauthor={Destopirow},pdfkeywords={weak Schur number, WS(5), upper bound, 647, boundary certificate, RUP}}
+\begin{document}
+\maketitle
+\begin{abstract}
+We rule out valid five-color weak Schur colorings of $[648]$ by combining
+a shift-intersection bound with finite, checkable constraints at the
+ends of the interval. The preceding elementary proof gives
+$\WS(5)\le649$; the new unconditional bound $\WS(5)\le647$ is
+computer-assisted. The exact value remains unknown.
+\end{abstract}
+
+\section{Counting the deficit in a shift}
+A weak Schur coloring forbids monochromatic $x+y=z$ only for $x<y$.
+We use the shifted-intersection lemma in the companion note
+\emph{The Five-Color Weak Schur Number Is at Most 649}.
+With one, two, or three distinct prescribed offset colors, an integer
+set has size at most 130, 32, or 10, respectively. Offsets need not
+satisfy pairwise compatibility.
+
+Suppose $\chi$ colors $[N]$, with color classes $A_c$, and put
+$D_c=130-|A_c|\geq0$. Then $\sum_cD_c=650-N$. Choose a positive
+shift $d$ with color $c=\chi(d)$. The forward row records
+\[
+ P_r=\{x:\ \chi(x)=c,\ \chi(x+d)=r\}\quad(r\ne c)
+\]
+and the backward row exchanges the roles of $c$ and $r$.
+Here $1\le x\le N-d$. Write $w_c$ for the number of entries
+of color $c$ in the last $d$ positions (forward) or first $d$
+positions (backward), and put $\beta=w_c+[\chi(2d)=c]$.
+The same-color part of either row consists of just $x=d$ if
+$\chi(2d)=c$, and otherwise is empty: $x$, $d$ and $x+d$ have
+color $c$, forcing $x=d$.
+The four off-diagonal groups therefore satisfy
+\begin{equation}\label{eq:row}
+ \sum_{r\ne c}(32-|P_r|)=\beta+D_c-2 .
+\end{equation}
+Every summand on the left is nonnegative.
+
+\section{Bounding a row entry using a third position}
+Write $(u,v)$ for the ordered colors defining $P_r$, so
+$(u,v)=(c,r)$ or $(r,c)$. Let $h\notin\{0,d\}$ be an integer such that
+$\chi(|h|)=u$ and $\chi(|h-d|)=v$.
+For $x\in P_r$, examine $\chi(x+h)$ when $x+h\in[N]$.
+Its color can be $u$ or $v$ only in the respective equality cases
+\[
+ x=|h|-\min(0,h),\qquad x=|h-d|-\min(d,h).
+\]
+For example, if $h<0$, equality for $u$ means $x+h=-h$.
+These are the exceptional cases where the corresponding
+same-colored sum has equal addends. Let $e$ count the entries of $P_r$
+in the union of these two candidate positions and the positions
+with $x+h\notin[N]$. The other three colors can contribute at most
+10 entries each, by the three-distinct-offset version of the lemma.
+Thus $|P_r|\leq30+e$.
+
+We use two Boolean marks per row entry to denote
+$\min(2,32-|P_r|)$. They can be set truthfully, and every test above
+implies that the number of its marks plus $e$ is at least 2. In each row,
+the total number of marks is at most $\beta+D_c-2$, by \eqref{eq:row}.
+Distinct tests of one row entry share the same two marks; a deficit is
+not charged twice. The Boolean formula only needs to be a consequence
+of a real coloring. Its auxiliary bits need not determine genuine
+class sizes in every satisfying assignment.
+
+\section{Certificate}
+For each $N$ below, the endpoint variable set consists of the
+first $2L$ and last $L$ positions. We use the usual exactly-one
+constraints and only weak Schur triples entirely in those positions.
+Labels are in order of first occurrence, without loss of generality.
+The two anchor gaps in a test lie in $[L]$. Its possible exception
+positions $x$ and $x+d$ lie in the indicated endpoint windows.
+Deficit bits are nonnegative and their sum is constrained to be at
+most $650-N$; an actual coloring can set them to give its true deficits.
+The manifests specify which tests to include. The following
+formulas are unsatisfiable:
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+$N$ & $L$ & Tests & Core RUP additions\\
+\midrule
+649 & 16 & 696 & 69\\
+648 & 30 & 5,515 & 934\\
+\bottomrule
+\end{tabular}
+\end{center}
+The second row alone proves $\WS(5)\leq647$ by restriction;
+the first row records a smaller intermediate certificate.
+The pure Python generator rebuilds the formulas from the two
+manifests. The proof files use reverse unit propagation (RUP);
+a separate checker enforces that format. A second implementation with
+independent variable allocation, cardinality encoding and Boolean
+solver reproduced both contradictions.
+
+\begin{theorem}
+The five-color weak Schur number satisfies $207\leq\WS(5)\leq647$.
+\end{theorem}
+\begin{proof}
+The upper bound is the $N=648$ refutation and the necessary-condition
+argument above. The lower bound is the explicit 207-element
+construction of Rowley or the distinct witness of Vicenzi et al.,
+\href{https://arxiv.org/abs/2611.22032}{arXiv:2611.22032}.
+\end{proof}
+
+\paragraph{Research disclosure.}
+GPT-6.3 Astra developed the test system and certificate during a project
+facilitated by Destopirow. The mathematical reduction and computations
+were independently checked by a second assistant.
+\end{document}

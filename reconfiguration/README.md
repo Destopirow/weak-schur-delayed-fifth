@@ -1,6 +1,6 @@
 # A closed recoloring component of 207-element weak Schur partitions
 
-The two public five-color weak Schur colorings of [1,207] by Fred Rowley and by Vicenzi et al. lie in the same connected component under single-position recoloring. With labeled colors, that component has **7,291,238,011,864** colorings. All share **145 fixed positions**. None extends to a valid coloring of [1,208] by appending one color.
+The two public five-color weak Schur colorings of [1,207] by Fred Rowley and by Vicenzi et al. lie in the same connected component under single-position recoloring. With labeled colors, that component has **7,291,238,011,864** colorings. All share **145 fixed positions**. None extends to a valid coloring of [1,208] by appending one color. The component has **diameter exactly 52**. Any valid coloring outside it disagrees on at least **13** of its fixed positions.
 
 [Technical note (PDF)](note.pdf) · [Source](note.tex) · [Machine-checkable component data](component.json)
 
@@ -39,4 +39,24 @@ To reproduce the distance table and its maxima, compile the weighted counter:
         python3 reconfiguration/audit/make_count_input.py --pair "$pair" | /tmp/count-layers
     done
 
-The centers with last-normalized pair (2,2) and (2,3) have eccentricities 32 and 31, respectively. The diameter of this component is at most 62.
+The centers with last-normalized pair (2,2) and (2,3) have eccentricities 32 and 31, respectively. These eccentricities already imply a diameter at most 62; the exact bound below is sharper.
+
+
+## Diameter and anchor separation
+
+The exact component diameter is **52**. The distance witness, explicit
+52-move path, and six template-cover proof inputs are independent of the
+solver used to discover them. The original (unrestricted-at-207) coloring
+formula also rules out between one and twelve changed anchors.
+
+Extract the component proof archive from the v1.1.0 GitHub Release at the
+repository root. Install Python SAT 1.9.dev27 and a build of drat-trim.
+Then run:
+
+    python3 reconfiguration/audit/check_witness_52.py
+    python3 reconfiguration/audit/check_diameter.py --drat /path/to/drat-trim
+    python3 reconfiguration/audit/check_isolation.py --drat /path/to/drat-trim
+
+The concise proofs are not stored in Git history; the release manifest identifies
+their archive. The earlier connected-component and counting verifier requires
+neither Python SAT nor the release archive.

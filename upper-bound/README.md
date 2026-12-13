@@ -1,6 +1,6 @@
 # The Five-Color Weak Schur Number Is at Most 649
 
-**207 ≤ WS(5) ≤ 649.** This is an unconditional upper bound, not a restricted search result or a determination of WS(5).
+**Elementary upper bound: WS(5) ≤ 649.** The [companion computational certificate](computational.md) strengthens this to **WS(5) ≤ 647**. Neither is a determination of WS(5).
 
 [Paper and complete elementary proof (PDF)](note.pdf) · [LaTeX source](note.tex) · [Optional computational cross-check](audit/)
 
