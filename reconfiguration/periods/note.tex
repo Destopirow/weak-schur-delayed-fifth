@@ -1,0 +1,106 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\title{Two Period-Four Windows in\\Five-Color Weak Schur Partitions}
+\author{Destopirow}
+\date{13 December 2026}
+\hypersetup{pdftitle={Two Period-Four Windows in Five-Color Weak Schur Partitions},pdfauthor={Destopirow},pdfkeywords={weak Schur number, WS(5), period four, recoloring, counting, SAT, RUP}}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The first interval $[48,71]$ and the second $[102,125]$ may each be
+required to have period four in a five-color weak Schur coloring.
+Their patterns are not prescribed and need not agree.
+The maximum length under these two restrictions is exactly 207.
+There are exactly $22{,}050{,}552{,}472$ length-207 colorings up to global
+label permutation. The proof uses a checked refutation and exact counting
+in a previously certified closed component.
+\end{abstract}
+
+A coloring of $[n]=\{1,\ldots,n\}$ with labels in $\{0,1,2,3,4\}$ is
+valid if no distinct $a<b$ with $a+b\le n$ form a monochromatic triple
+with their sum. By period four on $[s,t]$ we mean equality of the colors
+at $i$ and $i+4$ whenever both lie in that interval. We do not require
+the period to be least, or assign any particular colors to the intervals.
+
+\begin{theorem}
+Among valid five-color weak Schur colorings with period four on each of
+$[48,71]$ and $[102,125]$, the maximum length is 207. At that length
+there are $2{,}646{,}066{,}296{,}640$ labeled colorings in
+$22{,}050{,}552{,}472$ orbits under permutations of the five labels.
+\end{theorem}
+
+\section*{Reduction to the closed component}
+The \href{https://github.com/Destopirow/weak-schur-delayed-fifth/blob/45a56ea6591fc0b4fd2aa596b8d90839da469ac2/reconfiguration/note.pdf}{companion component theorem}
+identifies a set $F$ of 145 anchors with prescribed colors $f(i)$.
+The legal 207-colorings matching them are exactly one closed recoloring
+component $\mathcal C$, and none extends to $[208]$. The same is true
+for each image of $\mathcal C$ under a global permutation of the labels.
+
+The new Boolean formula asks for a 207-coloring with the two periodicities
+which is outside every permuted copy of $\mathcal C$.
+Each band-position is represented by its class modulo four inside its band,
+and each position outside the bands is represented separately.
+There is exactly one color per representative. For each weak Schur triple,
+forbid its representatives from all having one color; coincidences among
+representatives simply shorten the clause.
+For each permutation $\pi$, add the clause saying that some
+anchor $i\in F$ does not have color $\pi f(i)$.
+
+Finally, rank colors by first occurrence in a position order that starts with
+\[
+48,49,50,51,1,2,\ldots,30
+\]
+and then runs through the remaining positions in any fixed order.
+The Boolean formula enforces the order only on the displayed prefix.
+The refutation proves that every valid 207-coloring
+with the periodicities belongs to a permuted copy of $\mathcal C$.
+The normal form stored with the component is itself periodic on both
+bands; the patterns are $1104$ and $0444$ in its label convention.
+It witnesses length 207, and the nonextension result excludes length 208
+and all longer lengths under this same positional hypothesis.
+
+\section*{Counting}
+Count only solutions in $\mathcal C$ with its original labels.
+Every residue class of either band has at least one of the 145 anchors,
+so its color is fixed by periodicity. Intersect the exact single-position
+component domains within each representative class.
+The two bands turn 18 of the 62 previously variable positions into
+singletons, leaving 44 variables. Evaluate singleton positions in all weak
+triples and deduplicate; the resulting 134 restrictions are forbidden
+single-color choices on sets of up to three positions.
+
+A complete finite counter branches on a non-singleton domain and sums
+its branches, propagating singleton restrictions and multiplying counts
+over disconnected residual variable sets. This returns
+$22{,}050{,}552{,}472$, also obtained by an independent
+independence-polynomial computation. For any orbit, at most one
+representative can match $F$: all five labels occur among the anchors,
+so a permutation preserving their values is the identity.
+The reduction proves that every orbit does meet this slice.
+Each orbit has $5!=120$ distinct labeled colorings, giving the stated total.
+
+\section*{Reproduction and scope}
+The archived compact formula has 49,553 clauses and its checked
+reverse-unit-propagation proof has 70,190 additions.
+A second encoding uses variables for all 207 sites, explicit period-four
+equalities, and ordinary first occurrences for the first 40 positions.
+It yields a separately checked refutation. A plain Python reconstruction
+script and a C++ counting recipe accompany this note.
+
+\href{https://arxiv.org/html/2611.22032v1#S5}{Vicenzi et al.}
+used period four on $[100,120]$ together with fourteen prescribed colors
+from Rowley to construct a 207-coloring. The new result concerns the two
+displayed, independently periodic bands without prescribed colors,
+and proves an upper bound and a count for that family.
+It does not imply a result for the one-band hypothesis, for bands at other
+locations, or for unrestricted $\mathrm{WS}(5)$.
+
+\paragraph{Research disclosure.}
+GPT-6.3 Astra found the two-band restriction, proof, and count in a project
+facilitated by Destopirow. A separate assistant independently rebuilt the
+Boolean formulas and reproduced the count.
+\end{document}

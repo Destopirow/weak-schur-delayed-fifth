@@ -18,6 +18,8 @@ A companion result classifies the component containing both public 207-element s
 
 A [local-word recognition theorem](reconfiguration/windows/README.md) identifies this component among valid colorings via a position-independent dictionary of seven-letter windows. No length-208 coloring can be built solely from that dictionary.
 
+A separate [two-periodic-window theorem](reconfiguration/periods/README.md) proves a restricted maximum of 207 for period four on [48,71] and [102,125], and counts the resulting colorings up to label permutation.
+
 ## What is new
 
 Eliahou, Marín, Revuelta, and Sanz (2012) ruled out a coloring of [197] that keeps a particular entire fifth color class fixed. The new computational result covers every five-coloring subject to the single prefix hypothesis. The existing 196-element construction, whose fifth color first occurs at 67, shows sharpness. Earlier results for special sets impose a different restriction.
