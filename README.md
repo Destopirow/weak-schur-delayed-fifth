@@ -6,6 +6,12 @@ A weak Schur coloring forbids a monochromatic triple of distinct integers \(a,b,
 
 [Paper (PDF)](paper.pdf) · [LaTeX source](paper.tex) · [196 witness](witnesses/eliahou-et-al-196.json)
 
+## A Closed Recoloring Component of 207-Element Weak Schur Partitions
+
+A companion result classifies the component containing both public 207-element seed colorings under valid single-position recoloring: **7,291,238,011,864** labeled colorings, **145 fixed positions**, and no extension from this component to 208. [Technical note (PDF)](reconfiguration/note.pdf) · [Exact count and replay](reconfiguration/README.md).
+
+两份公开 207 染色之间可以合法地逐点换色，所在分量共有约 7.29 万亿个方案；但 145 处始终固定，整个分量都不能直接延拓到 208。
+
 ## What is new
 
 Eliahou, Marín, Revuelta, and Sanz (2012) ruled out a coloring of [197] that keeps a particular entire fifth color class fixed. The new computational result covers every five-coloring subject to the single prefix hypothesis. The existing 196-element construction, whose fifth color first occurs at 67, shows sharpness. Earlier results for special sets impose a different restriction.
