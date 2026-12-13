@@ -4,6 +4,8 @@ Let D(X) be the positive differences of a finite set of integers. If D(X) splits
 
 [Proof note (PDF)](note.pdf) · [LaTeX](note.tex) · [Prior rigidity calculations](../difference-rigidity/README.md)
 
+For a finite diameter, a [separate result](diameter-643/README.md) excludes 30 points if the diameter is at most 643. It does not assume or assert sharpness at 29.
+
 ## Replay
 
 From the repository root, the main proof requires only Python 3:

@@ -22,9 +22,11 @@ A separate [two-periodic-window theorem](reconfiguration/periods/README.md) prov
 
 The [one-conflict barrier](reconfiguration/one-defect/README.md) rules out reaching a valid 208-coloring by single-position moves from the specified almost-valid extension while permitting at most one monochromatic triple at a time. The starting component has 1,923,534,126,318,298 labeled states.
 
-The [small difference-set rigidity results](difference-rigidity/README.md) classify two local extremal configurations. The classification is used in the [thirty-point upper bound for three-colored differences](three-color-differences/README.md), which excludes any 31-point configuration regardless of diameter.
+The [small difference-set rigidity results](difference-rigidity/README.md) classify two local extremal configurations. The classification is used in the [thirty-point upper bound for three-colored differences](three-color-differences/README.md), which excludes any 31-point configuration regardless of diameter. A [separate diameter-limited result](three-color-differences/diameter-643/README.md) excludes 30 points when the diameter is at most 643.
 
 The [two-exception theorem](difference-exceptions/README.md) proves that eleven points need at least three pairs outside two fresh weakly sum-free difference palettes. It classifies all ten-point cases with two exceptional pairs, including the only possible three-shift shape, with a verified interval witness.
+
+The [two-block rigidity theorem](reconfiguration/anchor-blocks/README.md) shows that a hypothetical length-208 coloring can keep at most one of the five fixed-coordinate color blocks monochromatic, and [any two blocks together must have at least two off-majority positions](reconfiguration/anchor-blocks/one-exception/README.md).
 
 ## What is new
 

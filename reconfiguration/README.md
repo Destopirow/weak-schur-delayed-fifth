@@ -6,6 +6,8 @@ The two public five-color weak Schur colorings of [1,207] by Fred Rowley and by 
 
 This does not prove that a coloring of [1,208] is impossible. It proves that a sequence of valid single-position changes to either seed cannot produce a coloring that extends to [1,208]. Reaching a different component would require a move changing more than one position at once, or passing through an invalid coloring.
 
+The [two-block rigidity theorem](anchor-blocks/README.md) recognizes this component up to relabeling by the monochromaticity of any two of its five frozen blocks. Therefore a length-208 coloring can preserve at most one block. The [one-exception strengthening](anchor-blocks/one-exception/README.md) requires at least two exceptions in every pair of blocks.
+
 ## Reproduce
 
 From the repository root, run:

@@ -1,0 +1,66 @@
+\documentclass[10pt]{article}
+\usepackage[margin=.8in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\title{At Most 29 Points with Weakly Three-Coloured Differences\protect\\[2pt]
+\large The case of diameter at most 643}
+\author{Destopirow research notes: Weak Schur five}
+\date{13 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We exclude 30 integer points of diameter at most 643 whose positive differences split into three weakly sum-free palettes. This improves the diameter-free upper bound of 30 in that range. The method classifies a finite family of residual endpoint configurations, enumerates exact covers by doubling pairs and exceptional packets, then rejects the necessary colour assignments. A consequence is a three-edge matching condition on 32 common positions of two differently coloured shifts. No improved numerical bound on the unrestricted $WS(5)$ is claimed.
+\end{abstract}
+
+\begin{theorem}
+Let $X$ be a finite integer set whose positive differences use three colours and no distinct $a,b,a+b$ of one colour. If the diameter after division by the gcd of the differences is at most 643, then $|X|\leq29$.
+\end{theorem}
+Take a subset of 30 if necessary, translate its minimum to 0 and reduce by its own gcd. Its maximum $M$ lies in $[29,643]$. The one-anchor capacity bound and ten-point classification in the companion note~\cite{companion} apply at both ends; for the right end reflect the points. In detail, the distances at either end split into three monochromatic classes of size at most ten. Hence their sizes are $10,10,9$. A class of ten is five pairs $\{t,2t\}$, or a positive integer dilation of
+\[
+E_1=\{9,10,\ldots,18\},\qquad E_2=\{9,10,12,13,14,15,16,17,18,20\}.
+\]
+Use such a dilate as a single exceptional packet, called $E$.
+
+\paragraph{The size-nine class.}
+Add its endpoint as 0; all nine points bear the same distance colour to 0. Among the nine, an edge of this old colour occurs exactly for $y=2x$. These edges form increasing disjoint paths, with at most one predecessor and successor. Enumerate ordered three-colour edge lists, using these restrictions and at most four outgoing edges of each fresh colour at any vertex (the two-anchor capacity bound). No fresh indegree restriction is imposed. Every monochromatic triangle supplies a progression equation on the positive gaps. Reject forced nonpositive gaps and equal distances of different colours. This gives 192,817 candidate words with exact integer elimination.
+
+Greedily match any first as-yet-unmatched old neighbour pair along its path. If just one unmatched point remains, retain an arbitrary singleton $Q$. Otherwise solve the progression equations over the rationals. When two formal same-colour distances sum identically to a third of that colour they must in fact be equal in a feasible realization; impose this identity and repeat, discarding contradictions. Remaining proportional position forms fall into rays. Each ray with no unmatched point is covered entirely by doubling pairs. The union of the remaining rays is a single residual packet $Q$. The exhaustive outer list is: a singleton; 1,892 primitive rays (8 with five points, 178 with seven, 1,706 with nine); a singleton plus a dilation of $\{4,8,10,16,21,32\}$; or a positive translate and dilation of either of the two fully fresh nine-point shapes~\cite{companion}. In the last case the positions have nine distinct coefficient rays, hence no old edge. Each integral ray realizes at a positive integer scale because it is primitive. This deliberately overcounts admissible configurations. The full generation and exact replay are in \texttt{METHOD.md} and \texttt{replay.sh}.
+
+\newpage
+\paragraph{Exact joint covers.}
+On the left a packet $S$ occupies $S$, on the right it occupies $M-S$. Mark each side's own endpoint covered. Choose at most two $E$ packets and one $Q$ packet per side, disjoint within a side, and fill both sides of the same selected set with disjoint doubling pairs. Reflect to make the left $E$ count at least the right; when both are zero, reflect to place a nonsingleton $Q$ on the left if possible. This leaves seven jobs, including the separate two-singleton case. If $H$ uncovered sites on one side have no eligible partner already selected, each must belong to the future $Q$ or need a distinct new site. Thus for a current set $U$,
+\[
+|U|+H\leq39,qquad |U|+H+|Q|-2|Q\cap U|\leq30
+\]
+for a particular proposed packet. Sites newly added by $Q$ cannot also be used as pair partners on the same side.
+
+An additive index matches the possible right packets to the left: take $f(2x)=-f(x)$ on the residues modulo $M$, constructed along the cycles and preperiodic chains of doubling, and verify the relation at every residue. A pair on either side has total weight zero. Therefore the total $f$ weight of the exceptional and residual packets is the same on both sides. Hash collisions can only retain extra candidates. Also the two sums of all endpoint distances add to $30M$; a doubling pair and an $E$ both sum to a multiple of three. The two $Q$ distance sums add to zero modulo three.
+
+Recursively extend an uncovered site by every allowed doubling partner or the not-yet-placed right $Q$; if all sites are covered with no right $Q$, try every allowed disjoint $Q$. If a complete cover has fewer than 30 sites, any extra component uses only pairs on both sides. For $0<x<M/2$ its far partner is $(M+x)/2$, and for $M/2<x<M$ the far partner is $x/2$. The only finite cycle off centre is $\{M/3,2M/3\}$ by the strict contraction of the second iterate. No off-centre point maps to the centre. The centre cannot be covered by itself, and cannot be paired to either cycle point. Thus the only additional component is that two-point cycle, which is included when needed and possible.
+
+\paragraph{Colour rejection and replay.}
+Equate the endpoint distance colours along each packet and doubling pair, identified by a disjoint-set forest, and test endpoint counts $10,10,9$. Distinct forest components may share a colour. In particular, with the left $Q$ fixed to colour 0, try the right $Q$ with either colour 0 or 1 when it is not in the same component. Branch subject to the endpoint triple constraints. Propagate all forced distinct-addend violations to the full distance set using sums and nondegenerate differences, rejecting empty colour domains. Failure at this stage suffices; survival alone would not prove a valid colouring.
+
+Every diameter and branch was tested. The cover counts, with repetitions across packet choices, are:
+\[
+\begin{array}{lrrr}
+\toprule
+\text{Diameters per job}&\text{Complete covers}&\text{Primitive covers}&\text{Survivors}\\
+\midrule
+615\text{ in each of seven jobs} & 1{,}109{,}999 & 974{,}575 & 0\\
+\bottomrule
+\end{array}
+\]
+No numerical solver is needed. The output logs, catalogue, and source are included. This exclusion does not assert achievability at 29.
+
+\begin{corollary}
+If two differently coloured shifts of a weak five-colouring have 32 common starts spanning at most 643, at least three pairwise vertex-disjoint pairs of starts have a difference in the two shift colours.
+\end{corollary}
+An edge with old shift colour $i$ from a smaller start $x$ to a larger start $y$ forces $y=2x+i$. Both old colours cannot occur on edges leaving the same start: otherwise $2x+i+j$ has both colours via the two crossed shifts. Thus this graph is a forest, since the least vertex of any cycle would have two larger neighbours. If the largest matching had at most two edges, a vertex cover of size at most two would exist by K\"onig's theorem; deleting it would leave 30 starts with only three colours on their differences, a contradiction.
+
+\small
+\begin{thebibliography}{9}
+\bibitem{companion} \emph{Small Difference-Set Rigidity} and \emph{At Most Thirty Points with Weakly Three-Coloured Positive Differences}, companion notes, same repository, 2026.
+\end{thebibliography}
+\end{document}
