@@ -22,7 +22,7 @@ A separate [two-periodic-window theorem](reconfiguration/periods/README.md) prov
 
 The [one-conflict barrier](reconfiguration/one-defect/README.md) rules out reaching a valid 208-coloring by single-position moves from the specified almost-valid extension while permitting at most one monochromatic triple at a time. The starting component has 1,923,534,126,318,298 labeled states.
 
-The [small difference-set rigidity results](difference-rigidity/README.md) classify two local extremal configurations. In particular, a 31-point set with three weakly sum-free colors on its positive differences must have diameter divisible by three.
+The [small difference-set rigidity results](difference-rigidity/README.md) classify two local extremal configurations. The classification is used in the [thirty-point upper bound for three-colored differences](three-color-differences/README.md), which excludes any 31-point configuration regardless of diameter.
 
 ## What is new
 
