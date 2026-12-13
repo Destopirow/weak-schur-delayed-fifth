@@ -14,6 +14,8 @@ The [length-643 certificate](recursive/length-643/README.md) excludes all five-c
 
 The [sharp odd-palette thresholds](parity/two-odd-colours/README.md) are 133 when at most two colours may occur on odd sites, and 98 if every odd colour must also occur on an even site. A single independently checked refutation, matching witnesses, and exact censuses prove both thresholds and classify the extremizers. These are restricted results, not bounds on unrestricted WS(5).
 
+[Odd-site erasure robustness](parity/odd-erasures/README.md): the two-odd-colour threshold stays exactly 133 even when up to two odd sites may be erased. Requiring both retained odd colours also on evens, the one-erasure maximum is 104, with a complete extremal classification and count. These results do not narrow the unrestricted WS(5) interval.
+
 A separate [affine-fold exhaustion](reconfiguration/affine-folds/README.md) rules out length 208 for nonidentity affine-antipodal folds of the 207 component palettes, even allowing one arbitrary exception. The restricted maxima are exactly 201 without exceptions and 202 with one. This does not bound unrestricted WS(5).
 
 A companion result classifies the component containing both public 207-element seed colorings under valid single-position recoloring: **7,291,238,011,864** labeled colorings, **145 fixed positions**, and no extension from this component to 208. The component has diameter exactly 52; the [stronger separation result](reconfiguration/protected-blocks/README.md) shows that a coloring outside its orbit differs on at least 21 fixed positions under every global relabeling. [Technical note (PDF)](reconfiguration/note.pdf) · [Exact count and replay](reconfiguration/README.md).
