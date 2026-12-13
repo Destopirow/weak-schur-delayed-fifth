@@ -28,6 +28,8 @@ The [two-exception theorem](difference-exceptions/README.md) proves that eleven 
 
 The [first perfect old-colour matching](difference-exceptions/first-perfect-matching/README.md) occurs at length 80 in a unique three-shift geometry, with 301,861,160 colourings up to relabeling. It is a local structure result, not a change to the numerical bounds on WS(5).
 
+The [matching-four exclusion](difference-exceptions/matching-four-300/README.md) shows that through length 300, ten common starts of three differently colored shifts outside the two known shapes must contain five disjoint old-color edges. This applies to a hypothetical length-208 coloring without assuming it exists.
+
 The [two-block rigidity theorem](reconfiguration/anchor-blocks/README.md) shows that a hypothetical length-208 coloring can keep at most one of the five fixed-coordinate color blocks monochromatic, and [any two blocks together must have at least two off-majority positions](reconfiguration/anchor-blocks/one-exception/README.md).
 
 The [stronger two-block test](reconfiguration/protected-blocks/README.md) allows one exception in each of the two blocks. A possible 208 coloring therefore has at least four blocks with two or more off-majority positions each.
