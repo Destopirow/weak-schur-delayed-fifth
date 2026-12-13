@@ -30,6 +30,8 @@ The [two-block rigidity theorem](reconfiguration/anchor-blocks/README.md) shows 
 
 The [stronger two-block test](reconfiguration/protected-blocks/README.md) allows one exception in each of the two blocks. A possible 208 coloring therefore has at least four blocks with two or more off-majority positions each.
 
+A [matching refinement](difference-exceptions/matching-two/README.md) covers three shifts with ten common starts: if the old-color pairs have no three disjoint edges, only two position templates occur.
+
 ## What is new
 
 Eliahou, Marín, Revuelta, and Sanz (2012) ruled out a coloring of [197] that keeps a particular entire fifth color class fixed. The new computational result covers every five-coloring subject to the single prefix hypothesis. The existing 196-element construction, whose fifth color first occurs at 67, shows sharpness. Earlier results for special sets impose a different restriction.

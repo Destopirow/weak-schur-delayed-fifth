@@ -8,6 +8,8 @@ For ten common starts of **three differently colored shifts** in a valid five-co
 
 [Proof note (PDF)](note.pdf) · [LaTeX source](note.tex) · [Earlier difference-set rigidity](../difference-rigidity/README.md)
 
+A [matching refinement](matching-two/README.md) classifies the three-shift case with no three disjoint old-color edges, without bounding the number of old pairs.
+
 ## Replay
 
 Using Python 3.10+ and only the standard library, run these commands from this directory, or copy the files in this directory into a new empty directory first:
