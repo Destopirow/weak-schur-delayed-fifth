@@ -2,9 +2,13 @@
 
 **If the first 63 integers use at most four colors, a weak Schur partition into five colors has length at most 196. The bound is attained.**
 
-A weak Schur coloring forbids a monochromatic triple of distinct integers \(a,b,a+b\), with \(a<b\). The hypothesis concerns only the first use of the fifth color. The rest of the coloring is not prescribed. This is a restricted exact maximum, not a solution of the unrestricted five-color weak Schur number \(WS(5)\). The public bounds for the latter are \(207\leq WS(5)\leq650\).
+A weak Schur coloring forbids a monochromatic triple of distinct integers \(a,b,a+b\), with \(a<b\). The hypothesis concerns only the first use of the fifth color. The rest of the coloring is not prescribed. This is a restricted exact maximum, not a solution of the unrestricted five-color weak Schur number \(WS(5)\). The current bounds are \(207\leq WS(5)\leq649\); the upper bound is proved in the note below.
 
 [Paper (PDF)](paper.pdf) · [LaTeX source](paper.tex) · [196 witness](witnesses/eliahou-et-al-196.json)
+
+## The Five-Color Weak Schur Number Is at Most 649
+
+A new unconditional bound: **207 ≤ WS(5) ≤ 649**. The upper bound is an elementary proof, not a restriction on a prefix or a starting coloring. [Complete proof (PDF)](upper-bound/note.pdf) · [SAT cross-check and Chinese summary](upper-bound/README.md).
 
 ## A Closed Recoloring Component of 207-Element Weak Schur Partitions
 
