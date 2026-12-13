@@ -24,6 +24,8 @@ The [one-conflict barrier](reconfiguration/one-defect/README.md) rules out reach
 
 The [small difference-set rigidity results](difference-rigidity/README.md) classify two local extremal configurations. The classification is used in the [thirty-point upper bound for three-colored differences](three-color-differences/README.md), which excludes any 31-point configuration regardless of diameter. A [separate diameter-limited result](three-color-differences/diameter-643/README.md) excludes 30 points when the diameter is at most 643.
 
+Two unrestricted-diameter reductions narrow the 30-point case without solving it: [at most one exceptional group can occur at either endpoint](three-color-differences/two-exception-endpoint/README.md), and [the branch with no exceptional groups and a singleton on at least one side is impossible](three-color-differences/unbounded-singleton/README.md).
+
 The [two-exception theorem](difference-exceptions/README.md) proves that eleven points need at least three pairs outside two fresh weakly sum-free difference palettes. It classifies all ten-point cases with two exceptional pairs, including the only possible three-shift shape, with a verified interval witness.
 
 The [first perfect old-colour matching](difference-exceptions/first-perfect-matching/README.md) occurs at length 80 in a unique three-shift geometry, with 301,861,160 colourings up to relabeling. It is a local structure result, not a change to the numerical bounds on WS(5).
@@ -31,6 +33,8 @@ The [first perfect old-colour matching](difference-exceptions/first-perfect-matc
 The [matching-four exclusion](difference-exceptions/matching-four-300/README.md) shows that through length 300, ten common starts of three differently colored shifts outside the two known shapes must contain five disjoint old-color edges. This applies to a hypothetical length-208 coloring without assuming it exists.
 
 The [perfect-matching extension profile](difference-exceptions/perfect-matching-horizon/README.md) gives exact maxima 121 and 144 for early fixed positions. In any valid coloring of length at least 145, three differently colored translates of ten starts supported in the first 125 positions must have one of the two known shapes. In particular this constrains a hypothetical length-208 coloring; it does not settle its existence.
+
+The [145-position extension](difference-exceptions/perfect-matching-horizon/through-145/README.md) makes the same two-shape restriction apply in the first 145 positions of any valid interval of length at least 147. Its exact matching profile attains 146 at cutoff 140.
 
 The [two-block rigidity theorem](reconfiguration/anchor-blocks/README.md) shows that a hypothetical length-208 coloring can keep at most one of the five fixed-coordinate color blocks monochromatic, and [any two blocks together must have at least two off-majority positions](reconfiguration/anchor-blocks/one-exception/README.md).
 
