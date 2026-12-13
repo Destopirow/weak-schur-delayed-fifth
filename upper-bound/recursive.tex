@@ -4,19 +4,19 @@
 \usepackage[hidelinks]{hyperref}
 \newtheorem{theorem}{Theorem}
 \newcommand{\WS}{\mathrm{WS}}
-\title{Recursive Shift Certificates for $\WS(5)\leq645$}
+\title{Recursive Shift Certificates for $\WS(5)\leq644$}
 \author{Destopirow}
 \date{13 December 2026}
-\hypersetup{pdftitle={Recursive Shift Certificates for WS(5) at Most 645},pdfauthor={Destopirow},pdfkeywords={weak Schur number, WS(5), upper bound, 645, shifted intersections, recursive deficits, RUP}}
+\hypersetup{pdftitle={Recursive Shift Certificates for WS(5) at Most 644},pdfauthor={Destopirow},pdfkeywords={weak Schur number, WS(5), upper bound, 645, shifted intersections, recursive deficits, RUP}}
 \begin{document}
 \maketitle
 \begin{abstract}
 We strengthen an endpoint certificate for the five-color weak Schur
 number by propagating deficits through repeated shift intersections.
-Checked Boolean refutations rule out valid colorings of $[647]$ and
-$[646]$, giving the unconditional bound $\WS(5)\le645$.
+Checked Boolean refutations rule out valid colorings of $[647]$, $[646]$, and
+$[645]$, giving the unconditional bound $\WS(5)\le644$.
 The method uses endpoint windows rather than a search over all
-646 positions.
+645 positions.
 \end{abstract}
 
 \section{A recursive deficit rule}
@@ -58,8 +58,9 @@ For unused color $r$, let $P_r$ be the normalized pattern obtained
 by adjoining $(h,r)$ and subtracting its new minimum offset from
 every offset. Its positions correspond bijectively to the feasible
 members of $C(P)$ whose position $x+h$ has color $r$.
-If $e$ of the exceptional events hold, every $x$ in the other cases
-is counted by at least one event. It follows that
+Every member of $C(P)$ not counted by one of these children satisfies
+at least one exceptional event. If $e$ exceptional events hold,
+there are at most $e$ such members, since each event identifies one $x$. It follows that
 \begin{equation}\label{eq:rec}
  \lambda(P)\ge 2-e+\sum_{\text{unused }r}\lambda(P_r).
 \end{equation}
@@ -94,7 +95,7 @@ occurrence, with no restriction on the underlying coloring.
 
 The manifests provide the tested patterns and event indices.
 Only positions in the first $2L$ and last $L$ entries are queried.
-For both instances the generator verifies that every queried site
+For all three instances the generator verifies that every queried site
 lies in the designated endpoint windows. The following are
 unsatisfiable, with checked RUP refutations:
 \begin{center}
@@ -104,20 +105,21 @@ $N$ & $L$ & Improved pair tests & Recursive tests & Core RUP additions\\
 \midrule
 647 & 25 & 82 & 1,773 & 1,017\\
 646 & 30 & 479 & 5,396 & 7,163\\
+645 & 30 & 1,727 & 13,114 & 45,207\\
 \bottomrule
 \end{tabular}
 \end{center}
 An independent emitter rederived the events by scanning their
 possible positions, used a fresh Boolean encoding, and also produced
-checked refutations for both inputs.
+checked refutations for all three inputs.
 
 \begin{theorem}
-The five-color weak Schur number satisfies $207\le\WS(5)\le645$.
+The five-color weak Schur number satisfies $207\le\WS(5)\le644$.
 \end{theorem}
 \begin{proof}
-A valid coloring of $[646]$ would satisfy its displayed endpoint
+A valid coloring of $[645]$ would satisfy its displayed endpoint
 instance, contradicting the refutation. A longer coloring would
-restrict to one of $[646]$. The lower bound follows from the 207-element
+restrict to one of $[645]$. The lower bound follows from the 207-element
 colorings of Rowley and Vicenzi et al.\ (\href{https://arxiv.org/abs/2611.22032}{arXiv:2611.22032}).
 \end{proof}
 \paragraph{Research disclosure.}

@@ -1,0 +1,18 @@
+# Five-color weak Schur number WS(5): checked results and search barriers
+
+**Status: 207 ≤ WS(5) ≤ 644. The exact value is open.** Here a valid coloring of `[N]` forbids `a+b=c` in one color when `a<b`. Equal addends are allowed. This is not the ordinary Schur number `S(5)`.
+
+| Checked result | What this rules out | What it does not rule out |
+|---|---|---|
+| [Recursive endpoint certificates](recursive/README.md) | Every five-coloring of `[645]` and any larger interval, with no restrictions on color classes | Any length from 208 through 644 |
+| [Delayed fifth color](README.md) | A valid coloring of `[197]` in which the first 62 positions use at most four colors; the restricted maximum is 196 | A fifth color first appearing by position 62 |
+| [Recoloring component and anchor distance](reconfiguration/README.md) | Searching by legal one-position recoloring from either public 207 witness and then appending one position cannot reach 208; any 208 witness must already disagree on at least 13 of the 145 component anchors on `[207]`, in the paper's common label convention | Other components, or searches that allow intermediate violations or multiple simultaneous changes |
+
+The closed component has 7,291,238,011,864 labeled colorings and diameter 52. It is not a count or classification of all length-207 colorings. A satisfying model of a partial endpoint formula is not a coloring of `[N]`; a search timeout is not a refutation.
+
+## Prior work and reproduction
+
+- The published lower bound 207 comes from the [Rowley construction](https://leapsinbounds.org/constants/weak-schur-5/) and [Vicenzi et al., arXiv:2611.22032](https://arxiv.org/abs/2611.22032).
+- The earlier [Masbatin/Claude upper bound 650](https://github.com/daniel-munro/leaps-in-bounds/blob/main/certificates/weak-schur/weak-schur-5-upper-650.yml) has a Lean certificate. The [elementary 649 argument](upper-bound/note.pdf), [endpoint 647 argument](upper-bound/computational.md), and [recursive proof](upper-bound/recursive.pdf) give a progression of unconditional bounds, not matching constructions.
+- The restricted 196 witness was constructed by [Eliahou et al. (2012)](https://doi.org/10.1016/j.camwa.2011.11.006). The current restricted theorem drops the need to prescribe their fifth color class.
+- Each result page links to its proof, checked input, and replay commands. No discovery solver is required to replay the archived certificates.
