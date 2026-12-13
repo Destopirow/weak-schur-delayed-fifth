@@ -12,7 +12,7 @@ The [recursive shift certificates](recursive/README.md) now rule out lengths 647
 
 ## A Closed Recoloring Component of 207-Element Weak Schur Partitions
 
-A companion result classifies the component containing both public 207-element seed colorings under valid single-position recoloring: **7,291,238,011,864** labeled colorings, **145 fixed positions**, and no extension from this component to 208. The component has diameter exactly 52; any coloring outside it changes at least 13 of its anchors. [Technical note (PDF)](reconfiguration/note.pdf) · [Exact count and replay](reconfiguration/README.md).
+A companion result classifies the component containing both public 207-element seed colorings under valid single-position recoloring: **7,291,238,011,864** labeled colorings, **145 fixed positions**, and no extension from this component to 208. The component has diameter exactly 52; the [stronger separation result](reconfiguration/protected-blocks/README.md) shows that a coloring outside its orbit differs on at least 21 fixed positions under every global relabeling. [Technical note (PDF)](reconfiguration/note.pdf) · [Exact count and replay](reconfiguration/README.md).
 
 两份公开 207 染色之间可以合法地逐点换色，所在分量共有约 7.29 万亿个方案；但 145 处始终固定，整个分量都不能直接延拓到 208。
 
@@ -27,6 +27,8 @@ The [small difference-set rigidity results](difference-rigidity/README.md) class
 The [two-exception theorem](difference-exceptions/README.md) proves that eleven points need at least three pairs outside two fresh weakly sum-free difference palettes. It classifies all ten-point cases with two exceptional pairs, including the only possible three-shift shape, with a verified interval witness.
 
 The [two-block rigidity theorem](reconfiguration/anchor-blocks/README.md) shows that a hypothetical length-208 coloring can keep at most one of the five fixed-coordinate color blocks monochromatic, and [any two blocks together must have at least two off-majority positions](reconfiguration/anchor-blocks/one-exception/README.md).
+
+The [stronger two-block test](reconfiguration/protected-blocks/README.md) allows one exception in each of the two blocks. A possible 208 coloring therefore has at least four blocks with two or more off-majority positions each.
 
 ## What is new
 
