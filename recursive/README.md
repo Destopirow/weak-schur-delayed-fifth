@@ -34,4 +34,6 @@ For a second implementation, install python-sat==1.9.dev27. This program indepen
 
 The exact endpoint reduction is explained in the paper. It is essential to retain the first-appearance convention on color labels; this is a renaming with no loss of generality, not a constraint on when any color must first occur.
 
+[Smaller 644 replay with optional LRAT verification](compact-644/README.md): 276,168 derived clauses, no change to the numerical bound.
+
 中文：通过递归移位缺额的可重放计算证书，排除长度 647、646、645 和 644 的五色弱 Schur 染色，将无条件上界降至 643。精确值未定。
