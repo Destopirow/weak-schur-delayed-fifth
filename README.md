@@ -26,6 +26,8 @@ The [small difference-set rigidity results](difference-rigidity/README.md) class
 
 Two unrestricted-diameter reductions narrow the 30-point case without solving it: [at most one exceptional group can occur at either endpoint](three-color-differences/two-exception-endpoint/README.md), and [the branch with no exceptional groups and a singleton on at least one side is impossible](three-color-differences/unbounded-singleton/README.md).
 
+The stronger [no exceptional endpoint packet theorem](three-color-differences/no-endpoint-exception/README.md) rules out an exceptional ten-point group beside any different-colour ten-point group at the same end. Thus a putative 30-point difference set has all four ten-groups paired by doubling and a nonsingleton remainder in both nine-groups. These are necessary conditions, not a general unbounded exclusion of 30 points.
+
 The [two-exception theorem](difference-exceptions/README.md) proves that eleven points need at least three pairs outside two fresh weakly sum-free difference palettes. It classifies all ten-point cases with two exceptional pairs, including the only possible three-shift shape, with a verified interval witness.
 
 The [first perfect old-colour matching](difference-exceptions/first-perfect-matching/README.md) occurs at length 80 in a unique three-shift geometry, with 301,861,160 colourings up to relabeling. It is a local structure result, not a change to the numerical bounds on WS(5).
