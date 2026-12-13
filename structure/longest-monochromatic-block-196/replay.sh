@@ -20,5 +20,10 @@ done
 python3 -B code_bound.py "$tmp/group64" "$tmp/code64.cnf" proof/center64-60.word
 gzip -dc proof/center64-61.rup.gz | "$DRAT_TRIM" "$tmp/code64.cnf" -I -w -U >"$tmp/code64.log"
 tr -d '\r' <"$tmp/code64.log"|grep -xF 's VERIFIED'
+python3 -B code_bound_63.py "$tmp/group63" "$tmp/code63.cnf"
+LC_ALL=C cat proof/code63/part-* >"$tmp/code63.rup.gz"
+(cd "$tmp";sha256sum -c "$here/proof/CODE63-SHA256SUMS")
+gzip -dc "$tmp/code63.rup.gz" | "$DRAT_TRIM" "$tmp/code63.cnf" -I -w -U >"$tmp/code63.log"
+tr -d '\r' <"$tmp/code63.log"|grep -xF 's VERIFIED'
 (cd "$tmp";sha256sum -c "$here/FORMULAS-SHA256SUMS")
 echo MONOCHROMATIC_INTERVAL_196_VERIFIED

@@ -14,7 +14,7 @@ class is $[67,68]\cup[70,134]\cup\{136\}$. There are
 (**276,796,800** labelled colourings). The maximum length of a
 monochromatic arithmetic progression of any positive step is
 also **65**, with the same unique maximizing progression.
-For every $197\le N\le255$, no weak five-colouring of $[1,N]$
+For every $197\le N\le258$, no weak five-colouring of $[1,N]$
 contains a 65-term monochromatic arithmetic progression.
 
 ## Proof
@@ -164,7 +164,53 @@ nonzero residue class up to $N$ thus avoid $c$, and there
 are at least 61 of them. The first 61 again give an old-colour
 word $V$ compatible with $W$. Both cases contradict the
 distance-code lemma. This excludes non-unit step for all
-$196\le N\le255$. No claim is made here at $N=256$.
+$196\le N\le255$.
+
+## The endpoint cases 256 through 258
+
+A second code exclusion states that a weak four-colour prefix
+of length 63 admits no compatible four-colour code of length
+65, testing only lags at most 63. Its [formula generator](code_bound_63.py)
+and checked RUP proof are included. This also gives an independent
+alternative proof for the exceptional consecutive block
+$[64,128]$ at length 196: its colour is absent on $[1,63]$
+by differences and on $[129,196]$ by sums. The first 65 sites
+of the latter interval would be an impossible code, since
+their smaller term is larger than any tested lag.
+
+The odd step-2 argument continues to work for $N\le258$:
+$j$ is now at most 65, and for $33\le j\le65$ every
+$i+65$ with $1\le i\le32$ still belongs to $[j,j+64]$.
+For an even step-2 progression, the previous small-sum
+contradiction leaves only starts $t=64,65$ after division
+by two. Its colour $c$ is absent on even indices 1 through 63
+by differences. By $M(62)=196$, one of the first 32 odd
+indices $i$ must have colour $c$ (otherwise the first 64
+integers omit $c$). For each odd index $j$ between $t$ and
+$t+64$, the even index $i+j-1$ lies in the monochromatic
+block if $j\le t+65-i$, and $j-i$ lies in it if $j\ge t+i$.
+These two ranges cover the interval because $i\le32$.
+Thus all 65 odd sites there omit $c$. They exist: when
+$t=64$ they require odd index 128, available at 256, and when
+$t=65$ the even block requires $N\ge258$, supplying odd
+index 129 too. These odd sites are a compatible code against
+the first 63 evens, contradiction.
+
+For step 3 the same proof works: the largest possible start
+is 66, and in the nonzero residue case the start is at most
+65, still at most the forced $q$. At step 4 the only possible
+starts are 1 or 2. Its differences exclude the progression's
+colour on the first 64 multiples of 4. For start 1, sums of
+distinct terms exclude its colour at $6,10,\ldots,246$,
+providing the forbidden 61-code off the multiples of 4.
+Start 2 requires $N=258$. Two odd sites in different residues
+modulo 4 cannot both have the progression's colour: their
+positive difference is $2$ modulo 4, lies in the progression,
+and is even and hence distinct from the smaller odd term.
+Thus at least one entire odd residue class avoids that colour.
+It contains at least 61 sites and again yields the forbidden
+61-code. Step 5 or more cannot fit. We do not claim the theorem
+above length 258.
 
 The [known 196 witness from Eliahou et al.](https://doi.org/10.1016/j.camwa.2011.11.006)
 already attains 65. The result here is the universal upper bound,
