@@ -157,6 +157,21 @@ Hamming disagreement, so no path with fewer than four single-position
 changes can join those two components. The supplied examples attain
 these lower bounds. None leads to a zero-conflict coloring.
 
+\section{Which 207-colorings can be extended with one conflict?}
+The earlier 207-component consists of all valid words agreeing on its
+145 anchors. The 77 protected sites belong to those anchors.
+Among pairs of distinct anchors summing to 208, the monochromatic counts
+in the five labels, in order, are $(2,8,5,1,4)$. Thus any extension from
+the original component with at most one conflict must append label 3
+and have exactly the conflict $(12,196,208,3)$, placing it in fiber 10.
+Conversely, the certified domains of that fiber agree on all 145
+207-component anchors. Deleting position 208 removes its only conflict,
+so the prefix is a member of the 207-component. This is a bijection:
+exactly $6{,}098{,}963{,}691{,}356$ of the original component's labeled
+207-words admit such an extension, each uniquely. The whole fiber lies
+in the Rowley one-conflict component, so the obstruction applies to
+all those extensions and not just to the examples used to find it.
+
 \section{Scope and reproducibility}
 The earlier closed component on $[207]$ used only entirely valid
 recolorings before attempting an extension. This result allows a conflict

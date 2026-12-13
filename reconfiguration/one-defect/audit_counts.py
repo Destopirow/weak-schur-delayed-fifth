@@ -121,6 +121,17 @@ def totals(directory):
     assert count==[7900076005028858,1923534126318298,8207284438880]
     print('component counts',count,'total',sum(count),
           'Rowley',sum(by_vertex[v] for v in target))
+    f={int(i):c for i,c in json.loads((ROOT.parent/'component.json').read_text())['frozen'].items()}
+    assert len(f)==145 and set(A)<=f.keys() and all(W[i]==c for i,c in f.items())
+    pairs={c:[(i,N-i) for i,ci in sorted(f.items()) if ci==c and i<N-i and f.get(N-i)==c]
+           for c in COL}
+    assert tuple(map(len,pairs.values()))==(2,8,5,1,4) and pairs[3]==[(12,196)]
+    j=E.index((12,196,N,3))
+    assert all(D[j][i]==(c,) for i,c in f.items())
+    assert len([v for v in vertices if v[0]==j])==1 and (j,0) in target
+    assert sum(by_vertex[j,k] for k in range(3))==6098963691356
+    print('207-component words with exactly one possible at-most-one-conflict extension:',by_vertex[j,0])
+
 
 def main():
     if argv[1]=='totals':

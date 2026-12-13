@@ -14,6 +14,10 @@ Allowing a **second** simultaneous conflict is enough to pass between any pair o
 
 The obstruction to a valid 208-coloring is proved only for a conflict budget of one. The exact five-color weak Schur number is not determined.
 
+## All one-conflict extensions of the earlier 207-component
+
+Exactly **6,098,963,691,356** words of the [earlier closed 207-component](../README.md) admit a length-208 extension with at most one conflict. Each has a unique such extension: append label 3. All these extensions lie in the Rowley one-conflict component. This follows by counting the fixed-color pairs of the 145 anchors that sum to 208 and identifying the one possible fiber. The final counts command below checks the pair counts and reproduces the exact extension count.
+
 ## Replay
 
 From the repository root, use Python 3, gzip and [drat-trim](https://github.com/marijnheule/drat-trim/tree/2e3b2dc0ecf938addbd779d42877b6ed69d9a985):
