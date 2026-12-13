@@ -34,6 +34,8 @@ A [matching refinement](difference-exceptions/matching-two/README.md) covers thr
 
 A [bounded matching refinement](difference-exceptions/matching-three-643/README.md) excludes maximum old matching size three for ten common starts of three shifts. Outside the two known shapes there must be four pairwise disjoint old edges.
 
+An [exact three-shift census](reconfiguration/three-shift-census/README.md) counts the 672 possible saturated profiles inside the known 207 component, including 106 words realizing all of them.
+
 ## What is new
 
 Eliahou, Marín, Revuelta, and Sanz (2012) ruled out a coloring of [197] that keeps a particular entire fifth color class fixed. The new computational result covers every five-coloring subject to the single prefix hypothesis. The existing 196-element construction, whose fifth color first occurs at 67, shows sharpness. Earlier results for special sets impose a different restriction.

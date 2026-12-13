@@ -8,6 +8,8 @@ This does not prove that a coloring of [1,208] is impossible. It proves that a s
 
 The [two-block rigidity theorem](anchor-blocks/README.md) recognizes this component up to relabeling by the monochromaticity of any two of its five frozen blocks. Therefore a length-208 coloring can preserve at most one block. The [one-exception strengthening](anchor-blocks/one-exception/README.md) requires at least two exceptions in every pair of blocks.
 
+The [exact three-shift census](three-shift-census/README.md) counts the saturated profiles throughout this component and establishes geodesic convexity of their intersections.
+
 ## Reproduce
 
 From the repository root, run:
