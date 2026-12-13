@@ -1,0 +1,163 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.90in]{geometry}
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\title{Rigidity at Two Small Difference Saturations\\in Weak Schur Colorings}
+\author{Destopirow}
+\date{14 December 2026}
+\hypersetup{pdftitle={Rigidity at Two Small Difference Saturations in Weak Schur Colorings},pdfauthor={Destopirow},pdfkeywords={weak Schur, difference sets, finite classification, saturation, doubling pairs, three colors}}
+\begin{document}
+\maketitle
+For a finite set $S$ of integers write $D(S)=\{y-x:x,y\in S,\ x<y\}$.
+A coloring of a set of positive integers is weakly sum-free if it has
+no monochromatic equation $a+b=c$ involving distinct summands, with all
+three integers in the colored set. No contiguous interval is required.
+
+\begin{theorem}
+If $D(S)$ for nine distinct integers admits such a two-coloring, then,
+up to translation and positive scaling, $S$ has one of the following shapes:
+\[
+ \{0,1,\ldots,8\},\qquad \{0,6,8,10,11,12,14,16,22\}.
+\]
+Up to swapping the two colors, the respective color classes on the
+differences are
+\[
+\begin{array}{c|cc}
+\text{first shape}  & \{1,2,4,8\} & \{3,5,6,7\}\\
+\text{second shape} & \{1,2,4,8,11,16,22\} & \{3,5,6,10,12,14\}.
+\end{array}
+\]
+\end{theorem}
+
+\begin{theorem}
+Let $Y$ consist of ten distinct positive integers, all in an old color
+$a$. Suppose $Y\cup D(Y)$ has a weakly sum-free coloring with labels
+$a,b,c$. Then either $Y$ partitions into five pairs $\{x,2x\}$, or $Y$
+is a positive scaling of one of
+\[
+ E_1=\{9,10,\ldots,18\},\qquad E_2=\{9,10,12,13,14,15,16,17,18,20\}.
+\]
+Before scaling, the fresh colors on $Y\cup D(Y)$ are
+\[
+\begin{array}{c|cc}
+ & b & c\\
+ E_1 & \{1,2,4,8\} & \{3,5,6,7\}\\
+ E_2 & \{1,2,4,8,11\} & \{3,5,6,7\}.
+\end{array}
+\]
+The pairing conclusion is necessary and does not assert that every
+paired set admits a coloring.
+\end{theorem}
+
+\section{Why the finite enumeration is exhaustive}
+The elementary shifted intersection bound applies to these finite domains.
+Fix shifts $p_c$ for $m$ distinct colors. Consider a family of points $x$ for which every $x-p_c$ is in the colored domain and has color $c$. Let $q$ be the least point. If $x-q$ has one of the
+already prescribed colors, the weak condition forces $x=2q-p_c$ for
+its shift $p_c$. Two differences with distinct old colors cannot both
+be exceptional: for candidate points $x=2q-p_c$, $y=2q-p_d$ the common
+integer $x-p_d=y-p_c$ would have different colors. Each new color
+defines a shifted family with one more condition. Thus the sizes are
+bounded by $B_0=2$ and $B_j=2+jB_{j-1}$ for $j$ unprescribed colors.
+The reasoning only needs all compared differences to be present, which
+holds for the families formed from the differences in each theorem.
+
+Color the edges of the ordered points by their differences. Every
+monochromatic triangle is forced to be an arithmetic progression, because
+its two shorter sides sum to its longest side. Write the resulting
+conditions as homogeneous equalities on the strictly positive successive
+gaps. Two equalities whose sum or difference is nonzero and of one sign
+cannot coexist.
+
+For nine points, at every vertex and for each color, the positive distances
+to neighbours on either chosen side form one same-color family in a
+two-color difference domain, hence have at most $B_1=4$ members.
+This argument can use the distances as points, with no additional anchor
+color imposed. Enumerate the edges in order of increasing larger endpoint
+and identify the two color names by the first edge. The positive-gap
+and degree tests leave 22 graphs. Exact linear elimination excludes 12
+by coincident points and eight by a forced distance with two colors.
+The remaining two give the displayed positive integer shapes. Direct
+testing of all distinct summand pairs verifies the colorings.
+
+For ten points, include the anchor 0 and give every edge from 0 the old
+color. Any old-colored edge between points of $Y$ has the form $x,2x$,
+because both points also have color $a$. As the larger endpoint grows,
+the sources of these old edges grow strictly. For a rightward fresh
+color, the target $y$ and its distance from the fixed point give two
+positive-shift color constraints. There are at most $B_1=4$ targets per
+fresh color. In particular the smallest point of $Y$ must have
+a doubled partner, so it is the source of the first old edge.
+The enumeration uses \emph{only} the rightward fresh-color degree
+bound. A reflected degree bound is not valid with the anchor held fixed;
+for example, the points $0,12,24,48,54,69,84$ have old color on the positive
+points, with fresh classes $\{15,30,36,60,72\}$ and
+$\{6,21,42,45,57\}$ on their other differences. The last point has five
+leftward neighbours of one fresh color.
+
+The ten-point enumeration keeps an ordered edge coloring only if
+monochromatic triangles can satisfy the positive-gap sign tests and
+exact arithmetic-progression elimination tests. It never discards
+an unpaired candidate solely from a color count on its left.
+Perfectly matched abstract cases need no further test for the
+dichotomy. The nine other survivors all have rank nine on ten gaps.
+An independent decoder solves their equations in point coordinates
+over the rationals, makes primitive integer representatives and
+tests every distinct same-colored summand pair. Two give $E_1,E_2$;
+seven force a monochromatic $1+2=3$, $2+19=21$, or $2+30=32$.
+This final test matters because an equation between three distinct
+difference values does not require their representing edges to form a
+triangle.
+
+\begin{corollary}
+If the differences of 31 distinct integers admit a three-color weakly
+sum-free coloring, their diameter $M$ is divisible by three. After
+a suitable orientation and translation their point set contains
+$\{0\}\cup dE_1$ or $\{0\}\cup dE_2$, for a positive integer $d$.
+In particular the differences contain $d\cdot[1,18]$.
+\end{corollary}
+\begin{proof}
+At each endpoint, the thirty positive distances split into three
+same-color groups of at most $B_2=10$ members, so each has size ten.
+Every group has sum divisible by three by the ten-point theorem; in
+the exceptional cases their primitive sums are 135 and 144.
+The two sums of all distances add to $31M$, so $3\mid M$.
+If all groups at both endpoints were paired, translate the left
+endpoint to zero. For any point $0<x<M/2$, its right-end distance
+$M-x$ must be the doubled member of a pair, so $(M+x)/2$ is a point.
+On the left it is also a doubled member, so $(M+x)/4$ is a point.
+Iteration strictly contracts towards $M/3$ and preserves the finite
+set of points below $M/2$. Therefore the only such positive point
+would be $M/3$. Reflecting gives at most one point above $M/2$ and
+below $M$, contradicting 31 points. An exceptional group must occur.
+The displayed sizes and differences of $E_1,E_2$ imply the final inclusion.
+\end{proof}
+
+There is also an application of the nine-point theorem without any
+signed degree hypothesis. If a ten-point pattern has only two fresh
+difference colors except for one edge of an old color, delete either
+endpoint of that edge. The two resulting nine-point sets share eight
+points. The only way two distinct nine-point templates above can
+share such a shape is to delete opposite end points of the equally
+spaced template. This is checked by normalizing the eight-point
+deletion shapes. Thus the ten points form an arithmetic progression,
+the lone old difference is $9d$, and the distances $d,2d,4d,8d$ share
+one fresh color.
+
+\paragraph{Prior art and scope.}
+Difference and pivot arguments in the weak Schur problem go back to
+\href{https://doi.org/10.4064/aa101-4-6}{Bornsztein} and related work.
+The second exceptional example already occurs in the small entries of
+Table 2 of \href{https://cdn.aaai.org/ojs/8147/8147-13-11674-1-2-20201228.pdf}{Le Bras et al.};
+we claim the exhaustive dichotomy, not discovery of that example.
+The conditions here are local rigidity conditions; they do not determine
+$\mathrm{WS}(5)$ or, by themselves, imply a new numerical bound on it.
+
+\paragraph{Reproduction and disclosure.}
+A plain Python nine-point enumeration, an integer C++17 ten-point
+enumeration to be built with overflow traps, and a separate Python
+decoder are supplied. GPT-6.3 Astra found the classifications;
+a separate assistant audited the pruning conditions, independently
+checked the decoders, and replayed the enumerations.
+\end{document}
