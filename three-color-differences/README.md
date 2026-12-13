@@ -1,6 +1,6 @@
 # Three weak colours on positive differences
 
-**Current upper bound: 29 points with no diameter restriction.** See the [complete argument and exact replay](unbounded-complete/README.md). This directory preserves the earlier 30-point bound and its independent verification.
+**Current upper bound: 28 points with no diameter restriction.** See the [29-point obstruction and complete replay](unbounded-28/README.md). The [earlier bound of 29 points](unbounded-complete/README.md) and its independent verification remain available, alongside the 30-point result below.
 
 ## Earlier unrestricted 30-point bound
 
