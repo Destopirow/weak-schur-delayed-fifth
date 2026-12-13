@@ -16,6 +16,8 @@ A companion result classifies the component containing both public 207-element s
 
 两份公开 207 染色之间可以合法地逐点换色，所在分量共有约 7.29 万亿个方案；但 145 处始终固定，整个分量都不能直接延拓到 208。
 
+A [local-word recognition theorem](reconfiguration/windows/README.md) identifies this component among valid colorings via a position-independent dictionary of eight-letter windows. No length-208 coloring can be built solely from that dictionary.
+
 ## What is new
 
 Eliahou, Marín, Revuelta, and Sanz (2012) ruled out a coloring of [197] that keeps a particular entire fifth color class fixed. The new computational result covers every five-coloring subject to the single prefix hypothesis. The existing 196-element construction, whose fifth color first occurs at 67, shows sharpness. Earlier results for special sets impose a different restriction.

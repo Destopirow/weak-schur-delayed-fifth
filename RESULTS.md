@@ -7,6 +7,7 @@
 | [Recursive endpoint certificates](recursive/README.md) | Every five-coloring of `[645]` and any larger interval, with no restrictions on color classes | Any length from 208 through 644 |
 | [Delayed fifth color](README.md) | A valid coloring of `[197]` in which the first 62 positions use at most four colors; the restricted maximum is 196 | A fifth color first appearing by position 62 |
 | [Recoloring component and anchor distance](reconfiguration/README.md) | Searching by legal one-position recoloring from either public 207 witness and then appending one position cannot reach 208; any 208 witness must already disagree on at least 13 of the 145 component anchors on `[207]`, in the paper's common label convention | Other components, or searches that allow intermediate violations or multiple simultaneous changes |
+| [Local word recognition](reconfiguration/windows/README.md) | Recombining only the component’s allowed eight-site windows, without fixed source positions, cannot give a valid coloring of length 208. With start residues modulo four retained, width five also suffices. | Colorings that introduce new local windows; the shortest sufficient widths are not determined |
 
 The closed component has 7,291,238,011,864 labeled colorings and diameter 52. It is not a count or classification of all length-207 colorings. A satisfying model of a partial endpoint formula is not a coloring of `[N]`; a search timeout is not a refutation.
 
