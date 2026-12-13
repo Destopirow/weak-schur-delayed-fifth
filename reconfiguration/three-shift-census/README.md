@@ -20,6 +20,8 @@ The table consists of rows **color at 52, available color-0 shifts, available co
 
 Each intersection of specified saturation conditions is geodesically convex in the single-site graph. Every required site has its safe default as its prescribed label. Resetting those sites to their defaults maps any coloring in the component back into the intersection. An edge either remains a legal single-site edge or collapses. Any path between intersection members that leaves the intersection changes a pinned site on some edge, which collapses, so such a path cannot be shortest.
 
+The [distance addendum](radii/README.md) gives exact maximum distances 5 to any saturation and 26 to simultaneous saturation of every profile.
+
 ## Replay
 
 Run from this directory with Python 3, a C++17 compiler and Bash:
