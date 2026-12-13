@@ -1,0 +1,58 @@
+\documentclass[10pt]{article}
+\usepackage[margin=.83in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\title{Two Exceptional Pairs in Weakly Two-Coloured Difference Sets}
+\author{Destopirow research notes: Weak Schur five}
+\date{13 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+If all but two pairs of points use two weakly sum-free positive-difference palettes, there are at most ten points. For ten points and exactly two exceptional pairs we find 14 marked types, up to translation, positive scaling and fresh-colour swap. Ten common starts of three differently coloured shifts admit just one of these shapes when exactly two pairs have an old-colour difference. The finite check uses rational linear algebra on eight vertices, then glues eight- and nine-point sets across seven shared vertices.
+\end{abstract}
+
+In a finite ordered set $X$, mark a pair exceptional precisely when its positive distance is outside the two fresh palettes. The palettes themselves are disjoint and weakly sum-free: no distinct $a,b$ in either palette have $a+b$ in that palette. Equal distances must therefore have identical marking and, when fresh, identical colour. Counts refer to pairs, not distinct distance values.
+
+\begin{theorem}
+An eleven-point set requires at least three exceptional pairs. This is sharp. Ten points with exactly two exceptional pairs have 14 marked, freshly coloured shapes, counting reflections separately. In 10 types the marked edges meet and in four they are disjoint.
+\end{theorem}
+
+\begin{lemma}\label{l:nine}
+Only two nine-point shapes have no exceptional pair:
+\[
+\{0,1,\ldots,8\},\quad \{0,6,8,10,11,12,14,16,22\}.
+\]
+Each has one fresh colouring up to swap. There are 22 coloured and 20 uncoloured eight-point shapes; 17 coloured shapes embed, after translation and scaling, in a nine-point shape.
+\end{lemma}
+Here and below the normalization divides distances by their common divisor. The enumeration is detailed on p.~2. No ten-point set is fully fresh by the bound of four neighbours per colour on each side. If exactly one edge is exceptional on ten points, delete either endpoint. The two remaining fully fresh sets of nine intersect in eight points. Comparing the 18 normalized single deletions of the two nine-point shapes in Lemma~\ref{l:nine}, the sole duplicate is the ordinary progression with either extreme deleted. If both nine-point copies arose by deleting the same index, the common ordered eight coordinates would determine the identical translation and scale and give identical copies. Thus the ten points are a progression and the exceptional edge is exactly its extremes.
+
+If there are at most two exceptional pairs on eleven points and they share a vertex, delete it to get ten fully fresh points. The cases with fewer than two edges also allow such a deletion. Otherwise, delete either endpoint of one edge. Both ten-point remnants have exactly one marked edge, the same other edge. Each is the unique ten-term progression bounded by that edge's two endpoints. The remnants are distinct, a contradiction. Sharpness follows on $\{0,\ldots,10\}$ by putting 9 and 10 outside the fresh palettes $\{1,2,4,8\}$ and $\{3,5,6,7\}$; there are exactly three such pairs. Restriction to eleven points also rules out larger sets with at most two exceptional pairs.
+
+\begin{theorem}\label{t:anchors}
+Suppose $\chi$ weakly five-colours $[1,N]$. Let $X$ consist of ten starts of the same three offsets with distinct specified colours, all tested positions lying in $[1,N]$. If exactly two pairs of starts have positive distance in one of these three old colours, the normalized starts, treating the order as fixed, are
+\[
+(0,1,3,4,5,6,7,8,9,11).
+\]
+The marked pairs are $(0,9)$ and $(1,11)$ in these coordinates and their distances have the same old colour.
+\end{theorem}
+
+\newpage
+\section*{Finite enumeration and verification}
+For a vertex $x$, choose its first later neighbour $p$ of colour $a$. Other later neighbours of that colour have differences from $p$ of the second colour $b$, with at most one exception at $2p-x$. Of the $b$-neighbours just obtained, take the first $q$. A further neighbour $z$ in that group must have $z=2q-x$ if $z-q$ has colour $a$, or $z=2q-p$ if it has colour $b$. Both are impossible together because $(2q-x)-p=(2q-p)-x$ would get both colours. Hence there are at most four later neighbours of colour $a$. Reflection proves the corresponding earlier bound. This argument only concerns fully fresh sets.
+
+Enumerate two-colourings of the complete graph on the ordered eight or nine positions, up to a colour swap. Reject excess degrees on either side. A monochromatic triangle forces an arithmetic progression, as its shorter sides otherwise give a distinct-addend sum. For each two imposed progression equations, their sum and difference cannot be a nonzero vector with all coefficients of one sign in the positive consecutive gaps. There are 2,417 and 22 leaf graphs, respectively. Apply exact rational elimination to the progression equations at each leaf. Reject a vanishing distance, or forced equality of differently coloured distances. Every surviving linear space is one-dimensional after setting $x_0=0$; read off the primitive ordered integer solution and check all distinct-addend sums in its two palettes. This proves Lemma~\ref{l:nine}. See \texttt{eight.py} and \texttt{eight\_independent.py}, which use different vertex orders and linear coordinates.
+
+To prove the ten-point classification, an eight-point candidate can be aligned with any ordered seven-point set by omitting one point, testing the normalized seven positions, and applying the uniquely determined positive affine map. There are two cases.
+\begin{enumerate}
+\item If the marked pairs are $pq,pr$, start with the fully fresh nine points omitting $p$. Remove $q,r$ from this set and extend the remaining seven by the eight-point table to recover $p$.
+\item If the pairs are $pq,rs$, start with a fully fresh eight points omitting $p,r$. Replacing $q$ by $p$ and replacing $s$ by $r$ each yields a fully fresh eight-point set. The two alignments, each sharing seven original points, recover the two missing points.
+\end{enumerate}
+Reject agreement of a fresh and a marked distance, retain the initial fresh palette constraints, and enumerate both colours on every unresolved fresh distance. Recheck all distinct-addend sums. This is exhaustive in both cases and gives the 14 types in \texttt{10-tables.json}. An independent check not using the gluing enumerates normalized sets and every possible exceptional distance selection up to any supplied diameter.
+
+\paragraph{The three-shift filter.}
+Write the actual starts as $p+dX$, with integer $d>0$ and normalized $X$. If the pair $(x,y)$, $x<y$, is marked and has the specified colour of shift $i$, then the distinct-addend prohibition forces $d(y-x)=p+dx+i$: both are positive addends of the same colour and have the same-colour sum $p+dy+i$. Put $h=y-2x$. The entire shifted class at that anchor, divided by $d$, must therefore contain $X+h$, with $h>0$. Different $h$ are different anchors and thus different colours; their translated sets must be disjoint from each other and from all fresh distances. Each must be weakly sum-free. The script applies these necessary tests to all 14 rows; only the shape in Theorem~\ref{t:anchors} survives. The shape occurs in a valid colouring of $[1,44]$: the shifts $0,12,24$ have colours $2,3,4$ at exactly the starts $9+X$ in the word checked by \texttt{witness.py}. The result does not change the numerical bounds on $WS(5)$.
+
+\paragraph{Relation to prior work.}
+For classical weak Schur bounds see P.~Bornsztein, \emph{On an extension of a theorem of Schur}, Acta Arithmetica 101 (2002), 395--399, and S.~Eliahou et al., \emph{Weak Schur numbers and the search for G.~W.~Walker's lost partitions}, Computers \& Mathematics with Applications 63 (2012), 175--182. The earlier \texttt{difference-rigidity} note in this repository proves the nine-point classification. The present result concerns small marked perturbations of that classification, not ordinary weakly sum-free partitions of intervals.
+\end{document}

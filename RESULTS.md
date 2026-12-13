@@ -12,6 +12,7 @@
 | [One-conflict recoloring barrier on 208 positions](reconfiguration/one-defect/README.md) | From Rowley’s specified one-conflict extension, no path of single-position moves with at most one monochromatic weak Schur triple reaches zero conflicts | Other starts, multi-position moves, or paths that allow at least two conflicts |
 | [Small difference-set rigidity](difference-rigidity/README.md) | Classifies nine-point two-color difference sets and ten same-color points under a three-color difference condition; any three-color 31-point difference configuration has diameter divisible by three | Numerical improvements to WS(5) do not follow from this alone |
 | [Three-colored positive differences](three-color-differences/README.md) | No set of 31 distinct integers has all positive differences partitionable into three weakly sum-free colors, regardless of diameter | Sharpness at 30 and an improvement to unrestricted WS(5) do not follow from this theorem |
+| [Two exceptional difference pairs](difference-exceptions/README.md) | Eleven points with at most two pairs outside two fresh weakly sum-free palettes. Exactly 14 marked types on ten points with two exceptions; only one is possible for three differently colored shifts. | Three or more exceptional pairs or a better unconditional bound for WS(5). |
 
 The closed component has 7,291,238,011,864 labeled colorings and diameter 52. It is not a count or classification of all length-207 colorings. A satisfying model of a partial endpoint formula is not a coloring of `[N]`; a search timeout is not a refutation.
 

@@ -24,6 +24,8 @@ The [one-conflict barrier](reconfiguration/one-defect/README.md) rules out reach
 
 The [small difference-set rigidity results](difference-rigidity/README.md) classify two local extremal configurations. The classification is used in the [thirty-point upper bound for three-colored differences](three-color-differences/README.md), which excludes any 31-point configuration regardless of diameter.
 
+The [two-exception theorem](difference-exceptions/README.md) proves that eleven points need at least three pairs outside two fresh weakly sum-free difference palettes. It classifies all ten-point cases with two exceptional pairs, including the only possible three-shift shape, with a verified interval witness.
+
 ## What is new
 
 Eliahou, Marín, Revuelta, and Sanz (2012) ruled out a coloring of [197] that keeps a particular entire fifth color class fixed. The new computational result covers every five-coloring subject to the single prefix hypothesis. The existing 196-element construction, whose fifth color first occurs at 67, shows sharpness. Earlier results for special sets impose a different restriction.
