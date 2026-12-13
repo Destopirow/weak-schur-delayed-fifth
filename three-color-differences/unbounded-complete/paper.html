@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>A 29-point upper bound for three weak colours on positive differences</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">A 29-point upper bound for three weak colours on
+positive differences</h1>
+</header>
+<h1
+id="a-29-point-upper-bound-for-three-weak-colours-on-positive-differences">A
+29-point upper bound for three weak colours on positive differences</h1>
+<p><strong>Abstract.</strong> Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
+be a finite set of integers. If the positive differences of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
+can be coloured with three colours so that there are no same-colour
+distinct
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>,</mo><mi>b</mi><mo>,</mo><mi>a</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a,b,a+b</annotation></semantics></math>,
+then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>X</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>≤</mo><mn>29</mn></mrow><annotation encoding="application/x-tex">|X|\leq29</annotation></semantics></math>.
+No bound on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>max</mo><mi>X</mi><mo>−</mo><mo>min</mo><mi>X</mi></mrow><annotation encoding="application/x-tex">\max X-\min X</annotation></semantics></math>
+is imposed. The proof combines endpoint rigidity with an exact finite
+enumeration of alternating paths of doubling pairs and their
+one-parameter exceptional families. This bound is not asserted to be
+sharp. It is a difference-set statement arising in the study of the
+five-colour weak Schur number; it does not by itself change the
+numerical bound for that number.</p>
+<h2 id="local-reductions">1. Local reductions</h2>
+<p>Write
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mi>x</mi><mo>−</mo><mi>y</mi><mo>:</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>∈</mo><mi>X</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>x</mi><mo>&gt;</mo><mi>y</mi><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">D(X)=\{x-y:x,y\in X,\ x&gt;y\}</annotation></semantics></math>.
+The weak-sum condition concerns only triples wholly inside
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">D(X)</annotation></semantics></math>;
+colours outside it are not assumed to exist. We may restrict to 30
+points and normalize the two endpoints to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>,
+preserving all weak-sum equations. Each endpoint then sees 29 distances,
+two monochromatic groups of ten and one of nine by the one-anchor
+bound.</p>
+<p>An endpoint ten-group either splits into five pairs
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>,</mo><mn>2</mn><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(t,2t)</annotation></semantics></math>,
+or is one of two exceptional dilations. The <a
+href="../no-endpoint-exception/">classification and no-exception
+certificate</a> excludes either exceptional dilation when the other
+ten-group exists. Thus each endpoint has ten prescribed doubling pairs,
+covering its two complete ten-groups. Retain all additional pairs given
+by the <a href="../diameter-643/">nine-group classification</a>; its
+remaining unpaired sites are specified by one of the following four
+types:</p>
+<ol type="1">
+<li>a single arbitrary point;</li>
+<li>one of 1,892 scaled integer lists of length 5, 7, or 9;</li>
+<li>a scale of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>4</mn><mo>,</mo><mn>8</mn><mo>,</mo><mn>10</mn><mo>,</mo><mn>16</mn><mo>,</mo><mn>21</mn><mo>,</mo><mn>32</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(4,8,10,16,21,32)</annotation></semantics></math>
+and an arbitrary point;</li>
+<li>a translate and positive scale of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>7</mn><mo>,</mo><mn>8</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,1,2,3,4,5,6,7,8)</annotation></semantics></math>
+or
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>8</mn><mo>,</mo><mn>10</mn><mo>,</mo><mn>11</mn><mo>,</mo><mn>12</mn><mo>,</mo><mn>14</mn><mo>,</mo><mn>16</mn><mo>,</mo><mn>22</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,6,8,10,11,12,14,16,22)</annotation></semantics></math>.
+All nine share a colour and their positive internal differences use only
+the other two colours.</li>
+</ol>
+<p>The <a href="../unbounded-singleton/">singleton certificate</a>
+treats every case with the first type at either endpoint; the present
+computation handles all remaining unordered pairs of types.</p>
+<h2 id="alternating-components">2. Alternating components</h2>
+<p>Draw each left pair as a left edge and each right pair as a right
+edge. Mark every vertex missing one of these edges, including the two
+zero-distance endpoint marks. The resulting multigraph consists of
+alternating paths and even cycles. Orient a doubling edge from distance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">2t</annotation></semantics></math>
+from its own endpoint. As physical coordinates, the left and right maps
+are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>↦</mo><mn>2</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">x\mapsto2x</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>↦</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x\mapsto2x-1</annotation></semantics></math>.
+Only
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">1/2</annotation></semantics></math>
+can have two outgoing edges, in which case its entire component is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,1/2,1)</annotation></semantics></math>.
+Remove this component when both endpoints are matched. Every remaining
+path has just one sink; the sole possible cycle is the double edge
+between
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">1/3</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">2/3</annotation></semantics></math>,
+since the relevant two-step affine maps have only their fixed points as
+periodic points.</p>
+<p>From a mark at distance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
+from its endpoint,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>
+consecutive steps toward the sink give distance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mi>a</mi></msup><mi>r</mi><mo>−</mo><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">2^a r-A(a)</annotation></semantics></math>
+in the same coordinate, where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo stretchy="false" form="prefix">⌊</mo><msup><mn>2</mn><mrow><mi>a</mi><mo>+</mo><mn>1</mn></mrow></msup><mi>/</mi><mn>3</mn><mo stretchy="false" form="postfix">⌋</mo></mrow><annotation encoding="application/x-tex">A(a)=\lfloor2^{a+1}/3\rfloor</annotation></semantics></math>.
+Joining this to a mark
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>
+steps on the same side forces
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mi>a</mi></msup><mi>r</mi><mo>−</mo><msup><mn>2</mn><mi>b</mi></msup><mi>t</mi><mo>=</mo><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">2^ar-2^bt=A(a)-A(b)</annotation></semantics></math>,
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a+b</annotation></semantics></math>
+odd. On opposite sides it forces
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mi>a</mi></msup><mi>r</mi><mo>+</mo><msup><mn>2</mn><mi>b</mi></msup><mi>t</mi><mo>=</mo><mn>1</mn><mo>+</mo><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">2^ar+2^bt=1+A(a)+A(b)</annotation></semantics></math>,
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a+b</annotation></semantics></math>
+even. The total path length is bounded by the number of pairs on the two
+sides. The two arms stay in the unit interval. These facts give a finite
+search of exact linear equations with at most four unknown positive
+scales and translates.</p>
+<h2 id="exact-search-and-colour-verification">3. Exact search and colour
+verification</h2>
+<p>The <a href="arrangement.md">implementation detail</a> accounts for
+each reflection, endpoint merger, path length and free-mark branch.
+Full-rank systems give exact rational parameters. For each retained
+point system, the cover search extends all pending site–side pairs,
+trying both half and twice the corresponding distance where allowed.
+This builds every geometric possibility without floating-point tests.
+The only additional unmarked component is the cycle just described.</p>
+<p>A useful filter is a set of 17 sites containing no nontrivial
+three-term arithmetic progression. In any three-colouring of the edges
+of its complete graph, some triangle is monochromatic: some vertex has
+six same-colour neighbours, and if no edge among them has that colour,
+the two-colour triangle argument on six vertices applies. In the
+difference colouring a monochromatic triangle would have to be an
+arithmetic progression (otherwise its two smaller positive distances are
+distinct and sum to the largest). Thus a verified set of 17
+progression-free sites suffices.</p>
+<p>Whenever that filter does not apply, a pure nine-group is on the
+left. Label it zero, fix the two colours on its internal distances, and
+try the possible assignments of the other two colours to the ten
+remaining left doubling pairs, five pairs per colour. Propagate the
+forbidden monochromatic weak triples and branch until all possibilities
+are ruled out. A second checker quotients out the pair equalities and
+uses a different exact constraint engine.</p>
+<p>Rank-deficient systems are also checked, rather than silently
+discarded. The enormous repeated family with nine identical cross-side
+arm types cannot have a valid colouring: the nine right marks occur at a
+common end (all lower or all upper) of nine distinct left pairs. At
+least four must share a left colour that differs from the right packet’s
+common colour. Their differences can use neither colour, whereas four
+distinct sites cannot have all their distances monochromatic. The
+remaining families are lines. The code checks an affine progression-free
+17-subset or explicit colour contradictions that can fail only at a
+finite list of rational parameters. Every such parameter is checked
+separately. No search cutoff is used to prove a negative result.</p>
+<h2 id="reproduction-and-scope">4. Reproduction and scope</h2>
+<p>Run <code>bash replay.sh</code> with Python 3 and a C++17 compiler
+supporting <code>__int128</code>. See the README for prerequisites and
+output checks. C++ and Python assertions must remain enabled. The
+complete branch counts are generated in the logs, not taken as
+theoretical assumptions. The geometry search handles arbitrary diameter;
+this is different from the earlier finite-diameter enumeration of the
+same numerical bound. Together all branches rule out 30 points.</p>
+<p>For related work on full-interval weak Schur partitions, see <a
+href="https://arxiv.org/abs/2005.11707">Rowley, <em>A construction for
+weak Schur partitions</em></a> and <a
+href="https://arxiv.org/abs/2611.22032">Vicenzi et al., <em>FunSearch
+and Structured SAT Search for Weak Schur Partitions</em></a>. The
+distinction between full initial intervals and arbitrary sets of
+positive differences is essential. A 29-point construction and the exact
+value of WS(5) are not established here.</p>
+</body>
+</html>

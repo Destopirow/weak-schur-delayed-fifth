@@ -1,12 +1,16 @@
-# At most thirty points with weakly three-colored positive differences
+# Three weak colours on positive differences
+
+**Current upper bound: 29 points with no diameter restriction.** See the [complete argument and exact replay](unbounded-complete/README.md). This directory preserves the earlier 30-point bound and its independent verification.
+
+## Earlier unrestricted 30-point bound
 
 Let D(X) be the positive differences of a finite set of integers. If D(X) splits into three weakly sum-free sets, then **|X| ≤ 30**, with no restriction on diameter. Distinct summands are required for a forbidden triple. This improves the simple recurrence bound of 31 for this difference-set question. It does not prove that 30 is attainable or improve the numerical bounds on WS(5).
 
 [Proof note (PDF)](note.pdf) · [LaTeX](note.tex) · [Prior rigidity calculations](../difference-rigidity/README.md)
 
-For a finite diameter, a [separate result](diameter-643/README.md) excludes 30 points if the diameter is at most 643. It does not assume or assert sharpness at 29.
+The earlier [finite-diameter result](diameter-643/README.md) excludes 30 points if the diameter is at most 643. It does not assume or assert sharpness at 29.
 
-## Replay
+## Replay of the earlier bound
 
 From the repository root, the main proof requires only Python 3:
 
