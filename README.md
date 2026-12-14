@@ -1,6 +1,6 @@
 # Delaying the Fifth Color in Weak Schur Partitions
 
-**Every two colours occupy at least nine positions at length 208:** [the deletion and difference-packing theorem](structure/rare-pair-nine/README.md) proves that even an arbitrary set of fewer than nine deletions cannot leave a weakly three-colourable subset of `[1,208]`. It does not assert sharpness or change WS(5).
+**Every two colours occupy at least ten positions at length 208:** [the deletion and modular difference-packing theorem](structure/rare-pair-ten/README.md) rules out weak three-colourability after deleting nine or fewer sites of `[1,208]`. The [earlier nine-deletion certificate](structure/rare-pair-nine/README.md) remains available. The improvement is a necessary structure condition, not an unrestricted WS(5) bound.
 
 **Three-colour distance codes with arbitrarily many blanks:** [exact span `14h+13` and all extremizers](structure/three-colour-arbitrary-erasures/README.md) for every `h>=1` at orders 9–13. A sharp one-erasure transition at order 14 drops the maximum span from 27 to 19. The proof uses short finite replays and general gap bounds, not a separate search for each h.
 

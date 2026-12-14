@@ -75,3 +75,5 @@ The slower separate `node verify-independent.js` derives tracks from their physi
 **中文摘要：**在 1 到 208 中至少删去 9 个数，剩下的数才有可能弱三染色；被删集合本身不需要能用两色染。故任何潜在的 208 弱五染色中，任意两个颜色类合计至少出现 9 次。尚不知删 9 个是否可行，也未改五色弱 Schur 数的界。
 
 Keywords: weak Schur number, N=208, rare colour pairs, weak three-colouring after deletions, exact hitting-set certificate, difference packings, at least nine deletions.
+
+The lower bound has since been [raised to ten](../rare-pair-ten/README.md) by treating all 16 hit/miss cases with nine deletions.
