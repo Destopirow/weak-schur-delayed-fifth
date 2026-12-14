@@ -1,5 +1,7 @@
 # Delaying the Fifth Color in Weak Schur Partitions
 
+**New conditional residue restriction at length 208:** [paired residues at moduli 21–23](structure/paired-residue-sumfree-208/README.md). When all multiples use only three specified colours, the fully retained non-self-opposite residue pairs form a strongly sum-free set, without a periodicity assumption. No change to unrestricted WS(5).
+
 **Sharper structure at length 208:** [any three named classes occupy at least 56 positions](structure/three-names-56/README.md), hence any two occupy at most 152. Proof and independent replays; no change to unrestricted WS(5).
 
 **Exact two-colour deletion law and a new five-colour constraint:** [proof and replays](structure/weak-two-deletion/README.md) give $\lfloor(n-3)/5\rfloor$ deletions for all $n\geq9$. At length 208, [the full five-colour corollary](structure/weak-two-deletion/FIVE-COLOUR.md) limits every two classes to at most 165 sites, without changing the unrestricted WS(5) bounds.
