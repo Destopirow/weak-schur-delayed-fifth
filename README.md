@@ -1,5 +1,7 @@
 # Delaying the Fifth Color in Weak Schur Partitions
 
+**Exact two-colour deletion law and a new five-colour constraint:** [proof and replays](structure/weak-two-deletion/README.md) give $\lfloor(n-3)/5\rfloor$ deletions for all $n\geq9$. At length 208, [the full five-colour corollary](structure/weak-two-deletion/FIVE-COLOUR.md) limits every two classes to at most 165 sites, without changing the unrestricted WS(5) bounds.
+
 **Delayed pair at length 208:** [nine dilated-prefix obstructions](structure/delayed-pair-d23/README.md). If a pair of colours is absent from the first 23 sites, it has at least 54 occupied sites in total. The extension to dilations $d=2,\ldots,9$ uses disjoint physical tracks. These are conditional structure bounds, not a new bound on WS(5).
 
 **Every two colours occupy at least eleven positions at length 208:** [the deletion theorem](structure/rare-pair-eleven/README.md) rules out weak three-colourability after deleting ten or fewer arbitrary sites of [1,208]. It uses disjoint signed residue tracks, a doubling restriction, and 29-point difference packings. The [earlier ten-position theorem](structure/rare-pair-ten/README.md) remains available. This is a necessary structure condition, not an unrestricted WS(5) bound.
