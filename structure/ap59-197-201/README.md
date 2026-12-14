@@ -47,3 +47,5 @@ Run `python3 verify-low.py` to enumerate and verify all 351 templates with per-l
 ```
 
 **中文摘要：**允许删掉任意一个位置，65 或 66 阶弱四色差距码的最大跨度都是 62；三个无需 SAT 求解器的 RUP 证书给出上界。这把 59 项同色等差数列的结构分类补到 197–201，未改变 WS(5) 的上下界。
+
+The same exact one-erasure span is now [proved at order 64 as well](../one-erasure64/README.md); the smaller order-65 certificates above still suffice for the AP59 extension.
