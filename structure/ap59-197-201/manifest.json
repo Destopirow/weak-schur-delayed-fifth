@@ -1,0 +1,35 @@
+[
+  {
+    "clauses": 13638,
+    "variables": 544,
+    "dimacs_sha256": "6e12ae127a81af2fd0ed382436c05f5185fcbcfcc1e7db008166831737795fea",
+    "gzip_bytes": 74647,
+    "gzip_sha256": "5ef6beb33d04c0a81b860d527207a9df448642038a44ee8bc813d8e3944b481f",
+    "rup_additions": 6585,
+    "raw_bytes": 431939,
+    "raw_sha256": "b9f34331242f393388b5570a9879cc9822f829ae7ac56daa1ca4c740a34099c3",
+    "file": "erase65v63-0.rup.gz"
+  },
+  {
+    "clauses": 13634,
+    "variables": 544,
+    "dimacs_sha256": "7fb33b715c02ec3e33b29afc87c6600b247cf75943cb53cd12d626b625984cb5",
+    "gzip_bytes": 122089,
+    "gzip_sha256": "4868079543f321dd8354c9bf5d1ab32c0caab758ea519f28ce11d8da44deb312",
+    "rup_additions": 10181,
+    "raw_bytes": 773299,
+    "raw_sha256": "50f6ed8003e5d364746321fd0bbd7ba567ea4d785eac6049fb327fd35f6bab95",
+    "file": "erase65v63-1.rup.gz"
+  },
+  {
+    "clauses": 14533,
+    "variables": 549,
+    "dimacs_sha256": "d0baf7875007e4ebdff10fc786a8a564f9d34c7106c6ff7d7c1b04beda220f75",
+    "gzip_bytes": 44981,
+    "gzip_sha256": "7aa75c90c64d632349047c0e92b22d0eb2a8f69b03d7264769d2e81bd9d5b15b",
+    "rup_additions": 4173,
+    "raw_bytes": 239588,
+    "raw_sha256": "190a573206a749c9985bc11703e3982bfd33ee739963cfd51e8e35638432c6eb",
+    "file": "erase65v63-2.rup.gz"
+  }
+]

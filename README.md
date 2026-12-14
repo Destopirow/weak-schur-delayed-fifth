@@ -1,5 +1,7 @@
 # Delaying the Fifth Color in Weak Schur Partitions
 
+**Sharp one-erasure distance codes:** [span 62 at orders 65 and 66, plus an AP59 classification for lengths 197–201](structure/ap59-197-201/README.md). Three portable proofs certify the distance-code upper bound. This extends the AP59 structural reduction without changing WS(5).
+
 **Exact AP59 structure at lengths 202–231:** [per-length four-colour reductions](structure/ap59-202-231/README.md). An AP of 59 terms can have only step 1 or the unique step-2 block; at length 208 there are 74 precisely specified residual tests. No test has been decided by this theorem.
 
 **Global AP60 reduction:** [39 candidate lengths and 81 exact global tests](structure/ap60-global-reduction/REFINEMENT3.md). No terminal solution is claimed.
