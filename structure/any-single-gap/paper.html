@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Exact one-hole weak Schur bound for four colours</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Exact one-hole weak Schur bound for four colours</h1>
+</header>
+<h1 id="the-exact-one-hole-four-colour-weak-schur-bound-is-107">The
+exact one-hole four-colour weak Schur bound is 107</h1>
+<p>A weak colouring forbids monochromatic a,b,a+b for positive distinct
+a,b. Deleting a site removes every constraint through it, not just the
+constraints on its colour.</p>
+<h2 id="a-census-with-the-hole-variable">A census with the hole
+variable</h2>
+<p>Exhaustively colour the numbers 1 through 101 with four labels,
+allowing a single omitted site. At each state, if two unassigned sites
+are forbidden in all labels, reject; if one is forbidden in all labels,
+it consumes the only possible omission unless it has already been used,
+in which case reject. When choosing a free pivot, explore every allowed
+label up to residual symmetry and, if not yet used, the option of
+omitting it. The next pivot is computed from the partial configuration
+and does not distinguish the names of unused colours. Thus for each
+colouring up to global label permutation a unique branch remains. A
+blocked unassigned vertex must in fact be the omitted vertex if the
+remaining partial word is completable.</p>
+<p>On assigning a colour to x, mark future sites equal to x+y or |x−y|
+for every previously assigned same-colour y. Whenever such a marked
+value would repeat a summand, it equals one of x,y and is already
+assigned; it is never tested as a new site. Reflected fixed-width masks
+give the same set of nonnegative differences. Every ordinary weak triple
+is detected when its last assigned member is attempted.</p>
+<p>There is no fully four-coloured 101 prefix; in fact WS(4)=66.
+Therefore a weak four-colouring of any larger interval with a single
+deletion must have used that deletion by 101. Continue every valid
+101-site configuration one site at a time through 107, retaining its
+hole and assigning each new site every available colour up to residual
+naming symmetry.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Length</th>
+<th style="text-align: right;">Orbits with hole 1</th>
+<th style="text-align: right;">Orbits with hole 4</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">101</td>
+<td style="text-align: right;">68,634,736</td>
+<td style="text-align: right;">168,632</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">102</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">249,224</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">103</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">131,792</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">104</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">61,264</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">105</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">28,672</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">106</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">44,864</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">107</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">13,568</td>
+</tr>
+</tbody>
+</table>
+<p>There are no other hole positions. The count is up to global
+permutation of the four colours, not position symmetries. A separate <a
+href="../fourth-site-gap/README.md">fixed-hole census</a> excludes
+length 108 with hole 4 and gives the independent 104–107 counts. Every
+longer colouring would restrict to one of length 108, with the early
+hole retained. This proves the exact unrestricted one-hole maximum. The
+reference enumeration used 39,606,492,758 nodes and reached its
+completion marker.</p>
+<h2 id="applying-both-lifts">Applying both lifts</h2>
+<p>Consider any five-colouring of length at least 112. If a colour is
+absent from the first 104 sites, they would form a weak four-colouring
+of [104], contrary to WS(4)=66. If it occurs just once, delete that
+site. The census forces it to be site 4. The ordinary-prefix fixed-hole
+lift has exact ceiling 111 for that case, a contradiction.</p>
+<p>For a five-colouring of length at least 208, the first 104 even
+positions form a copy of the weak Schur triple hypergraph on [104]. An
+absent colour is impossible there for the same reason. If a colour is
+used just once, its scaled site is 4 by the census; in the full word its
+only even site would then be 8. This is excluded by the independently
+checked odd-position refutations in the fixed-hole lift.</p>
+<h2 id="a-smaller-list-for-a-colour-used-exactly-twice">A smaller list
+for a colour used exactly twice</h2>
+<p>Let x&lt;y be the two positions of such a colour in a length-208
+word. Both lie in the intersection of the two projections above, so x,y
+are even and at most 104. The colour occurs in [67] and in 3·[67],
+because either set otherwise gives a four-colouring of [67]. Hence x≤66
+and at least one position is divisible by 6. If y≥102, the colour has
+only site x in [101]. Deleting x gives a 101-site one-hole word, so x
+lies in {1,4}. Since x is even, x=4, and the divisibility condition
+forces y=102 rather than 104.</p>
+<p>There are 595 pairs satisfying these tests. The earlier <a
+href="../../reconfiguration/single-block/README.md">165-site projection
+theorem</a> forces every colour to occur in W, removing 68 pairs with
+both positions outside W. The remaining 527 are listed explicitly. Other
+necessary conditions are not claimed to be exhausted.</p>
+<p>Classical background: <a
+href="https://doi.org/10.1016/j.camwa.2011.11.006">Eliahou et al., Weak
+Schur numbers and the search for G. W. Walker’s lost partitions</a>.</p>
+</body>
+</html>

@@ -38,6 +38,10 @@ A companion result classifies the component containing both public 207-element s
 
 [Fourth-site gap](structure/fourth-site-gap/README.md): the exact four-colour maximum with site 4 omitted is 107. Filling site 4 as the sole occurrence of a fifth colour in the first 104 positions gives exact full maximum 111. A length-208 word cannot have site 8 as its colour's only even occurrence.
 
+[Exact one-hole census](structure/any-single-gap/README.md): the four-colour maximum over every possible hole is 107. Every length-208 weak five-colouring would use each colour at least twice both in the first 104 positions and among the first 104 even positions. A colour appearing exactly twice has only 527 candidate position pairs.
+
+[Repair horizons after erasing one colour](structure/one-gap-repair/README.md): the exact maxima are 119 and 127 if the first 104 sites, after removal of one hole and erasure of a colour, can be filled with the remaining four colours using zero or one charged change.
+
 两份公开 207 染色之间可以合法地逐点换色，所在分量共有约 7.29 万亿个方案；但 145 处始终固定，整个分量都不能直接延拓到 208。
 
 A [local-word recognition theorem](reconfiguration/windows/README.md) identifies this component among valid colorings via a position-independent dictionary of seven-letter windows. No length-208 coloring can be built solely from that dictionary.

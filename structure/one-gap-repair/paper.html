@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Exact weak Schur horizons after erasing one colour</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Exact weak Schur horizons after erasing one
+colour</h1>
+</header>
+<h1
+id="exact-repair-horizons-after-deleting-one-colour-and-one-site">Exact
+repair horizons after deleting one colour and one site</h1>
+<p>A weak colouring forbids monochromatic positive distinct-addend
+triples a,b,a+b. Let w be such a five-colouring through N≥104. Fix a
+colour c and a hole g among the first 104 sites. Form a weak word v on
+[104] minus g with the four labels other than c. We ask that v disagree
+with w at at most k indices i such that i is not g and w(i) is not
+c. Indices originally carrying the erased label c may be assigned any of
+the other labels for free. The hole may originally have had any
+label.</p>
+<p><strong>Theorem.</strong> The largest N that admits such a pair (w,v)
+is 119 for k=0 and 127 for k=1.</p>
+<p>By the <a href="../any-single-gap/README.md">one-hole census</a>,
+necessarily g=4. Call the erased label 4 and simultaneously rename the
+four retained labels in numerical first-appearance order in v. This
+renaming leaves the change count invariant. Every possible v then
+belongs to one of the four known <a
+href="../fourth-site-gap/README.md">fourth-site bins</a>. Use each bin’s
+marginal site domains; it is not necessary to assume that every
+combination of marginal choices is possible.</p>
+<h2 id="necessary-boolean-formulas-for-the-upper-bounds">Necessary
+Boolean formulas for the upper bounds</h2>
+<p>For each bin and each endpoint (120 for k=0 and 128 for k=1),
+introduce site–colour variables for both words. In v impose bin domains,
+exactly one label at every non-hole site, and every weak triple on its
+domain. In w require at least one label at each site, and include every
+weak triple for the represented labels. At-most-one rows for w are not
+needed for the upper bound: every genuine w gives a one-label
+assignment. The original label of the omitted site 4 is
+unconstrained.</p>
+<p>A nonerased choice w(i)=r, with i≠4, forces v(i)=r or a Boolean
+change bit at i. If r is absent from the bin domain, the equality option
+is false. Bound the total number of change bits by k. For k=0, restrict
+the domain of w(i) in advance to the bin’s other labels together with
+the erased label, and omit change bits. In all cases a real admissible
+pair satisfies the necessary formula for its bin, by setting a bit
+exactly at each changed nonerased site.</p>
+<p>Each of the eight formulas is unsatisfiable. The four clause counts
+at N=120 are 5,271, 4,460, 4,510, and 4,695; at N=128 they are 21,382,
+21,118, 21,129 and 21,181. A separate builder enumerates explicit
+triples and exactly reconstructs the clause multisets. All eight
+refutations were independently checked using only reverse unit
+propagation. These endpoint exclusions apply to every larger N by taking
+its prefix, since the repair hypothesis only concerns the first 104
+positions.</p>
+<h2 id="lower-witnesses">Lower witnesses</h2>
+<p>The <a href="reference/repaint-x-119">119 witness log</a> contains
+several admissible pairs with zero changes. The <a
+href="reference/repaint-x-binary1">127 witness log</a> contains an
+admissible pair whose only charged change is at site 100. Direct
+verification checks the distinct-addend condition separately in w and v
+and computes the charged change set. The omitted site is 4 in both
+cases, but it need not be coloured with the erased label in w.</p>
+<p>Thus every length-208 weak five-colouring, after erasing one chosen
+colour on its first 104 sites and deleting any one site there, requires
+at least two further changes to other colours if it can be repaired to a
+four-colouring at all. No limit on the size of the erased colour class
+is assumed.</p>
+</body>
+</html>
