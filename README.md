@@ -24,6 +24,8 @@ A weak Schur coloring forbids a monochromatic triple of distinct integers \(a,b,
 
 [Progression spectrum inside the known 207 component](reconfiguration/progression-spectrum/README.md): the possible longest lengths are 11 through 35 and 37, with exact edit distances to the reset word.
 
+[465 minimal obstructions to joining 33 of 35 anchors](structure/local-obstructions-33/README.md): each obstruction on the explicit 207 anchor set uses at most four points; a sharp general theorem gives six points for arbitrary anchors at deletion budget two.
+
 ## Unconditional upper bound: WS(5) ≤ 641
 
 The [length-642 certificate](recursive/length-642/README.md) excludes every five-colour weak Schur colouring of [1,642]. Strict reverse-unit-propagation checking and the formally verified CakeML checker independently accepted the same proof, giving **207 ≤ WS(5) ≤ 641**. [Research preprint (PDF)](recursive/length-642/paper.pdf) · [Full certificate release](https://github.com/Destopirow/weak-schur-delayed-fifth/releases/tag/v1.3.0) · [Previous length-643 proof](recursive/length-643/README.md). The exact value is not determined.

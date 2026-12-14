@@ -1,0 +1,3 @@
+Independent global maximal classes: 136 [(0, 1), (1, 16), (2, 119)]
+Independent minimal transversals: [(1, 142), (2, 182), (3, 102), (4, 39)] reduced edges 136 peak antichain 326
+PASS: exact match for all classes and obstructions, no size cap.

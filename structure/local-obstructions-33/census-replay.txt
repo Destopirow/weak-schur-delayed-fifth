@@ -1,0 +1,5 @@
+tested 8075776 per-size {9: 285, 10: 198, 11: 65, 12: 10, 13: 2, 16: 1, 17: 29, 18: 2, 19: 2, 21: 1}
+maximal 136 dropouts {0: 1, 1: 16, 2: 119}
+mandatory 207 142 common fifth class [48, 49, 52, 53, 56, 57, 60, 61, 64, 65, 68, 69, 160, 163, 164]
+post-Halo 72 distinct missing pairs 39
+MAXIMAL_33_CHECK_OK

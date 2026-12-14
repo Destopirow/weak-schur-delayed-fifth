@@ -1,0 +1,2 @@
+supports 50 required 136 forbidden 431
+MINIMAL_OBSTRUCTION_TABLE_VERIFIED [(1, 142), (2, 182), (3, 102), (4, 39)] calls 1661
