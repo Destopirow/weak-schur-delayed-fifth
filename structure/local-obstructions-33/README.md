@@ -15,7 +15,7 @@ For example, {1}, {2,161}, {10,162,194}, and {36,37,76,152} are obstructions of 
 
 ## A sharp general bound
 
-For *arbitrary* finite weakly sum-free sets B,C of positive integers, if deleting at most k members of B cannot make its union with C weakly sum-free, some subset of C of size at most max(2(k+1), binomial(k+2,2)) already witnesses the obstruction. This general bound is attained for each k; at k=2 it gives six, whereas the special anchor set above needs no obstruction larger than four. [Self-contained proof and extremal examples](general.md).
+For *arbitrary* finite weakly sum-free sets B,C of positive integers, if deleting at most k members of B cannot make its union with C weakly sum-free, some subset of C of size at most max(2(k+1), binomial(k+2,2)) already witnesses the obstruction. This general bound is attained for each k; at k=2 it gives six, whereas the special anchor set above needs no obstruction larger than four. [Self-contained proof and extremal examples](general.md). The [full sharp formula for r distinct summands and a fixed anchor count b](fixed-uniformity.md) replaces this maximum by max over 1≤j≤min(r,b−k) of (r+1−j)·binomial(k+j,j).
 
 ## Proof and checks
 
