@@ -1,10 +1,10 @@
 # Delaying the Fifth Color in Weak Schur Partitions
 
-**Global AP60 reduction:** [51 candidate lengths and 125 exact induced tests](structure/ap60-global-reduction/README.md). No terminal solution is claimed.
+**Global AP60 reduction:** [39 candidate lengths and 104 exact induced tests](structure/ap60-global-reduction/REFINEMENT2.md). No terminal solution is claimed.
 
 **Truncated three-colour lag codes:** [exact profile, mirror structure, and diagonal blocks](structure/truncated-three-mirror/README.md). With `[10,20]` monochromatic a weak four-colouring can reach 56; with `[11,22]` monochromatic it can reach only 40. This does not change WS(5).
 
-**Order-62 mirror extension:** [verified proofs and smaller induced obstruction](structure/mirror62/README.md). The order-62 through 66 rule gives a 123-point five-colour obstruction inside `[186]` and removes 12 of the 125 AP60 tests. It is not a WS(5) numerical bound.
+**Order-62 mirror extension:** [verified proofs and smaller induced obstruction](structure/mirror62/README.md). The order-62 through 66 rule gives a 123-point five-colour obstruction inside `[186]` and removes 12 of the 125 AP60 tests. The [two-wing companion](structure/mirror62/WINGS.md) leaves 104 tests in total. Neither is a WS(5) numerical bound.
 
 **Four-colour mirror exclusion:** [the 126-point obstruction inside `[195]`](structure/mirror65/README.md) needs five colours when 193 is present and four without it. It proves the order-65 and order-66 mirror property, not the order-59 version.
 
