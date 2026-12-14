@@ -2,6 +2,8 @@
 
 **Global AP60 reduction:** [51 candidate lengths and 125 exact induced tests](structure/ap60-global-reduction/README.md). No terminal solution is claimed.
 
+**Truncated three-colour lag codes:** [exact profile, mirror structure, and diagonal blocks](structure/truncated-three-mirror/README.md). With `[10,20]` monochromatic a weak four-colouring can reach 56; with `[11,22]` monochromatic it can reach only 40. This does not change WS(5).
+
 **Anchor saturation:** [B33 finite classification and 465 obstructions](structure/b33-saturation) imply that no colour in a putative 208-word uses 33 of the 35 fixed anchors.
 
 **Sharper local structural bound:** [all same-colour APs have ≤59 terms at 207≤N≤236](structure/ap60-local), in particular at 208.
