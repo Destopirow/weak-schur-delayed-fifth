@@ -1,5 +1,7 @@
 # Delaying the Fifth Color in Weak Schur Partitions
 
+**Exact AP59 structure at lengths 202–231:** [per-length four-colour reductions](structure/ap59-202-231/README.md). An AP of 59 terms can have only step 1 or the unique step-2 block; at length 208 there are 74 precisely specified residual tests. No test has been decided by this theorem.
+
 **Global AP60 reduction:** [39 candidate lengths and 81 exact global tests](structure/ap60-global-reduction/REFINEMENT3.md). No terminal solution is claimed.
 
 **Truncated three-colour lag codes:** [exact profile, mirror structure, and diagonal blocks](structure/truncated-three-mirror/README.md). With `[10,20]` monochromatic a weak four-colouring can reach 56; with `[11,22]` monochromatic it can reach only 40. This does not change WS(5).
