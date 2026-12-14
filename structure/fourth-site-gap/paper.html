@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>The fourth-site gap in weak Schur five</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">The fourth-site gap in weak Schur five</h1>
+</header>
+<h1 id="a-fourth-site-gap-in-a-104-position-weak-schur-projection">A
+fourth-site gap in a 104-position weak Schur projection</h1>
+<p>A weak colouring has no monochromatic triple a, b, a+b with positive
+distinct addends. A colour name is immaterial; an orbit is taken under
+all permutations of the colour names.</p>
+<p><strong>Theorem.</strong> The exact maximum length for a weak
+four-colouring of the interval with site 4 removed is 107. For a weak
+five-colouring whose first 104 sites contain a colour exactly once, at
+site 4, the exact maximum full length is 111. There are 202,680 orbits
+at the latter endpoint. Separately, no weak five-colouring through 208
+can have a colour whose only <em>even</em> occurrence is site 8. These
+are restricted statements. No assertion is made here about a singleton
+at an arbitrary other location.</p>
+<h2 id="base-census">Base census</h2>
+<p>Enumerate the induced weak triples on [1,104] minus {4}. At each node
+choose an unfilled site and try every permitted used name and a single
+name for unused colours, which are interchangeable. The pivot only uses
+domain sizes and parity; it does not omit branches. On assigning x with
+a colour, its sum and positive difference with any previously assigned
+same-colour y mark future sites where that colour is forbidden. The pair
+has distinct members. If a marked site equals x or y, it is already
+occupied and is never queried as an unused site. Thus an actual triple
+is excluded exactly when its last site is considered. The code uses a
+reflected bit mask to compute negative-direction differences. All
+successful base colourings use all four names.</p>
+<p>For a full base, continue assigning the next integers in order with
+the same four names, leaving site 4 out. The resulting numbers of orbits
+at lengths 104, 105, 106, and 107 are, respectively, <strong>61,264;
+28,672; 44,864; 13,568</strong>. There is no continuation to 108, hence
+none beyond it. Reference witnesses and full census are included. The
+independently rebuilt enumerator matched the four base bins and all
+extension totals.</p>
+<p>Partition base colourings by the first occurrence positions of the
+three colours not first used and by the normalized word on the first ten
+sites excluding the hole. There are exactly four classes, with counts
+26,144, 384, 1,776, and 32,960. Keep the exact marginal domain at each
+site in each class. Explicit weak triples and the class key reconstruct
+exactly the proper list of base words in each bin: every original word
+survives, and the regenerated count equals the exact census.</p>
+<h2 id="returning-the-missing-site-as-a-fifth-colour">Returning the
+missing site as a fifth colour</h2>
+<p>Give site 4 the new label, and leave the 103 other base positions
+unchanged. Their weak sum constraint is automatic under this addition,
+since the new label appears only once. Recurse on every possible
+fifth-colour extension, now allowing all five labels at each new site.
+The only new forbidden triple is decided by two distinct complementary
+summands already coloured. The first four labels are normalized by first
+use, and the reserved fifth label is determined by site 4, so every
+orbit is counted exactly once. Through 111 there are 202,680 orbits; no
+branch reaches 112. A length-111 colouring printed in the reference
+result is a lower witness.</p>
+<h2 id="the-even-position-obstruction-at-length-208">The even-position
+obstruction at length 208</h2>
+<p>Suppose the only even site carrying some label is 8. Divide all even
+indices by two. Their word is one of the four base classes above, with
+the special label at scaled site 4. For each class fix only the even
+sites whose class marginal is a singleton. Write odd sites as 2i-1 with
+1 ≤ i ≤ 104. If an even site with a fixed label is the sum of two
+distinct odd sites, or their positive difference, those two odd sites
+cannot both carry that label. At each odd site also require at least one
+label. These are necessary conditions; no other restrictions on either
+unknown half are needed.</p>
+<p>Direct independent enumeration of triples on [1,208] reproduces the
+four necessary clause multisets. Each formula has 520 variables and
+respectively 4,875, 7,543, 7,184, and 6,455 clauses, with repeated rows
+retained. All four proof traces pass RUP verification. Therefore none of
+the four even classes can be combined with any legal odd word under this
+hypothesis.</p>
+<h2 id="context">Context</h2>
+<p>The unrestricted bounds remain 207 ≤ WS(5) ≤ 641. For the lower
+constructive precedent, see <a
+href="https://arxiv.org/abs/2611.22032">Vicenzi et al.</a> and the
+Rowley construction discussed there. This theorem only eliminates two
+explicitly specified kinds of singleton colour at length 208; it does
+not establish that every colour occurs at least twice in either half
+without considering the other possible hole positions.</p>
+</body>
+</html>

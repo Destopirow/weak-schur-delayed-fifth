@@ -36,6 +36,8 @@ A companion result classifies the component containing both public 207-element s
 
 [Single-block recognition and a 21-position obstruction to length 208](reconfiguration/single-block/README.md): if the specified 21 sites have one colour, the prefix of length 207 belongs to the known component up to relabeling. Hence every possible 208 witness must split that set and use five colours on the specified 165-site projection.
 
+[Fourth-site gap](structure/fourth-site-gap/README.md): the exact four-colour maximum with site 4 omitted is 107. Filling site 4 as the sole occurrence of a fifth colour in the first 104 positions gives exact full maximum 111. A length-208 word cannot have site 8 as its colour's only even occurrence.
+
 两份公开 207 染色之间可以合法地逐点换色，所在分量共有约 7.29 万亿个方案；但 145 处始终固定，整个分量都不能直接延拓到 208。
 
 A [local-word recognition theorem](reconfiguration/windows/README.md) identifies this component among valid colorings via a position-independent dictionary of seven-letter windows. No length-208 coloring can be built solely from that dictionary.
