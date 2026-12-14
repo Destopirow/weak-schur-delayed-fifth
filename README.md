@@ -2,7 +2,7 @@
 
 **If the first 62 integers use at most four colors, a weak Schur partition into five colors has length at most 196. The bound is attained.**
 
-A weak Schur coloring forbids a monochromatic triple of distinct integers \(a,b,a+b\), with \(a<b\). The hypothesis concerns only the first use of the fifth color. The rest of the coloring is not prescribed. This is a restricted exact maximum, not a solution of the unrestricted five-color weak Schur number \(WS(5)\). The independently checked current bounds are \(207\leq WS(5)\leq642\).
+A weak Schur coloring forbids a monochromatic triple of distinct integers \(a,b,a+b\), with \(a<b\). The hypothesis concerns only the first use of the fifth color. The rest of the coloring is not prescribed. This is a restricted exact maximum, not a solution of the unrestricted five-color weak Schur number \(WS(5)\). The independently checked current bounds are \(207\leq WS(5)\leq641\).
 
 [Results and excluded search regions](RESULTS.md) · [Paper (PDF)](paper.pdf) · [LaTeX source](paper.tex) · [196 witness](witnesses/eliahou-et-al-196.json)
 
@@ -20,9 +20,9 @@ A weak Schur coloring forbids a monochromatic triple of distinct integers \(a,b,
 
 [Progression spectrum inside the known 207 component](reconfiguration/progression-spectrum/README.md): the possible longest lengths are 11 through 35 and 37, with exact edit distances to the reset word.
 
-## Unconditional upper bound: WS(5) ≤ 642
+## Unconditional upper bound: WS(5) ≤ 641
 
-The [length-643 certificate](recursive/length-643/README.md) excludes all five-colour weak Schur colourings of [1,643]. It was checked with both RUP/DRAT and LRAT, giving **207 ≤ WS(5) ≤ 642**. [Research preprint (PDF)](recursive/length-643/note.pdf) · [Prior recursive certificates](recursive/README.md). These bounds are unconditional and distinct from the delayed-fifth-colour theorem above.
+The [length-642 certificate](recursive/length-642/README.md) excludes every five-colour weak Schur colouring of [1,642]. Strict reverse-unit-propagation checking and the formally verified CakeML checker independently accepted the same proof, giving **207 ≤ WS(5) ≤ 641**. [Research preprint (PDF)](recursive/length-642/paper.pdf) · [Full certificate release](https://github.com/Destopirow/weak-schur-delayed-fifth/releases/tag/v1.3.0) · [Previous length-643 proof](recursive/length-643/README.md). The exact value is not determined.
 
 ## A Closed Recoloring Component of 207-Element Weak Schur Partitions
 

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="Destopirow research notes: Weak Schur five" />
+  <meta name="dcterms.date" content="2026-12-14" />
+  <meta name="keywords" content="weak Schur number, WS(5), five
+colours, weakly sum-free, SAT certificate, LRAT, CakeML" />
+  <title>The Five-Colour Weak Schur Number Is at Most 641</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+  
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">The Five-Colour Weak Schur Number Is at Most 641</h1>
+<p class="subtitle">An unrestricted endpoint refutation with
+independently checked RUP and CakeML certificates</p>
+<p class="author">Destopirow research notes: Weak Schur five</p>
+<p class="date">14 December 2026</p>
+</header>
+<p><strong>Abstract.</strong> We prove that no five-colour weak Schur
+colouring of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>,</mo><mn>642</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[1,642]</annotation></semantics></math>
+exists. The formula keeps 123 endpoint sites; translated patterns with
+distinct labels bound deficits in the unobserved interval. For each
+projected cut, only one retained witness per non-ignored exceptional
+event is needed. The resulting fixed formula has 401,932 variables and
+1,416,807 clauses. Its refutation was checked both by a strict
+reverse-unit-propagation checker and, on the identical linear trace, by
+the formally verified CakeML checker. Combined with the published
+construction of length 207, this gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>207</mn><mo>≤</mo><mi>W</mi><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mn>641</mn></mrow><annotation encoding="application/x-tex">207\leq WS(5)\leq641</annotation></semantics></math>;
+the exact value remains open.</p>
+<h2 id="translated-patterns-and-exact-deficits">1. Translated patterns
+and exact deficits</h2>
+<p>A weak colouring forbids one colour on all of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>,</mo><mi>b</mi><mo>,</mo><mi>a</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a,b,a+b</annotation></semantics></math>
+for positive distinct
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>,</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a,b</annotation></semantics></math>.
+The number
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">WS(5)</annotation></semantics></math>
+is the largest
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+for which
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>,</mo><mi>N</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[1,N]</annotation></semantics></math>
+admits such a colouring with five colours. A pattern
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>
+gives distinct colours
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>c</mi><mi>i</mi></msub><annotation encoding="application/x-tex">c_i</annotation></semantics></math>
+to distinct offsets
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>,
+with minimum offset zero. Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>P</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">T(P)</annotation></semantics></math>
+be the set of starts that realise the pattern in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>,</mo><mi>N</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[1,N]</annotation></semantics></math>;
+let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>
+be the number of unused colours. Set
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">B(0)=2</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>f</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>2</mn><mo>+</mo><mi>f</mi><mi>B</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>f</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">B(f)=2+fB(f-1)</annotation></semantics></math>.</p>
+<p><strong>Lemma 1.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>P</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">|</mo></mrow><mo>≤</mo><mi>B</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>f</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">|T(P)|\le B(f)</annotation></semantics></math>.
+If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>P</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">T(P)</annotation></semantics></math>
+is nonempty, let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
+be its first start. For another start
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>&gt;</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">x&gt;p</annotation></semantics></math>,
+if
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>−</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">x-p</annotation></semantics></math>
+has an old colour
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>c</mi><mi>i</mi></msub><annotation encoding="application/x-tex">c_i</annotation></semantics></math>,
+then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>−</mo><mi>p</mi><mo>,</mo><mi>p</mi><mo>+</mo><mi>i</mi><mo>,</mo><mi>x</mi><mo>+</mo><mi>i</mi></mrow><annotation encoding="application/x-tex">x-p,p+i,x+i</annotation></semantics></math>
+form a single-colour sum. Therefore
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>−</mo><mi>p</mi><mo>=</mo><mi>p</mi><mo>+</mo><mi>i</mi></mrow><annotation encoding="application/x-tex">x-p=p+i</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn><mi>p</mi><mo>+</mo><mi>i</mi></mrow><annotation encoding="application/x-tex">x=2p+i</annotation></semantics></math>.
+Two such starts associated with distinct offsets
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>,</mo><mi>j</mi></mrow><annotation encoding="application/x-tex">i,j</annotation></semantics></math>
+would give two different colours at the site
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>p</mi><mo>+</mo><mi>i</mi><mo>+</mo><mi>j</mi></mrow><annotation encoding="application/x-tex">2p+i+j</annotation></semantics></math>.
+Hence there is at most one such old-colour start. Each unused colour on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>−</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">x-p</annotation></semantics></math>
+yields an enlarged pattern, with extra offset
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi>p</mi></mrow><annotation encoding="application/x-tex">-p</annotation></semantics></math>
+before normalisation. This proves the recurrence by induction, including
+the case
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f=0</annotation></semantics></math>.</p>
+<p>Put
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>P</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>B</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>f</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mrow><mo stretchy="true" form="prefix">|</mo><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>P</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">|</mo></mrow></mrow><annotation encoding="application/x-tex">D(P)=B(f)-|T(P)|</annotation></semantics></math>.
+Fix an offset
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>
+not in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>
+and condition on the guard
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>χ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mrow><mo stretchy="true" form="prefix">|</mo><mi>i</mi><mo>−</mo><mi>h</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>c</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\chi(|i-h|)=c_i</annotation></semantics></math>
+for all
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>
+in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>.
+If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>∈</mo><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>P</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in T(P)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>+</mo><mi>h</mi></mrow><annotation encoding="application/x-tex">x+h</annotation></semantics></math>
+is in range and has an old colour
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>c</mi><mi>i</mi></msub><annotation encoding="application/x-tex">c_i</annotation></semantics></math>,
+then one of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>+</mo><mi>h</mi><mo>=</mo><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>+</mo><mi>i</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">x+h=2(x+i)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>+</mo><mi>i</mi><mo>=</mo><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>+</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">x+i=2(x+h)</annotation></semantics></math>
+must hold. Thus the only candidate starts for old colour
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>c</mi><mi>i</mi></msub><annotation encoding="application/x-tex">c_i</annotation></semantics></math>
+are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>−</mo><mn>2</mn><mi>i</mi></mrow><annotation encoding="application/x-tex">h-2i</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>−</mo><mn>2</mn><mi>h</mi></mrow><annotation encoding="application/x-tex">i-2h</annotation></semantics></math>.
+Also enumerate the starts at which
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>+</mo><mi>h</mi></mrow><annotation encoding="application/x-tex">x+h</annotation></semantics></math>
+is out of range. An event is the list of facts giving occurrence of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>
+at that start and, for an old in-range colour, the required additional
+fact about
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>+</mo><mi>h</mi></mrow><annotation encoding="application/x-tex">x+h</annotation></semantics></math>.
+At each start at most one event holds, since colours are unique and the
+in-range and out-of-range cases are disjoint. Events with the same fact
+lists are deduplicated. Every remaining start is an occurrence of
+exactly one enlarged pattern
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>P</mi><mrow><mi>h</mi><mo>,</mo><mi>r</mi></mrow></msub><annotation encoding="application/x-tex">P_{h,r}</annotation></semantics></math>,
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
+unused and with offsets renormalised. Consequently, if
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>
+events hold, under the guard we have</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>P</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>2</mn><mo>−</mo><mi>e</mi><mo>+</mo><munder><mo>∑</mo><mrow><mi>r</mi><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> unused</mtext></mrow></mrow></munder><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>P</mi><mrow><mi>h</mi><mo>,</mo><mi>r</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">D(P)=2-e+\sum_{r\text{ unused}}D(P_{h,r}).</annotation></semantics></math></p>
+<h2 id="soundness-of-the-fixed-endpoint-formula">2. Soundness of the
+fixed endpoint formula</h2>
+<p>Set
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>642</mn></mrow><annotation encoding="application/x-tex">N=642</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><mn>41</mn></mrow><annotation encoding="application/x-tex">L=41</annotation></semantics></math>.
+The visible sites are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mi>…</mi><mo>,</mo><mn>82</mn></mrow><annotation encoding="application/x-tex">1,\dots,82</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>602</mn><mo>,</mo><mi>…</mi><mo>,</mo><mn>642</mn></mrow><annotation encoding="application/x-tex">602,\dots,642</annotation></semantics></math>.
+The formula gives each visible site exactly one colour, includes every
+ordinary weak constraint wholly inside the projection, and fixes the
+names of colours by order of first appearance on the prefix. It does not
+constrain when the fifth colour is first used. Assign each auxiliary
+threshold its actual truth value in a genuine colouring. For a singleton
+of colour
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>,
+its deficit is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>130</mn><mo>−</mo><mrow><mo stretchy="true" form="prefix">|</mo><msup><mi>χ</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>c</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">|</mo></mrow></mrow><annotation encoding="application/x-tex">130-|\chi^{-1}(c)|</annotation></semantics></math>,
+and the five singleton deficits sum to 8, so no such deficit can exceed
+8.</p>
+<p>The common boundary rows and short pair tests are as in the <a
+href="../length-643/README.md">length-643 proof</a>. In particular, at
+singleton offset
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mi>±</mi><mi>d</mi></mrow><annotation encoding="application/x-tex">h=\pm d</annotation></semantics></math>
+the guard is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>χ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">\chi(d)=c</annotation></semantics></math>.
+If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math>
+sites of colour
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
+are lost at the corresponding
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>-site
+boundary, the only in-range old-colour event counts
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mi>χ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>c</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[\chi(2d)=c]</annotation></semantics></math>.
+Thus the row requires the singleton deficit plus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>+</mo><mrow><mo stretchy="true" form="prefix">[</mo><mi>χ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>c</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">\beta+[\chi(2d)=c]</annotation></semantics></math>
+to equal two plus the child deficits. The stored partial sums and bounds
+are consequences of this identity. For negative second offsets in the
+short pair tests, the occurrence at the boundary
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mi>−</mi><mi>h</mi></mrow><annotation encoding="application/x-tex">x=-h</annotation></semantics></math>
+is forced by the guard; if no other event holds, the parent deficit is
+at least one.</p>
+<p>For a general cut, ignore some set
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math>
+of candidate events and specify a lower bound
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>m</mi><mi>r</mi></msub><annotation encoding="application/x-tex">m_r</annotation></semantics></math>
+on some unused-colour child deficits. If each unignored event fails, the
+deficit identity proves
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>P</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≥</mo><mn>2</mn><mo>−</mo><mrow><mo stretchy="true" form="prefix">|</mo><mi>I</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>+</mo><msub><mo>∑</mo><mi>r</mi></msub><msub><mi>m</mi><mi>r</mi></msub></mrow><annotation encoding="application/x-tex">D(P)\ge 2-|I|+\sum_r m_r</annotation></semantics></math>.
+In the projected form a list of visible facts meets every unignored
+event’s fact list. If all listed visible facts fail, every unignored
+event fails, even when some of its other sites are unobserved. The
+clause states that either the guard fails, a listed fact holds, a child
+threshold fails, or the parent threshold holds. When the parent is a
+singleton and the requested threshold exceeds 8, its last literal is
+identically false and is omitted. Here the projected guards can use
+distances up to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>L</mi></mrow><annotation encoding="application/x-tex">2L</annotation></semantics></math>.
+This widens the reach of the recursive tests without requiring new
+directly observed sites beyond the head and tail already defined.</p>
+<h2 id="reconstruction-and-contradiction">3. Reconstruction and
+contradiction</h2>
+<p><strong>Theorem.</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mn>641</mn></mrow><annotation encoding="application/x-tex">WS(5)\le641</annotation></semantics></math>.</p>
+<p>The ledger has 8,344 short pair tests and 329,460 recursive cuts.
+Independent arithmetic checks reconstruct the event lists using the two
+equal-addend equations above, verify coverage of every required event,
+and independently build the new projected clauses. With 1,226 repeated
+literals removed in place, the independent and reference formulas agree
+clause by clause in the same order. There are 401,932 variables and
+1,416,807 clauses.</p>
+<p>The public refutation archive is a Glucose 4.1 RUP trace. A separate
+untrusted conversion constructs explicit propagation hints. Discarding
+unused inference lines leaves 4,771,994 additions, including the empty
+clause. The identical linear trace was checked against the fixed CNF by
+an independent strict RUP checker and by CakeML’s formally verified
+<code>cake_lpr</code>. Both accepted. The solver verdict,
+hint-generating code, and trimming code are not trusted premises. The
+formal check is a check of the Boolean refutation; the arithmetic
+reduction is separately justified above and in the reconstruction. Since
+a real colouring would extend to the formula, no real colouring of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>,</mo><mn>642</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[1,642]</annotation></semantics></math>
+exists. Any longer colouring would have such a prefix. The lower bound
+207 has not changed.</p>
+<p><strong>Reproduction.</strong> The <a
+href="verification.txt">verification record</a> gives formula and
+certificate digests, counts, and tool pins. The <a
+href="README.md">repository instructions</a> regenerate the formula,
+check the independent reconstruction, and verify the certificate without
+rerunning the search.</p>
+<p><strong>References.</strong> P. Bornsztein, <em>On an extension of a
+theorem of Schur</em>, Acta Arithmetica 101 (2002), 395–399. R. Vicenzi
+et al., <a href="https://arxiv.org/abs/2611.22032"><em>FunSearch and
+Structured SAT Search for Weak Schur Partitions</em></a> (2026). Y. K.
+Tan et al., <a
+href="https://doi.org/10.1007/978-3-030-72013-1_12"><em>cake-lpr:
+Verified Propagation Redundancy Checking in CakeML</em></a> (2021).</p>
+</body>
+</html>

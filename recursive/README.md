@@ -1,6 +1,6 @@
 # Recursive Shift Certificates for the Five-Colour Weak Schur Number
 
-**Current checked bounds: 207 ≤ WS(5) ≤ 642.** See the [length-643 certificate and paper](length-643/README.md). The preceding certificates on this page rule out lengths 647, 646, 645, and 644. The method propagates deficits through nested shifts; it does not restrict the first appearance of the fifth color or assume any particular coloring template.
+**Current checked bounds: 207 ≤ WS(5) ≤ 641.** See the [length-642 certificate and paper](length-642/README.md), checked by strict RUP and CakeML, and the [previous length-643 proof](length-643/README.md). The preceding certificates on this page rule out lengths 647, 646, 645, and 644. The method propagates deficits through nested shifts; it does not restrict the first appearance of the fifth color or assume any particular coloring template.
 
 [Mathematical argument and certificate specification (PDF)](../upper-bound/recursive.pdf) · [LaTeX](../upper-bound/recursive.tex)
 
@@ -36,4 +36,4 @@ The exact endpoint reduction is explained in the paper. It is essential to retai
 
 [Smaller 644 replay with optional LRAT verification](compact-644/README.md): 276,168 derived clauses, no change to the numerical bound.
 
-中文：通过递归移位缺额的可重放计算证书，排除长度 647、646、645 和 644 的五色弱 Schur 染色，先前的无条件上界是 643；[排除长度 643](length-643/README.md) 后降至 642。精确值未定。
+中文：通过递归移位缺额的可重放计算证书，排除长度 647、646、645 和 644 的五色弱 Schur 染色，先前的无条件上界是 643；[排除长度 643](length-643/README.md) 后降至 642；现已[排除长度 642](length-642/README.md)，上界为 641。精确值未定。

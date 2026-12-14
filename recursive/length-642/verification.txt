@@ -1,0 +1,31 @@
+N=642; L=41; unrestricted five-colour weak Schur colouring.
+Arithmetic ledger: 8,344 short pair tests and 329,460 recursive cuts.
+Independent reconstruction: identical 1,416,807 ordered clauses after
+stable removal of 1,226 duplicate literals; 401,932 variables.
+
+Canonical CNF SHA-256:
+8dcd60686397c0352546ed04aa6ace180e37d56f0351b3d9bbd4a57269bec669
+Uncompressed arithmetic ledger SHA-256:
+58e339b76c46a9fb340e8f081c2569460e4bca568c407b36245bcd4eec7891e0
+
+Original gzip RUP SHA-256 (662,599,144 bytes):
+7284f34994d7228b350354e57eac7042a136e03e8ab7686ca45d6f21cc9659f1
+Original stream: 5,511,517 additions and 6,169,603 deletions.
+The raw stream has a final empty addition and passes gzip integrity.
+The original Glucose solve returned UNSAT, but this is not a premise.
+
+Untrusted compressed hint archive: 37 shards, 1,202,545,028 bytes.
+After dependency trimming, both checkers received the identical ASCII
+LRAT stream, SHA-256 (6,267,256,554 bytes):
+47ea3048946634d681153167dab65c6d877a298648bb1e1adf89fa9ba7a0812f
+
+STRICT_RUP_VERIFIED input=1416807 additions=4771994 deletions=6188715 hints=890300830 terminal=6188801
+s VERIFIED UNSAT
+
+CakeML checker upstream revision:
+033aad53d1733bd4b8ca41cf6f1b5fb5d84f8de2
+Reference Linux x86-64 executable SHA-256:
+688e465d65451c089fb6509785b4e929e8725d81e3cb1d689b3ec5c600f96ea9
+CakeML heap 3072 MiB and stack 128 MiB.
+Final streaming check elapsed 308.595 seconds; exit status 0.
+Completed 2026-12-14 04:42:43 UTC.

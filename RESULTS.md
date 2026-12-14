@@ -1,9 +1,10 @@
 # Five-color weak Schur number WS(5): checked results and search barriers
 
-**Status: 207 ≤ WS(5) ≤ 642. The exact value is open.** Here a valid coloring of `[N]` forbids `a+b=c` in one color when `a<b`. Equal addends are allowed. This is not the ordinary Schur number `S(5)`.
+**Status: 207 ≤ WS(5) ≤ 641. The exact value is open.** Here a valid coloring of `[N]` forbids `a+b=c` in one color when `a<b`. Equal addends are allowed. This is not the ordinary Schur number `S(5)`.
 
 | Checked result | What this rules out | What it does not rule out |
 |---|---|---|
+| [Recursive endpoint certificate for length 642](recursive/length-642/README.md) | Every five-colouring of `[642]` and any larger interval, with no extra restrictions; strict RUP and CakeML both verified | Any length from 208 through 641 |
 | [Recursive endpoint certificate for length 643](recursive/length-643/README.md) | Every five-coloring of `[643]` and any larger interval, with no restrictions on color classes | Any length from 208 through 642 |
 | [Conditional first-colour cap of 128](recursive/first-colour-128/README.md) | If 1 and 2 have different colours, the class of 1 cannot contain 129 elements. Both an elementary finite-mask propagation and a six-line RUP proof are supplied. | The case where 1 and 2 have the same colour, sharpness, or a new unrestricted bound |
 | [Delayed fifth color](README.md) | A valid coloring of `[197]` in which the first 62 positions use at most four colors; the restricted maximum is 196 | A fifth color first appearing by position 62 |
