@@ -25,3 +25,16 @@ exactly as unordered literal lists with the checked LRAT additions.
 This is sound because retaining clauses preserves each RUP inference.
 Gzip SHA-256:
 88683bfafbc4423c9c7da5c4e871a6eb09c5fd3ca69919b67ec8f3b8ae82a2fb
+
+Additional formal check of the same reference LRAT (2026-12-14 UTC):
+CakeML's formally verified cake_lpr, upstream revision
+033aad53d1733bd4b8ca41cf6f1b5fb5d84f8de2.
+Source: https://github.com/tanyongkiam/cake_lpr/tree/033aad53d1733bd4b8ca41cf6f1b5fb5d84f8de2
+The formula and uncompressed LRAT SHA-256 match the two digests above.
+The raw ASCII LRAT was streamed through a FIFO while independently hashing
+its uncompressed bytes. Checker, decompressor pipeline, and digest process
+all exited with status 0. Exact checker verdict: s VERIFIED UNSAT.
+Elapsed wall time: 195 seconds, including streaming and hashing.
+This was a separate check of the reference LRAT, not a new generation
+of LRAT from the public deletion-free RUP archive. The public RUP replay
+procedure above and the mathematical conclusion are unchanged.
