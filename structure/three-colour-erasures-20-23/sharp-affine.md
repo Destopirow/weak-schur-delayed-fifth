@@ -18,7 +18,7 @@ For every finite track the following sharp inequalities hold:
     m=22            7L − 26b ≤ 124       ρ(m) = 19/26
     m=23            8L − 27b ≤ 136       ρ(m) = 19/27.
 
-More precisely, write each inequality as pL−qb≤K. The coefficient q/p is the smallest slope permitting any uniform finite bound L≤(q/p)b+C, and K/p is the smallest constant term at that slope. Consequently J₃⁽ʰ⁾(m)≤floor((qh+K)/p) and J₃⁽ʰ⁾(m)/h tends to q/p as h tends to infinity. The affine bounds are **not** a claim of pointwise equality for every budget h, nor do they give counts of extremal words. These are distance-code results, not numerical bounds on WS(5).
+More precisely, write each inequality as pL−qb≤K. The coefficient q/p is the smallest slope permitting any uniform finite bound L≤(q/p)b+C, and K/p is the smallest constant term at that slope. Consequently J₃⁽ʰ⁾(m)≤floor((qh+K)/p) and J₃⁽ʰ⁾(m)/h tends to q/p as h tends to infinity. The affine bounds are **not** a claim of pointwise equality for every budget h, nor do they give counts of extremal words. The [equality supplement](affine-equality.md) classifies the budgets attaining equality in the unrounded affine inequality. These are distance-code results, not numerical bounds on WS(5).
 
 ## Sharpness
 
