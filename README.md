@@ -1,6 +1,6 @@
 # Delaying the Fifth Color in Weak Schur Partitions
 
-**Global AP60 reduction:** [39 candidate lengths and 104 exact induced tests](structure/ap60-global-reduction/REFINEMENT2.md). No terminal solution is claimed.
+**Global AP60 reduction:** [39 candidate lengths and 81 exact global tests](structure/ap60-global-reduction/REFINEMENT3.md). No terminal solution is claimed.
 
 **Truncated three-colour lag codes:** [exact profile, mirror structure, and diagonal blocks](structure/truncated-three-mirror/README.md). With `[10,20]` monochromatic a weak four-colouring can reach 56; with `[11,22]` monochromatic it can reach only 40. This does not change WS(5).
 

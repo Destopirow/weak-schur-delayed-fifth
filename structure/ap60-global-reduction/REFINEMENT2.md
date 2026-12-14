@@ -1,5 +1,7 @@
 # AP60 refinement 2: 39 candidate lengths and 104 exact tests
 
+Update: [Refinement 3](REFINEMENT3.md) reduces the global disjunction to 81 tests by signed pullbacks; the candidate length list stays the same.
+
 [The order-62 mirror rule](../mirror62/README.md) and [the gap-of-ten two-wing exclusion](../mirror62/WINGS.md) remove all 21 remaining step-four tests at starting positions 14, 18 and 22. This removes the required length range 248–259. The five necessary bands are:
 
 | Candidate lengths | Step |
