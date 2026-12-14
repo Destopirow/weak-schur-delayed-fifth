@@ -1,5 +1,7 @@
 # Delaying the Fifth Color in Weak Schur Partitions
 
+**Anchor saturation:** [B33 finite classification and 465 obstructions](structure/b33-saturation) imply that no colour in a putative 208-word uses 33 of the 35 fixed anchors.
+
 **Sharper local structural bound:** [all same-colour APs have ≤59 terms at 207≤N≤236](structure/ap60-local), in particular at 208.
 
 **New structural bound:** [all same-colour APs have ≤60 terms at N≥197](structure/ap61-global), regardless of step; a 60-term contiguous block can only be [59,118]. This does not improve the numerical bounds on WS(5).
