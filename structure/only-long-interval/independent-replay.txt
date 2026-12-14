@@ -1,0 +1,6 @@
+74 61 exit=0
+n=74 edges=1289 excluded=61, result=0 nodes=358790530
+74 62 exit=0
+n=74 edges=1290 excluded=62, result=0 nodes=358320585
+104 60 61 exit=0
+n=104 edges=2507 excluded=60,61, result=0 nodes=361964440

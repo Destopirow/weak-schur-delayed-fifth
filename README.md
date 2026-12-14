@@ -18,6 +18,10 @@ A weak Schur coloring forbids a monochromatic triple of distinct integers \(a,b,
 
 [No 64-term progression](structure/no-64-progressions/README.md): the upper bound on the length of any monochromatic arithmetic progression improves to 63 when the weak five-colouring reaches 197. This does not improve the unrestricted numerical bound on WS(5).
 
+[The only possible 61-term progression at length 208](structure/only-long-interval/README.md): it would have to be the interval [60,120], as three exact induced-gap checks rule out the other cases. Any weak five-colouring of length at least 197 has at most 61 consecutive monochromatic sites.
+
+[Nine-site relaxation of the 207 single-block recognizer](reconfiguration/nine-site-halo/README.md): in a full weak five-colouring of length 208, the specified 156-site set must already use all five colours, and at most 33 of the 35 designated B sites can share a colour.
+
 [Progression spectrum inside the known 207 component](reconfiguration/progression-spectrum/README.md): the possible longest lengths are 11 through 35 and 37, with exact edit distances to the reset word.
 
 ## Unconditional upper bound: WS(5) ≤ 641
