@@ -4,6 +4,7 @@
 
 | Checked result | What this rules out | What it does not rule out |
 |---|---|---|
+| [At least eleven deletions for weak three-colouring at 208](structure/rare-pair-eleven/README.md) | Any ten-site deletion set whose complement is weakly three-colourable; any pair of five-colour classes occupying at most ten sites | Sharpness or a change to the unrestricted WS(5) bounds |
 | [Sharp affine erasure bounds at three-colour lags 20–23](structure/three-colour-erasures-20-23/sharp-affine.md) | Densities above 18/23, 18/23, 19/26, and 19/27 respectively; affine constants are optimal, and [exact equality budgets](structure/three-colour-erasures-20-23/affine-equality.md) are classified | The exact finite span for all blank counts, or any new numerical WS(5) bound |
 | [Recursive endpoint certificate for length 642](recursive/length-642/README.md) | Every five-colouring of `[642]` and any larger interval, with no extra restrictions; strict RUP and CakeML both verified | Any length from 208 through 641 |
 | [Recursive endpoint certificate for length 643](recursive/length-643/README.md) | Every five-coloring of `[643]` and any larger interval, with no restrictions on color classes | Any length from 208 through 642 |

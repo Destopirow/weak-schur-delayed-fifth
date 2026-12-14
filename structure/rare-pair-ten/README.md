@@ -78,3 +78,5 @@ The [earlier nine-deletion lower bound](../rare-pair-nine/README.md) is preserve
 **中文摘要：**从 1 到 208 删掉 9 个数也不能弱三染，至少得删 10 个；不要求删掉的集合作任何染色。由此，任何假想的 208 弱五染色中，任意两个颜色类合计至少占 10 个位置。尚未证明删 10 个足够，也没有改变 WS(5) 的数值界。
 
 Keywords: weak Schur number WS(5), length 208, ten-deletion lower bound, weak three-colourability, sparse colour classes, modular difference packing, complete case split.
+
+The bound has been [raised to eleven](../rare-pair-eleven/README.md) by a one-hole doubling lemma and sharper three-colour difference packings.
