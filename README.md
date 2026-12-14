@@ -1,5 +1,7 @@
 # Delaying the Fifth Color in Weak Schur Partitions
 
+**Eleven-hole structural addendum at length 208:** [new mandatory residue hits](structure/eleven-hole-residue-hits/README.md) prove four additional necessary conditions in the weak three-colour deletion problem and record a failed ten-lag route. No change to the unrestricted WS(5) interval.
+
 **New conditional residue restriction at length 208:** [paired residues at moduli 21–23](structure/paired-residue-sumfree-208/README.md). When all multiples use only three specified colours, the fully retained non-self-opposite residue pairs form a strongly sum-free set, without a periodicity assumption. No change to unrestricted WS(5).
 
 **Sharper structure at length 208:** [any three named classes occupy at least 56 positions](structure/three-names-56/README.md), hence any two occupy at most 152. Proof and independent replays; no change to unrestricted WS(5).
