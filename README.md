@@ -4,6 +4,8 @@
 
 **Truncated three-colour lag codes:** [exact profile, mirror structure, and diagonal blocks](structure/truncated-three-mirror/README.md). With `[10,20]` monochromatic a weak four-colouring can reach 56; with `[11,22]` monochromatic it can reach only 40. This does not change WS(5).
 
+**Four-colour mirror exclusion:** [the 126-point obstruction inside `[195]`](structure/mirror65/README.md) needs five colours when 193 is present and four without it. It proves the order-65 and order-66 mirror property, not the order-59 version.
+
 **Anchor saturation:** [B33 finite classification and 465 obstructions](structure/b33-saturation) imply that no colour in a putative 208-word uses 33 of the 35 fixed anchors.
 
 **Sharper local structural bound:** [all same-colour APs have ≤59 terms at 207≤N≤236](structure/ap60-local), in particular at 208.
