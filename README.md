@@ -16,6 +16,10 @@ A weak Schur coloring forbids a monochromatic triple of distinct integers \(a,b,
 
 [Global progression obstruction](structure/progression-thresholds/README.md): any weak five-colouring of length at least 197 has no 65-term monochromatic progression. The exact maxima at lengths 194, 195 and 196 are 68, 67 and 65, respectively.
 
+[No 64-term progression](structure/no-64-progressions/README.md): the upper bound on the length of any monochromatic arithmetic progression improves to 63 when the weak five-colouring reaches 197. This does not improve the unrestricted numerical bound on WS(5).
+
+[Progression spectrum inside the known 207 component](reconfiguration/progression-spectrum/README.md): the possible longest lengths are 11 through 35 and 37, with exact edit distances to the reset word.
+
 ## Unconditional upper bound: WS(5) ≤ 642
 
 The [length-643 certificate](recursive/length-643/README.md) excludes all five-colour weak Schur colourings of [1,643]. It was checked with both RUP/DRAT and LRAT, giving **207 ≤ WS(5) ≤ 642**. [Research preprint (PDF)](recursive/length-643/note.pdf) · [Prior recursive certificates](recursive/README.md). These bounds are unconditional and distinct from the delayed-fifth-colour theorem above.
