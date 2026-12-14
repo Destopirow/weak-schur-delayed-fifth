@@ -23,7 +23,9 @@ For L≤32 search the entire track. For L>32 split after floor(L/2) sites. By re
 
 For a fixed W, masks record all sites where a particular colour is barred by a previously selected position at the corresponding lag. If all colours are barred, a blank is forced and must be permitted by the blank interval and the remaining budget. At every other branch all unbarred colours and the legal blank option are tried. Weak lag words are normalized by first occurrence of each colour. There are respectively 357,151,32,3 at lengths 20 through 23. No external word catalogue, SAT solver or predecessor certificate is used.
 
-## Density brackets, not equality claims
+## Original density brackets and the later exact result
+
+For the exact occupied densities and sharp affine bounds for any number of blanks, see the [all-length certificate](sharp-affine.md). The finite table alone yields the following brackets.
 
 Let ρ(m) denote the supremum over W and corresponding infinite tracks of upper asymptotic occupied density. The following bounds are immediate:
 
@@ -46,8 +48,8 @@ Run `node verify.js` with Node.js, no dependencies. The expected recursive visit
    1633271  964936 1256295   35240
 
 
-The separate audit treated each track as one 64-bit constraint system, without splitting in half or using reflection. It repeated all 20 upper bounds plus the bootstrap at m=20 and three blanks, including both entries inherited by monotonicity here. All 3,072 (lag word, test) cases were negative. The literal witnesses cover all 20 entries by prefix restriction. The density numbers are bounds, not exact rates.
+The separate audit treated each track as one 64-bit constraint system, without splitting in half or using reflection. It repeated all 20 upper bounds plus the bootstrap at m=20 and three blanks, including both entries inherited by monotonicity here. All 3,072 (lag word, test) cases were negative. The literal witnesses cover all 20 entries by prefix restriction. The original replay yields density bounds only; the separate [all-length certificate](sharp-affine.md) now gives exact rates.
 
-中文：20–23 阶三色差距码在允许 4–8 个空位时，20 个最大跨度均已核定。无穷密度只有上下界；不改变五色弱 Schur 数数值界。
+中文：20–23 阶三色差距码在允许 4–8 个空位时，20 个最大跨度均已核定。无穷密度已由[独立后续证明](sharp-affine.md)确定；不改变五色弱 Schur 数数值界。
 
 Keywords: weak Schur distance codes, 20–23 lags, exact bounded erasure profile, 4–8 blanks, finite constraint search, density bounds.

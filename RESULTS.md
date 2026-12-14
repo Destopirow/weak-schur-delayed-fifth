@@ -4,6 +4,7 @@
 
 | Checked result | What this rules out | What it does not rule out |
 |---|---|---|
+| [Sharp affine erasure bounds at three-colour lags 20–23](structure/three-colour-erasures-20-23/sharp-affine.md) | Densities above 18/23, 18/23, 19/26, and 19/27 respectively; affine constants are optimal | The exact finite span for all blank counts, or any new numerical WS(5) bound |
 | [Recursive endpoint certificate for length 642](recursive/length-642/README.md) | Every five-colouring of `[642]` and any larger interval, with no extra restrictions; strict RUP and CakeML both verified | Any length from 208 through 641 |
 | [Recursive endpoint certificate for length 643](recursive/length-643/README.md) | Every five-coloring of `[643]` and any larger interval, with no restrictions on color classes | Any length from 208 through 642 |
 | [Conditional first-colour cap of 128](recursive/first-colour-128/README.md) | If 1 and 2 have different colours, the class of 1 cannot contain 129 elements. Both an elementary finite-mask propagation and a six-line RUP proof are supplied. | The case where 1 and 2 have the same colour, sharpness, or a new unrestricted bound |

@@ -2,7 +2,7 @@
 
 **Every two colours occupy at least ten positions at length 208:** [the deletion and modular difference-packing theorem](structure/rare-pair-ten/README.md) rules out weak three-colourability after deleting nine or fewer sites of `[1,208]`. The [earlier nine-deletion certificate](structure/rare-pair-nine/README.md) remains available. The improvement is a necessary structure condition, not an unrestricted WS(5) bound.
 
-**Exact bounded erasure table for 20–23 lags:** [every budget from four to eight blanks](structure/three-colour-erasures-20-23/README.md), with explicit witnesses and exact finite search. The infinite-density values are bracketed, not claimed exact.
+**Sharp infinite erasure densities for 20–23 lags:** [the all-length certificate](structure/three-colour-erasures-20-23/sharp-affine.md) gives occupied densities 18/23, 18/23, 19/26, and 19/27, with affine bounds optimal in both slope and intercept. The [exact finite table](structure/three-colour-erasures-20-23/README.md) still gives every optimum from four to eight blanks. This is a distance-code result, not a new bound on WS(5).
 
 **Two competing periods at 17–18 lags:** [the exact finite and infinite profiles](structure/three-colour-erasures-17-18/README.md) take the larger of two explicit period formulas, with a single 17-lag, two-blank exception. The sharp occupied density is 17/20.
 
