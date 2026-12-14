@@ -2,6 +2,8 @@
 
 **Every two colours occupy at least ten positions at length 208:** [the deletion and modular difference-packing theorem](structure/rare-pair-ten/README.md) rules out weak three-colourability after deleting nine or fewer sites of `[1,208]`. The [earlier nine-deletion certificate](structure/rare-pair-nine/README.md) remains available. The improvement is a necessary structure condition, not an unrestricted WS(5) bound.
 
+**Exact arbitrary-erasure profile at 19 lags:** [period four and all extremal counts](structure/three-colour-erasures-19/README.md). Every four extra blanks allow 23 extra sites; the sharp occupied density is 19/23. An exact seam graph explains the isolated 36 exceptions at seven blanks.
+
 **A second exact arbitrary-erasure profile:** [orders 14–16](structure/three-colour-erasures-14-16/README.md) have maxima 18, 19, 34, 37 at zero to three blanks, then exact parity-dependent formulas and sharp occupied density 8/9. All even-erasure extremizers are classified.
 
 **Three-colour distance codes with arbitrarily many blanks:** [exact span `14h+13` and all extremizers](structure/three-colour-arbitrary-erasures/README.md) for every `h>=1` at orders 9–13. A sharp one-erasure transition at order 14 drops the maximum span from 27 to 19. The proof uses short finite replays and general gap bounds, not a separate search for each h.
