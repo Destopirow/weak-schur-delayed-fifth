@@ -1,5 +1,7 @@
 # Delaying the Fifth Color in Weak Schur Partitions
 
+**Three-colour distance codes with arbitrarily many blanks:** [exact span `14h+13` and all extremizers](structure/three-colour-arbitrary-erasures/README.md) for every `h>=1` at orders 9–13. A sharp one-erasure transition at order 14 drops the maximum span from 27 to 19. The proof uses short finite replays and general gap bounds, not a separate search for each h.
+
 **Sharp one-erasure distance codes:** [span 62 at all orders 64–66](structure/one-erasure64/README.md), certified by four solver-free portable proofs. The earlier [order-65 proofs and AP59 classification for lengths 197–201](structure/ap59-197-201/README.md) remain available. No change to WS(5).
 
 **Exact AP59 structure at lengths 202–231:** [per-length four-colour reductions](structure/ap59-202-231/README.md). An AP of 59 terms can have only step 1 or the unique step-2 block; at length 208 there are 74 precisely specified residual tests. No test has been decided by this theorem.
