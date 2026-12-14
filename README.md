@@ -18,6 +18,8 @@ A weak Schur coloring forbids a monochromatic triple of distinct integers \(a,b,
 
 [No 64-term progression](structure/no-64-progressions/README.md): the upper bound on the length of any monochromatic arithmetic progression improves to 63 when the weak five-colouring reaches 197. This does not improve the unrestricted numerical bound on WS(5).
 
+[Exact order-59 distance code](structure/exact-distance59/README.md): V has maximum length 60, and a prescribed monochromatic block [a,2a] extends exactly to 2a+60 for a=60,…,67.
+
 [No 61-term monochromatic progression at length 208](structure/no-61-progression-208/README.md): every progression has at most 60 terms, and steps 2 and 3 allow at most 59. The W59/V69 certificate excludes [60,120], the only placement left by the earlier long-interval lemma. No new unrestricted WS(5) bound.
 
 [The earlier long-interval reduction to one placement at length 208](structure/only-long-interval/README.md): it would have to be the interval [60,120], as three exact induced-gap checks rule out the other cases. Any weak five-colouring of length at least 197 has at most 61 consecutive monochromatic sites.

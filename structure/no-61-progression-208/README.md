@@ -9,6 +9,8 @@ The certificate excludes a two-row distance code W,V over four colours in which:
 
 This is an independent constraint problem; no assumptions about the reconfiguration component, the 35 anchors, or the existence of a 208-site colouring are used.
 
+An [exact follow-up](../exact-distance59/README.md) excludes even V61 and gives a matching V60 witness. The V69 refutation below is the original proof of the progression result; both certificates remain available.
+
 ## Why the distance code controls progressions
 
 ### The last possible consecutive block
