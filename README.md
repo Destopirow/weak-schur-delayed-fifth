@@ -1,6 +1,6 @@
 # Delaying the Fifth Color in Weak Schur Partitions
 
-**Global AP60 reduction:** [59 candidate lengths and 146 exact induced tests](structure/ap60-global-reduction/README.md). No terminal solution is claimed.
+**Global AP60 reduction:** [51 candidate lengths and 125 exact induced tests](structure/ap60-global-reduction/README.md). No terminal solution is claimed.
 
 **Anchor saturation:** [B33 finite classification and 465 obstructions](structure/b33-saturation) imply that no colour in a putative 208-word uses 33 of the 35 fixed anchors.
 
