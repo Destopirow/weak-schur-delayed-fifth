@@ -81,3 +81,12 @@ All branches close. At N=208 with budget 53 the node counts by W are 125798,6,39
 Run `node verify.js` ([source](verify.js)) with Node.js, no packages. This replays the implication from the listed track upper bounds, not the upstream verifiers themselves. The check at the end of an unpruned branch is deliberately fatal: reaching a complete zero row would leave that branch uncertified.
 
 Independent checks enumerated the 24,058 pairs in the physical track covers, verified the 12 labelled kernel equations and all 512 two-colour assignments, and reproduced the visits/depth of every zero-row search using a separate bitset implementation. For context on known five-colour constructions of length 207, see [Vicenzi et al., arXiv:2611.22032](https://arxiv.org/abs/2611.22032).
+
+### Independent replay
+
+A separate [C++ checker](verify-independent.cpp) uses bitsets to verify the physical tracks and exhaustively reproduce the scaled zero-row exclusions. It needs a C++17 compiler and enabled assertions:
+
+```sh
+g++ -std=c++17 -O3 verify-independent.cpp -o verify-independent
+./verify-independent
+```
