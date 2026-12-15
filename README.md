@@ -1,5 +1,7 @@
 # Delaying the Fifth Color in Weak Schur Partitions
 
+**At most 64 odd sites in any one colour at length 208:** [proof and short exact replay](structure/odd-class-cap64-208/README.md). Earliest even anchors and a 1,458-case enumeration exclude a 65-odd colour; this does not change $WS(5)$ numerically.
+
 **A single colour has at most 85 sites at length 208:** [proof and independent replay](structure/class-size-208/README.md), with no periodicity assumption. This is a necessary condition, not a resolution of WS(5).
 
 **Eleven-hole structural addendum at length 208:** [new mandatory residue hits](structure/eleven-hole-residue-hits/README.md) prove four additional necessary conditions in the weak three-colour deletion problem and record a failed ten-lag route. No change to the unrestricted WS(5) interval.
