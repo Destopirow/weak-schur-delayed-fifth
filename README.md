@@ -134,6 +134,8 @@ Eliahou, Marín, Revuelta, and Sanz (2012) ruled out a coloring of [197] that ke
 
 The upper-bound proof consists of a complete enumeration of color-permutation orbits of four-color prefixes and proof certificates for Boolean formulas covering all groups. The verifier reconstructs the formulas from the mathematical definition and checks the certificates, without trusting the SAT solver that found them.
 
+- **[A 37-anchor obstruction to extending toward 208](structure/ws5-208-37-anchors/README.md).** Those 37 fixed labels already force a contradiction for a particular partial assignment on [208], even though the other 171 positions are not fixed. Includes a static independently checked certificate; no change to the overall bound.
+
 ## 中文摘要
 
 对五色弱 Schur 染色，禁止不同整数 \(a<b\) 与 \(a+b\) 同色。若前 62 项只用至多四色，可染的最长初始区间恰为 \([1,196]\)。这是对第五色出现位置有约束时的精确值，不是无约束 \(WS(5)\) 的答案。上界由完整前缀枚举与可复核的 SAT 不可满足证书给出；196 的可行染色取自 Eliahou 等人的公开论文。
