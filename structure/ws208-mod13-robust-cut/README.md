@@ -17,3 +17,5 @@ For an e=1 color, each dense vertex (count≥2) is isolated inside its whole pri
 Thus a fiber has ≤2 primary points; its ≥6 reserved-colored positions violate check (2). All 104 odd positions covered by inference from original differences, no truncated-sum layer needed. This is a true robustness gain: up to four changes arbitrary and an arbitrary placement of the holes within each fiber, not merely intact five consecutive slots. Neither this model nor the exact baseline is a necessary shape for a general [208] coloring; no change to 207–641.
 
 See the [independent audit](AUDIT.md) and run `node verify.js` for exact small checks. The old cyclic classes and difference-set inequality are not claimed as new. AI-developed, independently AI-checked, not peer reviewed.
+
+**Free multiples of 13.** See the independently audited [extension](FREE-MULTIPLES.md), which removes the reserved-colour prescription on every multiple of 13. It uses weak Schur legality of the even positions in addition to the odd-side difference clauses.

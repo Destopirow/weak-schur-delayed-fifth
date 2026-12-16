@@ -1,6 +1,8 @@
 # Delaying the Fifth Color in Weak Schur Partitions
 
-**Four-defect-robust mod-13 obstruction at length 208:** [proof and replay](structure/ws208-mod13-robust-cut/README.md). A prescribed periodic even difference pattern remains nonextendible after at most four changes away from multiples of 13. No unrestricted WS(5) bound changes.
+**Mod-41 parity certificates:** [71 templates in five scalar classes](structure/tight-mod41-parity/README.md) already preclude [164] under their exact even-prefix conditions; neither this nor the verified limits of the same criterion at moduli 35–40 settle any unrestricted coloring.
+
+**Four-defect-robust mod-13 obstruction at length 208:** [proof and replay](structure/ws208-mod13-robust-cut/README.md). The pattern remains nonextendible after at most four changes away from multiples of 13, [without prescribing those multiples](structure/ws208-mod13-robust-cut/FREE-MULTIPLES.md). No unrestricted WS(5) bound changes.
 
 **At most 64 odd sites in any one colour at length 208:** [proof and short exact replay](structure/odd-class-cap64-208/README.md). Earliest even anchors and a 1,458-case enumeration exclude a 65-odd colour; this does not change $WS(5)$ numerically.
 
